@@ -52,7 +52,7 @@ function detalle(p) {
     h += `<div><b>${esc(a.nombre)}</b> · ${a.partidos} partidos suyos en las dos últimas temporadas${a.pct ? ` · 1 ${pc(a.pct[0])}, X ${pc(a.pct[1])}, 2 ${pc(a.pct[2])}` : ''}</div>`;
     const eq = (n, r) => r.partidos ? `<div>${esc(n)} con él: ${r.ganados}G ${r.empatados}E ${r.perdidos}P</div>` : '';
     h += eq(p.local, a.local) + eq(p.visitante, a.visitante);
-    if (!a.efecto) h += `<div class="peq">${a.partidos < 8 ? 'Pocos partidos suyos: no cuenta.' : 'Sin efecto apreciable.'}</div>`;
+    h += `<div class="peq">Efecto en el pronóstico: ${a.efecto > 0 ? '+' : ''}${(a.efecto * 100).toFixed(1)} puntos hacia el ${a.efecto >= 0 ? '1' : '2'} (con pocos partidos cuenta poco).</div>`;
   }
   h += `</div>`;
 

@@ -23,7 +23,7 @@ De Eduardo Losilla no se copia nada: sus condiciones prohíben reproducir su con
 2. **Modelo de goles** con los resultados recientes (pesan más los últimos meses): 10 %. Si no hay cuotas, cuenta solo el modelo. Los equipos de categorías inferiores (Copa) se estiman.
 3. Ajustes pequeños:
    - **Bajas**: titulares habituales que no salen en la alineación, que se publica 1 hora antes.
-   - **Árbitro**: solo cuenta cuando tiene 8 o más partidos guardados de esta temporada.
+   - **Árbitro**: cuenta desde el primer partido, pero cuantos menos partidos suyos haya, menos pesa.
 4. El **historial entre los dos equipos** se muestra, pero no cuenta.
 
 Prueba con 2024/25 y 2025/26 (`npm run backtest -- 2526`): las cuotas solas son lo que mejor predice; el modelo apenas añade y el historial entre equipos empeora. El signo más probable acierta en torno al 51-52 % de los partidos.

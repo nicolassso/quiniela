@@ -6,7 +6,7 @@ export const AJUSTES = {
   peso_cuotas: 0.90,       // peso de las casas en la mezcla; en la prueba 24/25 y 25/26, 0.9-1.0 fue lo mejor
   h2h_max: 0,              // historial entre equipos: en la prueba empeoraba, así que solo se muestra
   arbitro_max: 0.08,       // efecto máximo del árbitro
-  arbitro_min_partidos: 8, // por debajo de esto el árbitro solo se muestra, no cuenta
+  arbitro_min_partidos: 1, // cuenta desde el primer partido; con pocos partidos su efecto es muy pequeño
   baja_titular: 0.06,      // efecto de cada titular habitual que falta
   baja_max: 0.35,
   categoria_inferior: 0.45, // cuánto peor es un equipo de 1ª RFEF o menos que la media de Segunda
