@@ -2,7 +2,7 @@
  "jornada": 26,
  "temporada": "2026/27",
  "fecha": "2026-12-01",
- "actualizado": "2026-11-29T12:51:12.291Z",
+ "actualizado": "2026-11-29T15:44:26.993Z",
  "pesoCuotas": 0.9,
  "partidos": [
   {
@@ -501,12 +501,12 @@
    "prob": [
     0.204,
     0.272,
-    0.524
+    0.523
    ],
    "probModelo": [
     0.204,
     0.272,
-    0.524
+    0.523
    ],
    "probCuotas": null,
    "cuotas": null,
