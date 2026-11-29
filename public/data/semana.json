@@ -1,8 +1,12 @@
 {
- "actualizado": "2026-11-29T16:08:47.357Z",
+ "actualizado": "2026-11-29T22:42:31.672Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 253,
- "aciertos": null,
+ "aciertos": {
+  "partidos": 4,
+  "acertados": 3,
+  "desde": "2026-11-29"
+ },
  "partidos": [
   {
    "id": "401882795",
@@ -166,7 +170,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    1,
+    2
+   ],
    "enJuego": false
   },
   {
@@ -324,7 +331,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    1,
+    3
+   ],
    "enJuego": false
   },
   {
@@ -489,7 +499,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    2,
+    4
+   ],
    "enJuego": false
   },
   {
@@ -654,7 +667,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    1,
+    0
+   ],
    "enJuego": false
   },
   {
@@ -1572,12 +1588,12 @@
    "prob": [
     0.241,
     0.278,
-    0.481
+    0.48
    ],
    "probModelo": [
     0.241,
     0.278,
-    0.481
+    0.48
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -2065,9 +2081,9 @@
    "hora": "2026-12-02T18:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.164,
-    0.188,
-    0.647
+    0.166,
+    0.191,
+    0.643
    ],
    "probModelo": [
     0.176,
@@ -2075,14 +2091,14 @@
     0.627
    ],
    "probCuotas": [
-    0.163,
-    0.188,
-    0.649
+    0.165,
+    0.19,
+    0.644
    ],
    "cuotas": [
     5.75,
     5,
-    1.44
+    1.48
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
@@ -3079,12 +3095,12 @@
    "prob": [
     0.204,
     0.296,
-    0.5
+    0.499
    ],
    "probModelo": [
     0.204,
     0.296,
-    0.5
+    0.499
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -3335,9 +3351,9 @@
    "hora": "2026-12-02T20:30:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.68,
-    0.173,
-    0.147
+    0.682,
+    0.168,
+    0.149
    ],
    "probModelo": [
     0.643,
@@ -3345,13 +3361,13 @@
     0.169
    ],
    "probCuotas": [
-    0.684,
-    0.171,
-    0.145
+    0.687,
+    0.166,
+    0.147
    ],
    "cuotas": [
-    1.38,
-    5.5,
+    1.39,
+    5.75,
     6.5
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
@@ -3653,12 +3669,12 @@
    "prob": [
     0.299,
     0.285,
-    0.417
+    0.416
    ],
    "probModelo": [
     0.299,
     0.285,
-    0.417
+    0.416
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -4175,9 +4191,9 @@
    "hora": "2026-12-05T13:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.406,
-    0.258,
-    0.337
+    0.414,
+    0.255,
+    0.332
    ],
    "probModelo": [
     0.432,
@@ -4185,27 +4201,27 @@
     0.326
    ],
    "probCuotas": [
-    0.403,
-    0.259,
-    0.338
+    0.412,
+    0.256,
+    0.332
    ],
    "cuotas": [
-    2.35,
-    3.65,
-    2.8
+    2.3,
+    3.7,
+    2.85
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    1.7,
+    1.75,
     1.55
    ],
    "pleno": {
     "local": [
-     0.183,
-     0.311,
-     0.264,
-     0.243
+     0.174,
+     0.304,
+     0.266,
+     0.256
     ],
     "visitante": [
      0.212,
@@ -4219,7 +4235,7 @@
      1,
      1
     ],
-    "prob": 0.11
+    "prob": 0.108
    },
    "sinDatos": [
     false,
@@ -4701,9 +4717,9 @@
    "hora": "2026-12-05T17:30:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.555,
+    0.549,
     0.218,
-    0.227
+    0.233
    ],
    "probModelo": [
     0.593,
@@ -4711,27 +4727,27 @@
     0.203
    ],
    "probCuotas": [
-    0.55,
-    0.219,
-    0.23
+    0.543,
+    0.22,
+    0.237
    ],
    "cuotas": [
-    1.71,
+    1.74,
     4.3,
-    4.1
+    4
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    2.3,
+    2.25,
     1.45
    ],
    "pleno": {
     "local": [
-     0.1,
-     0.231,
-     0.265,
-     0.404
+     0.105,
+     0.237,
+     0.267,
+     0.391
     ],
     "visitante": [
      0.235,
@@ -4745,7 +4761,7 @@
      2,
      1
     ],
-    "prob": 0.09
+    "prob": 0.091
    },
    "sinDatos": [
     false,
@@ -4974,9 +4990,9 @@
    "hora": "2026-12-05T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.854,
+    0.85,
     0.09,
-    0.056
+    0.06
    ],
    "probModelo": [
     0.804,
@@ -4984,33 +5000,33 @@
     0.065
    ],
    "probCuotas": [
-    0.859,
+    0.854,
     0.086,
-    0.056
+    0.059
    ],
    "cuotas": [
-    1.1,
+    1.11,
     11,
-    17
+    16
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    3.1,
-    0.65
+    3.15,
+    0.7
    ],
    "pleno": {
     "local": [
-     0.045,
-     0.14,
-     0.217,
-     0.599
+     0.043,
+     0.135,
+     0.213,
+     0.609
     ],
     "visitante": [
-     0.522,
-     0.339,
-     0.11,
-     0.028
+     0.497,
+     0.348,
+     0.122,
+     0.034
     ]
    },
    "marcador": {
@@ -5018,7 +5034,7 @@
      3,
      0
     ],
-    "prob": 0.117
+    "prob": 0.111
    },
    "sinDatos": [
     false,
@@ -5401,12 +5417,12 @@
    "prob": [
     0.249,
     0.268,
-    0.483
+    0.482
    ],
    "probModelo": [
     0.249,
     0.268,
-    0.483
+    0.482
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -5643,29 +5659,37 @@
    "hora": "2026-12-06T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.542,
-    0.254,
-    0.204
+    0.533,
+    0.257,
+    0.21
    ],
    "probModelo": [
     0.542,
     0.254,
     0.204
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.532,
+    0.257,
+    0.211
+   ],
+   "cuotas": [
+    1.74,
+    3.6,
+    4.4
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    1.75,
+    1.7,
     1
    ],
    "pleno": {
     "local": [
-     0.174,
-     0.304,
-     0.266,
-     0.256
+     0.183,
+     0.311,
+     0.264,
+     0.243
     ],
     "visitante": [
      0.368,
@@ -5679,7 +5703,7 @@
      1,
      1
     ],
-    "prob": 0.121
+    "prob": 0.123
    },
    "sinDatos": [
     false,
@@ -6038,22 +6062,30 @@
    "hora": "2026-12-06T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.366,
-    0.289,
-    0.345
+    0.384,
+    0.294,
+    0.322
    ],
    "probModelo": [
     0.366,
     0.289,
     0.345
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.386,
+    0.294,
+    0.32
+   ],
+   "cuotas": [
+    2.4,
+    3.15,
+    2.9
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
     1.3,
-    1.25
+    1.15
    ],
    "pleno": {
     "local": [
@@ -6063,10 +6095,10 @@
      0.143
     ],
     "visitante": [
-     0.287,
-     0.358,
-     0.224,
-     0.132
+     0.317,
+     0.364,
+     0.209,
+     0.11
     ]
    },
    "marcador": {
@@ -6074,7 +6106,7 @@
      1,
      1
     ],
-    "prob": 0.137
+    "prob": 0.139
    },
    "sinDatos": [
     false,
