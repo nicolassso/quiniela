@@ -1,0 +1,1 @@
+{"name":"quiniela-grupo","private":true,"type":"module","scripts":{"actualizar":"node scripts/actualizar.mjs","backtest":"node scripts/backtest.mjs"}}

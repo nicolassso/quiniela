@@ -1,0 +1,43 @@
+name: Actualizar quiniela
+
+on:
+  schedule:
+    - cron: '20 * * * *'      # cada hora (las alineaciones salen 1 h antes de cada partido)
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Calcular probabilidades
+        run: node scripts/actualizar.mjs
+      - name: Guardar datos
+        run: |
+          git config user.name "quiniela-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data data
+          git diff --cached --quiet || git commit -m "Datos actualizados" && git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: publicar
+        uses: actions/deploy-pages@v4
