@@ -1,4 +1,4 @@
-# Quiniela del grupo
+# Quiniela Leal
 
 Web con la probabilidad de 1, X y 2 de **todos los partidos españoles de la semana** (Primera, Segunda y Copa), al estilo de la página de Eduardo Losilla. Se actualiza sola cada hora y **no hay que tocar nada a mano**.
 
