@@ -11,37 +11,30 @@
 </head>
 <body>
 <header>
-  <div class="cab">
-    <h1>Quiniela del grupo</h1>
-    <select id="selJornada" aria-label="Jornada"></select>
-  </div>
-  <p id="subtitulo" class="sub"></p>
+  <div class="cab"><h1>Quiniela del grupo</h1></div>
+  <p id="subtitulo" class="sub">Todos los partidos de la semana: Primera, Segunda y Copa</p>
 </header>
 
 <main>
-  <section class="pronostico">
-    <h2>Pronóstico 1X2</h2>
-    <div class="tipos" role="tablist">
-      <button data-tipo="basico" class="activo">Básico</button>
-      <button data-tipo="medio">Medio</button>
-      <button data-tipo="valiente">Valiente</button>
+  <section>
+    <input id="buscar" type="search" placeholder="Buscar equipo (p. ej. Betis)" autocomplete="off">
+    <div class="tipos" id="filtros">
+      <button data-f="todos" class="activo">Todos</button>
+      <button data-f="esp.1">LaLiga</button>
+      <button data-f="esp.2">Segunda</button>
+      <button data-f="copa">Copa</button>
     </div>
-    <p class="ayuda" id="ayudaTipo"></p>
-    <table id="tabla">
-      <thead><tr><th>#</th><th class="izq">Partido</th><th>1</th><th>X</th><th>2</th><th>Signo</th></tr></thead>
-      <tbody></tbody>
-    </table>
-    <div id="pleno"></div>
+    <p class="ayuda">Toca un partido para ver cuotas, clasificación, árbitro, bajas, historial y Pleno al 15. Busca ahí los 15 del boleto.</p>
+    <div id="lista"></div>
     <div id="resumen"></div>
   </section>
 
-  <section id="avisos"></section>
-
   <section class="explica">
     <h2>Cómo se calcula</h2>
-    <p>La <b>probabilidad final</b> mezcla las <b>cuotas de las casas de apuestas</b> (<span id="pesoCuotas">90</span>&nbsp;%, quitado su margen) con un <b>modelo de goles</b> hecho con los resultados recientes de Primera y Segunda (tabla, forma y goles a favor y en contra). Después se corrige un poco por las <b>bajas</b> (titulares habituales que no salen en la alineación) y por el <b>árbitro</b> cuando hay bastantes partidos suyos guardados.</p>
+    <p>La <b>probabilidad final</b> mezcla las <b>cuotas de las casas de apuestas</b> (<span id="pesoCuotas">90</span>&nbsp;%, quitado su margen) con un <b>modelo de goles</b> hecho con los resultados recientes de Primera y Segunda (tabla, forma y goles a favor y en contra). Después se corrige un poco por las <b>bajas</b> (titulares habituales que no salen en la alineación, 1 hora antes) y por el <b>árbitro</b> designado por la RFEF, cuando hay bastantes partidos suyos.</p>
     <p>El historial entre los dos equipos se muestra, pero no cuenta: probado con las temporadas 2024/25 y 2025/26, empeoraba el pronóstico.</p>
-    <p>Antes de que empiece cada partido, su pronóstico se queda fijo para poder contar los aciertos.</p>
+    <p><b>Signo</b>: el más probable. <b>Doble</b> o <b>triple</b> se sugiere cuando el partido está abierto.</p>
+    <p>Todo se actualiza solo cada hora. Antes de que empiece cada partido, su pronóstico se queda fijo para contar los aciertos.</p>
     <p class="peq">Solo para jugar entre amigos. Las probabilidades son estimaciones, no seguridades.</p>
   </section>
 </main>

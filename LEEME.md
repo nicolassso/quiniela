@@ -1,55 +1,38 @@
 # Quiniela del grupo
 
-Web con la probabilidad de 1, X y 2 de cada partido de la quiniela, al estilo de la página de Eduardo Losilla. Se actualiza sola cada hora.
+Web con la probabilidad de 1, X y 2 de **todos los partidos españoles de la semana** (Primera, Segunda y Copa), al estilo de la página de Eduardo Losilla. Se actualiza sola cada hora y **no hay que tocar nada a mano**.
 
-## Lo único que hay que hacer cada semana
+Web: https://nicolassso.github.io/quiniela/
 
-Editar `jornada.json` (se puede hacer desde el móvil, en GitHub) con los 15 partidos de la jornada:
+La lista oficial de 15 partidos de Loterías no se puede leer automáticamente: su web bloquea los accesos automáticos. Por eso la web muestra todos los partidos de la semana, y en ella se buscan los del boleto (hay un buscador por equipo).
 
-```json
-{
- "jornada": 27,
- "temporada": "2026/27",
- "fecha": "2026-12-06",
- "partidos": [
-  { "local": "BETIS", "visitante": "SEVILLA", "arbitro": "Nombre del árbitro" },
-  { "local": "OVIEDO", "visitante": "GIJÓN" }
- ]
-}
-```
+## De dónde salen los datos (todo gratis y automático)
 
-- **fecha**: un día de la jornada (sirve para encontrar los partidos).
-- Los nombres se pueden escribir como en el boleto (R.SOCIEDAD, AT.MADRID, ATH.CLUB...).
-- El partido 15 es el del Pleno al 15.
-
-Campos opcionales en cada partido:
-
-| Campo | Para qué |
+| Dato | Fuente |
 |---|---|
-| `"arbitro": "Nombre"` | Lo publica el Comité de Árbitros 2 o 3 días antes. Se va guardando y, cuando un árbitro tiene 8 partidos guardados, empieza a contar. |
-| `"bajas_local": ["Jugador"]` / `"bajas_visitante": [...]` | Bajas importantes conocidas antes de la alineación. Cuando sale la alineación (1 h antes), se usa esa en su lugar. |
-| `"cuotas": [1.80, 3.40, 4.50]` | Cuotas 1, X y 2 apuntadas a mano, si la web no las encuentra (por ejemplo, en Copa). |
-| `"nota": "texto"` | Comentario que se ve en el partido. |
+| Partidos, horarios, resultados y alineaciones | ESPN |
+| Resultados desde 2019 y cuotas medias de varias casas | football-data.co.uk |
+| Cuotas cuando no hay otras (Copa) | DraftKings, vía ESPN |
+| Árbitros | PDF de designaciones de la RFEF (Comité Técnico de Árbitros) |
 
-## De dónde salen los datos (todo gratis)
-
-- **football-data.co.uk**: resultados de Primera y Segunda desde 2019 y cuotas medias de varias casas.
-- **ESPN**: calendario (también Copa), horarios, alineaciones, resultados y cuotas de DraftKings cuando no hay otras.
-- **Árbitros**: se apuntan a mano (no hay fuente gratis).
-- La web de Eduardo Losilla no se copia: sus condiciones prohíben reproducir su contenido sin permiso.
+De Eduardo Losilla no se copia nada: sus condiciones prohíben reproducir su contenido.
 
 ## Cómo se calcula
 
-1. **Cuotas** de las casas pasadas a probabilidad (quitando su margen): 90 % del peso.
-2. **Modelo de goles** con los resultados recientes (pesan más los últimos meses): 10 %. Si no hay cuotas, cuenta solo el modelo.
-3. Ajustes pequeños: **bajas** (titulares habituales que faltan) y **árbitro** (si tiene bastantes partidos guardados).
-4. El **historial entre los dos equipos** se enseña pero no cuenta.
+1. **Cuotas** de las casas, pasadas a probabilidad y sin su margen: 90 % del peso.
+2. **Modelo de goles** con los resultados recientes (pesan más los últimos meses): 10 %. Si no hay cuotas, cuenta solo el modelo. Los equipos de categorías inferiores (Copa) se estiman.
+3. Ajustes pequeños:
+   - **Bajas**: titulares habituales que no salen en la alineación, que se publica 1 hora antes.
+   - **Árbitro**: solo cuenta cuando tiene 8 o más partidos guardados de esta temporada.
+4. El **historial entre los dos equipos** se muestra, pero no cuenta.
 
-Probado con 2024/25 y 2025/26 (`npm run backtest -- 2526`): las cuotas solas son lo que mejor predice; el modelo apenas añade y el historial entre equipos empeora. El signo más probable acierta en torno al 51-52 % de los partidos.
+Prueba con 2024/25 y 2025/26 (`npm run backtest -- 2526`): las cuotas solas son lo que mejor predice; el modelo apenas añade y el historial entre equipos empeora. El signo más probable acierta en torno al 51-52 % de los partidos.
 
 ## Comandos
 
 ```
-node scripts/actualizar.mjs        # recalcula la jornada
-node scripts/backtest.mjs 2526     # prueba con una temporada pasada
+npm ci                              # instala lo necesario (una vez)
+node scripts/actualizar.mjs         # recalcula la semana
+node scripts/backtest.mjs 2526      # prueba con una temporada pasada
+node scripts/arbitros.mjs --historico 2026-27   # vuelve a leer todos los PDF de árbitros
 ```

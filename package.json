@@ -1,1 +1,1 @@
-{"name":"quiniela-grupo","private":true,"type":"module","scripts":{"actualizar":"node scripts/actualizar.mjs","backtest":"node scripts/backtest.mjs"}}
+{"name":"quiniela-grupo","private":true,"type":"module","scripts":{"actualizar":"node scripts/actualizar.mjs","backtest":"node scripts/backtest.mjs"},"dependencies":{"unpdf":"^2.2.3"}}

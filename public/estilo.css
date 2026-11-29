@@ -51,3 +51,7 @@ tr.detalle td { text-align: left; padding: 4px 6px 12px; font-size: 13px; }
 .explica p { font-size: 13.5px; margin: 6px 0; }
 .peq { color: var(--gris); font-size: 12px !important; }
 footer { text-align: center; font-size: 12px; color: var(--gris); padding: 8px 0 24px; }
+#buscar { width: 100%; padding: 9px 10px; font-size: 15px; border: 1px solid var(--borde); border-radius: 8px; margin-bottom: 8px; background: var(--fondo); color: var(--texto); }
+h3.dia { font-size: 13px; text-transform: capitalize; color: var(--verde2); margin: 14px 0 2px; }
+td.signo small { display: block; font-size: 10px; font-weight: 600; color: var(--gris); letter-spacing: 0; }
+.mini td.fuerte { font-weight: 800; }
