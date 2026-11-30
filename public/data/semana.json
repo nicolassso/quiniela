@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T23:42:44.435Z",
+ "actualizado": "2026-11-30T04:16:43.272Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 253,
  "aciertos": {
@@ -689,7 +689,7 @@
    "probModelo": [
     0.54,
     0.239,
-    0.221
+    0.222
    ],
    "probCuotas": [
     0.621,
@@ -1502,12 +1502,12 @@
    "prob": [
     0.143,
     0.218,
-    0.64
+    0.639
    ],
    "probModelo": [
     0.143,
     0.218,
-    0.64
+    0.639
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -3093,12 +3093,12 @@
    "hora": "2026-12-02T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.204,
+    0.205,
     0.296,
     0.499
    ],
    "probModelo": [
-    0.204,
+    0.205,
     0.296,
     0.499
    ],
@@ -6206,9 +6206,9 @@
    "hora": "2026-12-06T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.583,
-    0.221,
-    0.196
+    0.593,
+    0.218,
+    0.19
    ],
    "probModelo": [
     0.564,
@@ -6216,20 +6216,20 @@
     0.192
    ],
    "probCuotas": [
-    0.585,
-    0.219,
-    0.196
+    0.596,
+    0.215,
+    0.189
    ],
    "cuotas": [
-    1.61,
-    4.3,
-    4.8
+    1.59,
+    4.4,
+    5
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
     1.95,
-    1.05
+    1
    ],
    "pleno": {
     "local": [
@@ -6239,10 +6239,10 @@
      0.31
     ],
     "visitante": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
+     0.368,
+     0.368,
+     0.184,
+     0.08
     ]
    },
    "marcador": {
@@ -6466,6 +6466,358 @@
       "gv": 2
      }
     ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882293",
+   "local": "Burgos",
+   "visitante": "Cádiz",
+   "equipoLocal": "Burgos",
+   "equipoVisitante": "Cadiz",
+   "hora": "2026-12-07T15:15:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.513,
+    0.292,
+    0.195
+   ],
+   "probModelo": [
+    0.513,
+    0.292,
+    0.195
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.45,
+    0.8
+   ],
+   "pleno": {
+    "local": [
+     0.235,
+     0.34,
+     0.247,
+     0.179
+    ],
+    "visitante": [
+     0.449,
+     0.359,
+     0.144,
+     0.047
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     0
+    ],
+    "prob": 0.143
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 5,
+     "pts": 27,
+     "pj": 15,
+     "gf": 21,
+     "gc": 17,
+     "racha": [
+      "V",
+      "E",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 17,
+     "pts": 14,
+     "pj": 15,
+     "gf": 20,
+     "gc": 19,
+     "racha": [
+      "V",
+      "D",
+      "D",
+      "E",
+      "V"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 4,
+    "ganaLocal": 1,
+    "empates": 3,
+    "ganaVisitante": 0,
+    "partidos": [
+     {
+      "fecha": "2026-02-14",
+      "local": "Burgos",
+      "visitante": "Cadiz",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-10-20",
+      "local": "Cadiz",
+      "visitante": "Burgos",
+      "gl": 1,
+      "gv": 3
+     },
+     {
+      "fecha": "2025-04-19",
+      "local": "Burgos",
+      "visitante": "Cadiz",
+      "gl": 2,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-12-19",
+      "local": "Cadiz",
+      "visitante": "Burgos",
+      "gl": 1,
+      "gv": 1
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883098",
+   "local": "Córdoba",
+   "visitante": "Las Palmas",
+   "equipoLocal": "Cordoba",
+   "equipoVisitante": "Las Palmas",
+   "hora": "2026-12-07T17:30:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.464,
+    0.241,
+    0.295
+   ],
+   "probModelo": [
+    0.464,
+    0.241,
+    0.295
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.85,
+    1.45
+   ],
+   "pleno": {
+    "local": [
+     0.157,
+     0.291,
+     0.269,
+     0.283
+    ],
+    "visitante": [
+     0.235,
+     0.34,
+     0.247,
+     0.179
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.107
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 8,
+     "pts": 23,
+     "pj": 15,
+     "gf": 28,
+     "gc": 25,
+     "racha": [
+      "V",
+      "E",
+      "V",
+      "E",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 9,
+     "pts": 23,
+     "pj": 15,
+     "gf": 21,
+     "gc": 22,
+     "racha": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 2,
+    "ganaLocal": 1,
+    "empates": 0,
+    "ganaVisitante": 1,
+    "partidos": [
+     {
+      "fecha": "2026-01-24",
+      "local": "Las Palmas",
+      "visitante": "Cordoba",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-08-25",
+      "local": "Cordoba",
+      "visitante": "Las Palmas",
+      "gl": 1,
+      "gv": 3
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882778",
+   "local": "Sevilla",
+   "visitante": "Málaga",
+   "equipoLocal": "Sevilla",
+   "equipoVisitante": "Malaga",
+   "hora": "2026-12-07T20:00:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.635,
+    0.214,
+    0.151
+   ],
+   "probModelo": [
+    0.537,
+    0.249,
+    0.214
+   ],
+   "probCuotas": [
+    0.645,
+    0.21,
+    0.145
+   ],
+   "cuotas": [
+    1.47,
+    4.5,
+    6.5
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "1",
+   "golesEsperados": [
+    2.05,
+    0.9
+   ],
+   "pleno": {
+    "local": [
+     0.129,
+     0.264,
+     0.271,
+     0.337
+    ],
+    "visitante": [
+     0.407,
+     0.366,
+     0.165,
+     0.063
+    ]
+   },
+   "marcador": {
+    "goles": [
+     2,
+     0
+    ],
+    "prob": 0.11
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 6,
+     "pts": 19,
+     "pj": 13,
+     "gf": 18,
+     "gc": 20,
+     "racha": [
+      "D",
+      "V",
+      "D",
+      "E",
+      "E"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 20,
+     "pts": 5,
+     "pj": 13,
+     "gf": 9,
+     "gc": 24,
+     "racha": [
+      "D",
+      "E",
+      "D",
+      "D",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
    },
    "arbitro": null,
    "bajas": {
