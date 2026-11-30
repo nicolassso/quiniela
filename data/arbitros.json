@@ -127,7 +127,8 @@
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_16_viernes.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_16_sabado.pdf",
-  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf"
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
  ],
  "partidos": [
   {
@@ -2739,6 +2740,96 @@
    "textoPDF": "UD Almería Real Sporting de Gijón",
    "arbitro": "Salvador Lax",
    "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Reus FC Reddis",
+   "visitante": "Santander",
+   "textoPDF": "Reus FC Reddis Real Racing Club de Santander",
+   "arbitro": "Alejandro José Hernández",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Antequera CF",
+   "visitante": "Levante",
+   "textoPDF": "Antequera CF Levante UD",
+   "arbitro": "Carlos Muñiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Huesca",
+   "visitante": "Girona",
+   "textoPDF": "SD Huesca Girona FC",
+   "arbitro": "Eder Mallo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Albacete",
+   "visitante": "Las Palmas",
+   "textoPDF": "Albacete Balompié UD Las Palmas",
+   "arbitro": "Gorka Etayo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Ponferradina",
+   "visitante": "Andorra",
+   "textoPDF": "SD Ponferradina FC Andorra",
+   "arbitro": "Daniel Palencia",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Gimnástica Torrelavega",
+   "visitante": "Alaves",
+   "textoPDF": "RS Gimnástica de Torrelavega Deportivo Alavés",
+   "arbitro": "Miguel Ángel Ortiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Cartagena",
+   "visitante": "Elche",
+   "textoPDF": "FC Cartagena Elche CF",
+   "arbitro": "Jesús Gil",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "CD Extremadura",
+   "visitante": "Betis",
+   "textoPDF": "CD Extremadura Real Betis Balompié",
+   "arbitro": "Javier Alberola",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "CE Europa",
+   "visitante": "Vallecano",
+   "textoPDF": "CE Europa Rayo Vallecano de Madrid",
+   "arbitro": "César Soto",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-01",
+   "comp": "COPA",
+   "local": "Numancia",
+   "visitante": "Ath Bilbao",
+   "textoPDF": "CD Numancia de Soria Athletic Club",
+   "arbitro": "Adrián Cordero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_eliminatoria_2_martes.pdf"
   }
  ]
 }
