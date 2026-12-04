@@ -140,7 +140,9 @@
   "https://rfef.es/sites/default/files/designaciones_2a_rfef_masculina_-_temp_2026-27_-_jornada_14_-_grupo_5.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_15_-_grupo_1.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_15_-_grupo_2.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_viernes.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_viernes.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
  ],
  "partidos": [
   {
@@ -3202,6 +3204,78 @@
    "textoPDF": "Deportivo Alavés RCD Espanyol de Barcelona",
    "arbitro": "Alejandro José Hernández",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_viernes.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP2",
+   "local": "Real Sociedad",
+   "visitante": "Leganes",
+   "textoPDF": "Real Sociedad de Fútbol SAD CD Leganés",
+   "arbitro": "Alejandro Ojaos",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP2",
+   "local": "Sabadell",
+   "visitante": "Eibar",
+   "textoPDF": "CE Sabadell FC SD Eibar",
+   "arbitro": "Iosu Galech",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP2",
+   "local": "Andorra",
+   "visitante": "Oviedo",
+   "textoPDF": "FC Andorra Real Oviedo",
+   "arbitro": "Juan Manuel Gordillo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP2",
+   "local": "Tenerife",
+   "visitante": "Eldense",
+   "textoPDF": "CD Tenerife CD Eldense",
+   "arbitro": "Salvador Lax",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP1",
+   "local": "Santander",
+   "visitante": "La Coruna",
+   "textoPDF": "Real Racing Club de Santander RC Deportivo",
+   "arbitro": "Ricardo De Burgos",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP1",
+   "local": "Vallecano",
+   "visitante": "Levante",
+   "textoPDF": "Rayo Vallecano de Madrid Levante UD",
+   "arbitro": "Jesús Gil",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP1",
+   "local": "Villarreal",
+   "visitante": "Sociedad",
+   "textoPDF": "Villarreal CF Real Sociedad de Fútbol",
+   "arbitro": "José Luis Munuera",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-05",
+   "comp": "SP1",
+   "local": "Barcelona",
+   "visitante": "Celta",
+   "textoPDF": "FC Barcelona RC Celta de Vigo",
+   "arbitro": "José María Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
   }
  ]
 }
