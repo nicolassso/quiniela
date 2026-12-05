@@ -145,7 +145,11 @@
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_15_-_grupo_1_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf"
  ],
  "partidos": [
   {
@@ -3215,7 +3219,7 @@
    "visitante": "Leganes",
    "textoPDF": "Real Sociedad de Fútbol SAD CD Leganés",
    "arbitro": "Alejandro Ojaos",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-05",
@@ -3224,7 +3228,7 @@
    "visitante": "Eibar",
    "textoPDF": "CE Sabadell FC SD Eibar",
    "arbitro": "Iosu Galech",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-05",
@@ -3233,7 +3237,7 @@
    "visitante": "Oviedo",
    "textoPDF": "FC Andorra Real Oviedo",
    "arbitro": "Juan Manuel Gordillo",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-05",
@@ -3242,7 +3246,7 @@
    "visitante": "Eldense",
    "textoPDF": "CD Tenerife CD Eldense",
    "arbitro": "Salvador Lax",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-05",
@@ -3251,7 +3255,7 @@
    "visitante": "La Coruna",
    "textoPDF": "Real Racing Club de Santander RC Deportivo",
    "arbitro": "Ricardo De Burgos",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-05",
@@ -3260,7 +3264,7 @@
    "visitante": "Levante",
    "textoPDF": "Rayo Vallecano de Madrid Levante UD",
    "arbitro": "Jesús Gil",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-05",
@@ -3269,7 +3273,7 @@
    "visitante": "Sociedad",
    "textoPDF": "Villarreal CF Real Sociedad de Fútbol",
    "arbitro": "José Luis Munuera",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-05",
@@ -3278,7 +3282,7 @@
    "visitante": "Celta",
    "textoPDF": "FC Barcelona RC Celta de Vigo",
    "arbitro": "José María Sánchez",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3287,7 +3291,7 @@
    "visitante": "Mallorca",
    "textoPDF": "RC Celta Fortuna RCD Mallorca",
    "arbitro": "Dámaso Arcediano",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3296,7 +3300,7 @@
    "visitante": "Almeria",
    "textoPDF": "CD Castellón UD Almería",
    "arbitro": "Rafael Sánchez",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3305,7 +3309,7 @@
    "visitante": "Albacete",
    "textoPDF": "AD Ceuta FC Albacete Balompié",
    "arbitro": "Andrés Fuentes",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3314,7 +3318,7 @@
    "visitante": "Granada",
    "textoPDF": "Real Sporting de Gijón Granada CF",
    "arbitro": "Eder Mallo",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3323,7 +3327,7 @@
    "visitante": "Valladolid",
    "textoPDF": "Girona FC Real Valladolid CF",
    "arbitro": "Gorka Etayo",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3332,7 +3336,7 @@
    "visitante": "Elche",
    "textoPDF": "Club Atlético Osasuna Elche CF",
    "arbitro": "Mateo Busquets",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo_0.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3341,7 +3345,7 @@
    "visitante": "Real Madrid",
    "textoPDF": "Athletic Club Real Madrid CF",
    "arbitro": "Víctor García",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo_0.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3350,7 +3354,7 @@
    "visitante": "Valencia",
    "textoPDF": "Getafe CF Valencia CF",
    "arbitro": "Manuel Jesús Orellana",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo_0.pdf"
   },
   {
    "fecha": "2026-12-06",
@@ -3359,7 +3363,7 @@
    "visitante": "Betis",
    "textoPDF": "Club Atlético de Madrid Real Betis Balompié",
    "arbitro": "Adrián Cordero",
-   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo_0.pdf"
   }
  ]
 }

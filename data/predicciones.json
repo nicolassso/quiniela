@@ -405,7 +405,10 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
+  "resultado": [
+   0,
+   0
+  ],
   "enJuego": false
  },
  "401882292": {
@@ -844,7 +847,10 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
+  "resultado": [
+   1,
+   0
+  ],
   "enJuego": false
  },
  "401882698": {
@@ -1342,7 +1348,7 @@
   ],
   "probModelo": [
    0.059,
-   0.095,
+   0.096,
    0.845
   ],
   "probCuotas": [
@@ -1993,7 +1999,10 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
+  "resultado": [
+   3,
+   1
+  ],
   "enJuego": false
  },
  "401882778": {
@@ -2010,7 +2019,7 @@
    0.139
   ],
   "probModelo": [
-   0.592,
+   0.591,
    0.218,
    0.19
   ],
@@ -2266,7 +2275,10 @@
    ],
    "efecto": 0.06
   },
-  "resultado": null,
+  "resultado": [
+   2,
+   1
+  ],
   "enJuego": false
  },
  "401882780": {
@@ -2431,8 +2443,11 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
-  "enJuego": true
+  "resultado": [
+   1,
+   2
+  ],
+  "enJuego": false
  },
  "401882781": {
   "id": "401882781",
@@ -2926,7 +2941,10 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
+  "resultado": [
+   4,
+   1
+  ],
   "enJuego": false
  },
  "401882784": {
@@ -4581,7 +4599,10 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
+  "resultado": [
+   1,
+   1
+  ],
   "enJuego": false
  },
  "401883096": {
@@ -4718,8 +4739,11 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
-  "enJuego": true
+  "resultado": [
+   2,
+   0
+  ],
+  "enJuego": false
  },
  "401883097": {
   "id": "401883097",
@@ -5025,7 +5049,7 @@
   "probModelo": [
    0.526,
    0.27,
-   0.203
+   0.204
   ],
   "probCuotas": [
    0.542,
@@ -5975,7 +5999,7 @@
    0.511
   ],
   "probModelo": [
-   0.25,
+   0.251,
    0.273,
    0.476
   ],

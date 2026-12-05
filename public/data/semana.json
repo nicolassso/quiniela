@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-05T14:25:57.097Z",
+ "actualizado": "2026-12-05T22:20:26.241Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 275,
  "aciertos": {
-  "partidos": 37,
-  "acertados": 19,
+  "partidos": 45,
+  "acertados": 24,
   "desde": "2026-11-29"
  },
  "partidos": [
@@ -3005,8 +3005,11 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
-   "enJuego": true
+   "resultado": [
+    1,
+    2
+   ],
+   "enJuego": false
   },
   {
    "id": "401883096",
@@ -3142,8 +3145,11 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
-   "enJuego": true
+   "resultado": [
+    2,
+    0
+   ],
+   "enJuego": false
   },
   {
    "id": "401882779",
@@ -3307,7 +3313,10 @@
     ],
     "efecto": 0.06
    },
-   "resultado": null,
+   "resultado": [
+    2,
+    1
+   ],
    "enJuego": false
   },
   {
@@ -3436,7 +3445,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    0,
+    0
+   ],
    "enJuego": false
   },
   {
@@ -3601,7 +3613,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    3,
+    1
+   ],
    "enJuego": false
   },
   {
@@ -3759,7 +3774,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    1,
+    0
+   ],
    "enJuego": false
   },
   {
@@ -3924,7 +3942,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    4,
+    1
+   ],
    "enJuego": false
   },
   {
@@ -4082,7 +4103,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    1,
+    1
+   ],
    "enJuego": false
   },
   {
@@ -4264,7 +4288,7 @@
     0.511
    ],
    "probModelo": [
-    0.25,
+    0.251,
     0.273,
     0.476
    ],
@@ -4560,7 +4584,7 @@
    "probModelo": [
     0.526,
     0.27,
-    0.203
+    0.204
    ],
    "probCuotas": [
     0.542,
@@ -5787,7 +5811,7 @@
     0.139
    ],
    "probModelo": [
-    0.592,
+    0.591,
     0.218,
     0.19
    ],
@@ -7181,7 +7205,7 @@
    ],
    "probModelo": [
     0.059,
-    0.095,
+    0.096,
     0.845
    ],
    "probCuotas": [
