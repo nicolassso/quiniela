@@ -123,9 +123,9 @@
   "hora": "2026-12-06T17:30:00.000Z",
   "competicion": "esp.2",
   "prob": [
-   0.404,
-   0.289,
-   0.307
+   0.394,
+   0.29,
+   0.316
   ],
   "probModelo": [
    0.351,
@@ -145,15 +145,15 @@
   "fuenteCuotas": "media de varias casas",
   "signo": "1",
   "golesEsperados": [
-   1.35,
+   1.3,
    1.15
   ],
   "pleno": {
    "local": [
-    0.259,
-    0.35,
-    0.236,
-    0.155
+    0.273,
+    0.354,
+    0.23,
+    0.143
    ],
    "visitante": [
     0.317,
@@ -167,7 +167,7 @@
     1,
     1
    ],
-   "prob": 0.138
+   "prob": 0.139
   },
   "sinDatos": [
    false,
@@ -248,7 +248,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Eder Mallo",
+   "partidos": 9,
+   "efecto": -0.024818181818181826,
+   "pct": [
+    0.3333333333333333,
+    0.1111111111111111,
+    0.5555555555555556
+   ],
+   "local": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   },
+   "visitante": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -396,9 +417,9 @@
   "hora": "2026-12-06T17:30:00.000Z",
   "competicion": "esp.2",
   "prob": [
-   0.323,
-   0.27,
-   0.407
+   0.352,
+   0.271,
+   0.377
   ],
   "probModelo": [
    0.259,
@@ -418,21 +439,21 @@
   "fuenteCuotas": "media de varias casas",
   "signo": "2",
   "golesEsperados": [
-   1.3,
-   1.5
+   1.4,
+   1.45
   ],
   "pleno": {
    "local": [
-    0.273,
-    0.354,
-    0.23,
-    0.143
+    0.247,
+    0.345,
+    0.242,
+    0.167
    ],
    "visitante": [
-    0.223,
-    0.335,
-    0.251,
-    0.191
+    0.235,
+    0.34,
+    0.247,
+    0.179
    ]
   },
   "marcador": {
@@ -440,7 +461,7 @@
     1,
     1
    ],
-   "prob": 0.128
+   "prob": 0.127
   },
   "sinDatos": [
    false,
@@ -500,7 +521,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Andrés Fuentes",
+   "partidos": 8,
+   "efecto": 0.08,
+   "pct": [
+    0.875,
+    0,
+    0.125
+   ],
+   "local": {
+    "partidos": 1,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 1
+   },
+   "visitante": {
+    "partidos": 1,
+    "ganados": 1,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -1294,9 +1336,9 @@
   "hora": "2026-12-12T17:30:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.076,
-   0.104,
-   0.82
+   0.077,
+   0.105,
+   0.818
   ],
   "probModelo": [
    0.059,
@@ -1305,13 +1347,13 @@
   ],
   "probCuotas": [
    0.079,
-   0.105,
-   0.817
+   0.106,
+   0.815
   ],
   "cuotas": [
    12,
    9,
-   1.15
+   1.17
   ],
   "fuenteCuotas": "DraftKings (vía ESPN)",
   "signo": "2",
@@ -2071,9 +2113,9 @@
   "hora": "2026-12-05T15:15:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.518,
-   0.253,
-   0.229
+   0.54,
+   0.249,
+   0.212
   ],
   "probModelo": [
    0.474,
@@ -2093,21 +2135,21 @@
   "fuenteCuotas": "media de varias casas",
   "signo": "1",
   "golesEsperados": [
-   1.7,
-   1.05
+   1.75,
+   1
   ],
   "pleno": {
    "local": [
-    0.183,
-    0.311,
-    0.264,
-    0.243
+    0.174,
+    0.304,
+    0.266,
+    0.256
    ],
    "visitante": [
-    0.35,
-    0.367,
-    0.193,
-    0.09
+    0.368,
+    0.368,
+    0.184,
+    0.08
    ]
   },
   "marcador": {
@@ -2115,7 +2157,7 @@
     1,
     1
    ],
-   "prob": 0.123
+   "prob": 0.121
   },
   "sinDatos": [
    false,
@@ -2212,10 +2254,17 @@
    }
   },
   "bajas": {
-   "fuente": null,
-   "local": [],
-   "visitante": [],
-   "efecto": 0
+   "fuente": "alineación confirmada",
+   "local": [
+    "Sergio Camello",
+    "Óscar Valentín"
+   ],
+   "visitante": [
+    "Manu Sánchez",
+    "Orio Rey",
+    "Enzo Bardeli"
+   ],
+   "efecto": 0.06
   },
   "resultado": null,
   "enJuego": false
@@ -2383,7 +2432,7 @@
    "efecto": 0
   },
   "resultado": null,
-  "enJuego": false
+  "enJuego": true
  },
  "401882781": {
   "id": "401882781",
@@ -2394,9 +2443,9 @@
   "hora": "2026-12-06T13:00:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.457,
-   0.276,
-   0.267
+   0.471,
+   0.274,
+   0.255
   ],
   "probModelo": [
    0.368,
@@ -2417,7 +2466,7 @@
   "signo": "1",
   "golesEsperados": [
    1.5,
-   1.1
+   1.05
   ],
   "pleno": {
    "local": [
@@ -2427,10 +2476,10 @@
     0.191
    ],
    "visitante": [
-    0.333,
-    0.366,
-    0.201,
-    0.1
+    0.35,
+    0.367,
+    0.193,
+    0.09
    ]
   },
   "marcador": {
@@ -2438,7 +2487,7 @@
     1,
     1
    ],
-   "prob": 0.132
+   "prob": 0.133
   },
   "sinDatos": [
    false,
@@ -2519,7 +2568,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Mateo Busquets",
+   "partidos": 6,
+   "efecto": 0.038233766233766224,
+   "pct": [
+    0.6666666666666666,
+    0,
+    0.3333333333333333
+   ],
+   "local": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   },
+   "visitante": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -2538,12 +2608,12 @@
   "hora": "2026-12-06T17:30:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.376,
+   0.379,
    0.327,
-   0.297
+   0.294
   ],
   "probModelo": [
-   0.317,
+   0.318,
    0.375,
    0.308
   ],
@@ -2663,7 +2733,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Manuel Jesús Orellana",
+   "partidos": 6,
+   "efecto": 0.009662337662337659,
+   "pct": [
+    0.5,
+    0.5,
+    0
+   ],
+   "local": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   },
+   "visitante": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -2847,9 +2938,9 @@
   "hora": "2026-12-06T20:00:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.585,
-   0.22,
-   0.195
+   0.588,
+   0.219,
+   0.193
   ],
   "probModelo": [
    0.578,
@@ -2869,21 +2960,21 @@
   "fuenteCuotas": "media de varias casas",
   "signo": "1",
   "golesEsperados": [
-   1.9,
-   1
+   2,
+   1.05
   ],
   "pleno": {
    "local": [
-    0.15,
-    0.284,
-    0.27,
-    0.296
+    0.135,
+    0.271,
+    0.271,
+    0.323
    ],
    "visitante": [
-    0.368,
-    0.368,
-    0.184,
-    0.08
+    0.35,
+    0.367,
+    0.193,
+    0.09
    ]
   },
   "marcador": {
@@ -2891,7 +2982,7 @@
     1,
     1
    ],
-   "prob": 0.113
+   "prob": 0.107
   },
   "sinDatos": [
    false,
@@ -2972,7 +3063,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Adrián Cordero",
+   "partidos": 4,
+   "efecto": 0.00711961722488038,
+   "pct": [
+    0.5,
+    0.5,
+    0
+   ],
+   "local": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   },
+   "visitante": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -2991,9 +3103,9 @@
   "hora": "2026-12-06T15:15:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.185,
-   0.21,
-   0.605
+   0.188,
+   0.211,
+   0.601
   ],
   "probModelo": [
    0.18,
@@ -3013,21 +3125,21 @@
   "fuenteCuotas": "media de varias casas",
   "signo": "2",
   "golesEsperados": [
-   1,
-   2
+   1.05,
+   2.05
   ],
   "pleno": {
    "local": [
-    0.368,
-    0.368,
-    0.184,
-    0.08
+    0.35,
+    0.367,
+    0.193,
+    0.09
    ],
    "visitante": [
-    0.135,
+    0.129,
+    0.264,
     0.271,
-    0.271,
-    0.323
+    0.337
    ]
   },
   "marcador": {
@@ -3035,7 +3147,7 @@
     1,
     1
    ],
-   "prob": 0.108
+   "prob": 0.105
   },
   "sinDatos": [
    false,
@@ -3116,7 +3228,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Víctor García",
+   "partidos": 6,
+   "efecto": 0.009662337662337659,
+   "pct": [
+    0.5,
+    0.5,
+    0
+   ],
+   "local": {
+    "partidos": 1,
+    "ganados": 0,
+    "empatados": 1,
+    "perdidos": 0
+   },
+   "visitante": {
+    "partidos": 1,
+    "ganados": 1,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -4586,7 +4719,7 @@
    "efecto": 0
   },
   "resultado": null,
-  "enJuego": false
+  "enJuego": true
  },
  "401883097": {
   "id": "401883097",
@@ -4597,9 +4730,9 @@
   "hora": "2026-12-06T20:00:00.000Z",
   "competicion": "esp.2",
   "prob": [
-   0.548,
-   0.246,
-   0.206
+   0.552,
+   0.245,
+   0.203
   ],
   "probModelo": [
    0.58,
@@ -4722,7 +4855,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Gorka Etayo",
+   "partidos": 8,
+   "efecto": 0.011762845849802367,
+   "pct": [
+    0.5,
+    0.125,
+    0.375
+   ],
+   "local": {
+    "partidos": 1,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 1
+   },
+   "visitante": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -4866,7 +5020,7 @@
   "prob": [
    0.541,
    0.25,
-   0.21
+   0.209
   ],
   "probModelo": [
    0.526,
@@ -4989,7 +5143,28 @@
     }
    ]
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Rafael Sánchez",
+   "partidos": 9,
+   "efecto": 0.00018181818181817048,
+   "pct": [
+    0.4444444444444444,
+    0.5555555555555556,
+    0
+   ],
+   "local": {
+    "partidos": 1,
+    "ganados": 0,
+    "empatados": 1,
+    "perdidos": 0
+   },
+   "visitante": {
+    "partidos": 1,
+    "ganados": 1,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],
@@ -5468,12 +5643,12 @@
   "prob": [
    0.268,
    0.277,
-   0.456
+   0.455
   ],
   "probModelo": [
    0.268,
    0.277,
-   0.456
+   0.455
   ],
   "probCuotas": null,
   "cuotas": null,
@@ -5795,9 +5970,9 @@
   "hora": "2026-12-06T13:00:00.000Z",
   "competicion": "esp.2",
   "prob": [
-   0.229,
-   0.256,
-   0.515
+   0.232,
+   0.257,
+   0.511
   ],
   "probModelo": [
    0.25,
@@ -5818,7 +5993,7 @@
   "signo": "2",
   "golesEsperados": [
    1.05,
-   1.7
+   1.65
   ],
   "pleno": {
    "local": [
@@ -5828,10 +6003,10 @@
     0.09
    ],
    "visitante": [
-    0.183,
-    0.311,
-    0.264,
-    0.243
+    0.192,
+    0.317,
+    0.261,
+    0.23
    ]
   },
   "marcador": {
@@ -5839,7 +6014,7 @@
     1,
     1
    ],
-   "prob": 0.123
+   "prob": 0.126
   },
   "sinDatos": [
    false,
@@ -5884,7 +6059,28 @@
    "ganaVisitante": 0,
    "partidos": []
   },
-  "arbitro": null,
+  "arbitro": {
+   "nombre": "Dámaso Arcediano",
+   "partidos": 6,
+   "efecto": 0.009662337662337659,
+   "pct": [
+    0.5,
+    0.16666666666666666,
+    0.3333333333333333
+   ],
+   "local": {
+    "partidos": 1,
+    "ganados": 0,
+    "empatados": 1,
+    "perdidos": 0
+   },
+   "visitante": {
+    "partidos": 0,
+    "ganados": 0,
+    "empatados": 0,
+    "perdidos": 0
+   }
+  },
   "bajas": {
    "fuente": null,
    "local": [],

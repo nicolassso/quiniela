@@ -143,7 +143,9 @@
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_viernes.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_15_-_grupo_1_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_15_-_grupo_1_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
  ],
  "partidos": [
   {
@@ -3277,6 +3279,87 @@
    "textoPDF": "FC Barcelona RC Celta de Vigo",
    "arbitro": "José María Sánchez",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP2",
+   "local": "Celta B",
+   "visitante": "Mallorca",
+   "textoPDF": "RC Celta Fortuna RCD Mallorca",
+   "arbitro": "Dámaso Arcediano",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP2",
+   "local": "Castellon",
+   "visitante": "Almeria",
+   "textoPDF": "CD Castellón UD Almería",
+   "arbitro": "Rafael Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP2",
+   "local": "Ceuta",
+   "visitante": "Albacete",
+   "textoPDF": "AD Ceuta FC Albacete Balompié",
+   "arbitro": "Andrés Fuentes",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP2",
+   "local": "Sp Gijon",
+   "visitante": "Granada",
+   "textoPDF": "Real Sporting de Gijón Granada CF",
+   "arbitro": "Eder Mallo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP2",
+   "local": "Girona",
+   "visitante": "Valladolid",
+   "textoPDF": "Girona FC Real Valladolid CF",
+   "arbitro": "Gorka Etayo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo8.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP1",
+   "local": "Osasuna",
+   "visitante": "Elche",
+   "textoPDF": "Club Atlético Osasuna Elche CF",
+   "arbitro": "Mateo Busquets",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP1",
+   "local": "Ath Bilbao",
+   "visitante": "Real Madrid",
+   "textoPDF": "Athletic Club Real Madrid CF",
+   "arbitro": "Víctor García",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP1",
+   "local": "Getafe",
+   "visitante": "Valencia",
+   "textoPDF": "Getafe CF Valencia CF",
+   "arbitro": "Manuel Jesús Orellana",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-06",
+   "comp": "SP1",
+   "local": "Ath Madrid",
+   "visitante": "Betis",
+   "textoPDF": "Club Atlético de Madrid Real Betis Balompié",
+   "arbitro": "Adrián Cordero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo.pdf"
   }
  ]
 }
