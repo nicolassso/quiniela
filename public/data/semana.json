@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T03:59:05.629Z",
+ "actualizado": "2026-12-06T13:35:29.962Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 275,
  "aciertos": {
@@ -2341,7 +2341,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401883302",
@@ -2470,7 +2470,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401882785",
@@ -3615,9 +3615,9 @@
    "hora": "2026-12-07T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.514,
-    0.269,
-    0.217
+    0.499,
+    0.272,
+    0.229
    ],
    "probModelo": [
     0.504,
@@ -3637,15 +3637,15 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "1",
    "golesEsperados": [
-    1.55,
+    1.45,
     0.9
    ],
    "pleno": {
     "local": [
-     0.212,
-     0.329,
-     0.255,
-     0.204
+     0.235,
+     0.34,
+     0.247,
+     0.179
     ],
     "visitante": [
      0.407,
@@ -3659,7 +3659,7 @@
      1,
      1
     ],
-    "prob": 0.13
+    "prob": 0.134
    },
    "sinDatos": [
     false,
@@ -3733,7 +3733,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Daniel Palencia",
+    "partidos": 8,
+    "efecto": -0.04041106719367589,
+    "pct": [
+     0.25,
+     0.375,
+     0.375
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -3752,9 +3773,9 @@
    "hora": "2026-12-07T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.525,
-    0.236,
-    0.239
+    0.554,
+    0.231,
+    0.215
    ],
    "probModelo": [
     0.456,
@@ -3774,21 +3795,21 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "1",
    "golesEsperados": [
-    2,
-    1.3
+    2.1,
+    1.25
    ],
    "pleno": {
     "local": [
-     0.135,
-     0.271,
-     0.271,
-     0.323
+     0.122,
+     0.257,
+     0.27,
+     0.35
     ],
     "visitante": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
+     0.287,
+     0.358,
+     0.224,
+     0.132
     ]
    },
    "marcador": {
@@ -3796,7 +3817,7 @@
      1,
      1
     ],
-    "prob": 0.104
+    "prob": 0.099
    },
    "sinDatos": [
     false,
@@ -3856,7 +3877,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Gonzalo Romero",
+    "partidos": 7,
+    "efecto": 0.07894214876033057,
+    "pct": [
+     0.8571428571428571,
+     0.14285714285714285,
+     0
+    ],
+    "local": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -3875,9 +3917,9 @@
    "hora": "2026-12-07T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.652,
+    0.651,
     0.209,
-    0.139
+    0.14
    ],
    "probModelo": [
     0.591,
@@ -3897,29 +3939,29 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "1",
    "golesEsperados": [
-    2.3,
-    1
+    2.2,
+    0.95
    ],
    "pleno": {
     "local": [
-     0.1,
-     0.231,
-     0.265,
-     0.404
+     0.111,
+     0.244,
+     0.268,
+     0.377
     ],
     "visitante": [
-     0.368,
-     0.368,
-     0.184,
-     0.08
+     0.387,
+     0.367,
+     0.175,
+     0.071
     ]
    },
    "marcador": {
     "goles": [
      2,
-     1
+     0
     ],
-    "prob": 0.098
+    "prob": 0.104
    },
    "sinDatos": [
     false,
@@ -3964,7 +4006,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Francisco José Hernández",
+    "partidos": 7,
+    "efecto": -0.002876033057851249,
+    "pct": [
+     0.42857142857142855,
+     0.2857142857142857,
+     0.2857142857142857
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -4772,7 +4835,7 @@
    "probModelo": [
     0.358,
     0.275,
-    0.367
+    0.366
    ],
    "probCuotas": [
     0.37,
@@ -5376,9 +5439,9 @@
    "hora": "2026-12-12T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.52,
-    0.256,
-    0.224
+    0.51,
+    0.259,
+    0.231
    ],
    "probModelo": [
     0.558,
@@ -5386,14 +5449,14 @@
     0.2
    ],
    "probCuotas": [
-    0.516,
-    0.258,
-    0.226
+    0.505,
+    0.261,
+    0.234
    ],
    "cuotas": [
-    1.8,
-    3.6,
-    4.1
+    1.83,
+    3.55,
+    3.95
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
@@ -5499,8 +5562,8 @@
    "hora": "2026-12-12T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.677,
-    0.174,
+    0.676,
+    0.175,
     0.149
    ],
    "probModelo": [
@@ -5509,12 +5572,12 @@
     0.18
    ],
    "probCuotas": [
-    0.683,
-    0.172,
-    0.145
+    0.682,
+    0.173,
+    0.146
    ],
    "cuotas": [
-    1.38,
+    1.39,
     5.5,
     6.5
    ],
@@ -6097,12 +6160,12 @@
    "prob": [
     0.369,
     0.288,
-    0.343
+    0.342
    ],
    "probModelo": [
     0.369,
     0.288,
-    0.343
+    0.342
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -6583,9 +6646,9 @@
    "hora": "2026-12-13T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.818,
-    0.112,
-    0.07
+    0.836,
+    0.102,
+    0.062
    ],
    "probModelo": [
     0.827,
@@ -6593,33 +6656,33 @@
     0.049
    ],
    "probCuotas": [
-    0.817,
-    0.111,
-    0.072
+    0.837,
+    0.1,
+    0.063
    ],
    "cuotas": [
-    1.15,
-    8.5,
-    13
+    1.13,
+    9.5,
+    15
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    2.85,
-    0.7
+    2.95,
+    0.65
    ],
    "pleno": {
     "local": [
-     0.058,
-     0.165,
-     0.235,
-     0.542
+     0.052,
+     0.154,
+     0.228,
+     0.565
     ],
     "visitante": [
-     0.497,
-     0.348,
-     0.122,
-     0.034
+     0.522,
+     0.339,
+     0.11,
+     0.028
     ]
    },
    "marcador": {
@@ -6627,7 +6690,7 @@
      2,
      0
     ],
-    "prob": 0.117
+    "prob": 0.119
    },
    "sinDatos": [
     false,

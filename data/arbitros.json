@@ -149,7 +149,9 @@
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado_0.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_lunes.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_lunes.pdf"
  ],
  "partidos": [
   {
@@ -3364,6 +3366,33 @@
    "textoPDF": "Club Atlético de Madrid Real Betis Balompié",
    "arbitro": "Adrián Cordero",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_domingo_0.pdf"
+  },
+  {
+   "fecha": "2026-12-07",
+   "comp": "SP2",
+   "local": "Burgos",
+   "visitante": "Cadiz",
+   "textoPDF": "Burgos CF Cádiz CF",
+   "arbitro": "Daniel Palencia",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_lunes.pdf"
+  },
+  {
+   "fecha": "2026-12-07",
+   "comp": "SP2",
+   "local": "Cordoba",
+   "visitante": "Las Palmas",
+   "textoPDF": "Córdoba CF UD Las Palmas",
+   "arbitro": "Gonzalo Romero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_lunes.pdf"
+  },
+  {
+   "fecha": "2026-12-07",
+   "comp": "SP1",
+   "local": "Sevilla",
+   "visitante": "Malaga",
+   "textoPDF": "Sevilla FC Málaga CF",
+   "arbitro": "Francisco José Hernández",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_lunes.pdf"
   }
  ]
 }
