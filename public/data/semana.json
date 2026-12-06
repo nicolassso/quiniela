@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T22:20:26.241Z",
+ "actualizado": "2026-12-06T03:59:05.629Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 275,
  "aciertos": {
@@ -8,1937 +8,6 @@
   "desde": "2026-11-29"
  },
  "partidos": [
-  {
-   "id": "401936412",
-   "local": "Ceuta",
-   "visitante": "Cádiz",
-   "equipoLocal": "Ceuta",
-   "equipoVisitante": "Cadiz",
-   "hora": "2026-12-02T17:30:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.377,
-    0.284,
-    0.339
-   ],
-   "probModelo": [
-    0.301,
-    0.272,
-    0.426
-   ],
-   "probCuotas": [
-    0.354,
-    0.285,
-    0.361
-   ],
-   "cuotas": [
-    2.7,
-    3.35,
-    2.65
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "1",
-   "golesEsperados": [
-    1.4,
-    1.3
-   ],
-   "pleno": {
-    "local": [
-     0.247,
-     0.345,
-     0.242,
-     0.167
-    ],
-    "visitante": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.132
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Segunda",
-     "pos": 22,
-     "pts": 5,
-     "pj": 16,
-     "gf": 13,
-     "gc": 38,
-     "racha": [
-      "D",
-      "D",
-      "D",
-      "D",
-      "D"
-     ]
-    },
-    "visitante": {
-     "division": "Segunda",
-     "pos": 19,
-     "pts": 14,
-     "pj": 16,
-     "gf": 21,
-     "gc": 22,
-     "racha": [
-      "D",
-      "D",
-      "E",
-      "V",
-      "D"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 3,
-    "ganaLocal": 1,
-    "empates": 1,
-    "ganaVisitante": 1,
-    "partidos": [
-     {
-      "fecha": "2026-10-25",
-      "local": "Cadiz",
-      "visitante": "Ceuta",
-      "gl": 3,
-      "gv": 1
-     },
-     {
-      "fecha": "2026-03-28",
-      "local": "Ceuta",
-      "visitante": "Cadiz",
-      "gl": 2,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-09-28",
-      "local": "Cadiz",
-      "visitante": "Ceuta",
-      "gl": 0,
-      "gv": 0
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "Gonzalo Romero",
-    "partidos": 7,
-    "efecto": 0.07902097902097902,
-    "pct": [
-     0.8571428571428571,
-     0.14285714285714285,
-     0
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 1
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    2
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401882698",
-   "local": "Real Sociedad",
-   "visitante": "Real Madrid",
-   "equipoLocal": "Sociedad",
-   "equipoVisitante": "Real Madrid",
-   "hora": "2026-12-02T18:00:00.000Z",
-   "competicion": "esp.1",
-   "prob": [
-    0.165,
-    0.183,
-    0.652
-   ],
-   "probModelo": [
-    0.175,
-    0.191,
-    0.633
-   ],
-   "probCuotas": [
-    0.162,
-    0.181,
-    0.657
-   ],
-   "cuotas": [
-    5.81,
-    5.19,
-    1.43
-   ],
-   "fuenteCuotas": "media de varias casas",
-   "signo": "2",
-   "golesEsperados": [
-    1.25,
-    2.55
-   ],
-   "pleno": {
-    "local": [
-     0.287,
-     0.358,
-     0.224,
-     0.132
-    ],
-    "visitante": [
-     0.078,
-     0.199,
-     0.254,
-     0.469
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     2
-    ],
-    "prob": 0.091
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Primera",
-     "pos": 6,
-     "pts": 22,
-     "pj": 14,
-     "gf": 25,
-     "gc": 27,
-     "racha": [
-      "V",
-      "D",
-      "V",
-      "D",
-      "D"
-     ]
-    },
-    "visitante": {
-     "division": "Primera",
-     "pos": 3,
-     "pts": 33,
-     "pj": 14,
-     "gf": 34,
-     "gc": 13,
-     "racha": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "D"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 8,
-    "ganaLocal": 1,
-    "empates": 0,
-    "ganaVisitante": 7,
-    "partidos": [
-     {
-      "fecha": "2026-08-26",
-      "local": "Real Madrid",
-      "visitante": "Sociedad",
-      "gl": 4,
-      "gv": 1
-     },
-     {
-      "fecha": "2026-02-14",
-      "local": "Real Madrid",
-      "visitante": "Sociedad",
-      "gl": 4,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-09-13",
-      "local": "Sociedad",
-      "visitante": "Real Madrid",
-      "gl": 1,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-05-24",
-      "local": "Real Madrid",
-      "visitante": "Sociedad",
-      "gl": 2,
-      "gv": 0
-     },
-     {
-      "fecha": "2024-09-14",
-      "local": "Sociedad",
-      "visitante": "Real Madrid",
-      "gl": 0,
-      "gv": 2
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "José María Sánchez",
-    "partidos": 6,
-    "efecto": 0.009733124018838307,
-    "pct": [
-     0.5,
-     0.16666666666666666,
-     0.3333333333333333
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 1,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    0,
-    4
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936415",
-   "local": "Portugalete",
-   "visitante": "Deportivo",
-   "equipoLocal": "Portugalete",
-   "equipoVisitante": "La Coruna",
-   "hora": "2026-12-02T18:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.254,
-    0.279,
-    0.467
-   ],
-   "probModelo": [
-    0.255,
-    0.279,
-    0.466
-   ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
-   "signo": "2",
-   "golesEsperados": [
-    1.05,
-    1.5
-   ],
-   "pleno": {
-    "local": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
-    ],
-    "visitante": [
-     0.223,
-     0.335,
-     0.251,
-     0.191
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.133
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Primera",
-     "pos": 13,
-     "pts": 15,
-     "pj": 14,
-     "gf": 17,
-     "gc": 22,
-     "racha": [
-      "D",
-      "V",
-      "E",
-      "D",
-      "D"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 0,
-    "ganaLocal": 0,
-    "empates": 0,
-    "ganaVisitante": 0,
-    "partidos": []
-   },
-   "arbitro": {
-    "nombre": "Francisco José Hernández",
-    "partidos": 7,
-    "efecto": -0.0027972027972027976,
-    "pct": [
-     0.42857142857142855,
-     0.2857142857142857,
-     0.2857142857142857
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    2,
-    3
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936423",
-   "local": "Sant Andreu",
-   "visitante": "Eibar",
-   "equipoLocal": "Sant Andreu",
-   "equipoVisitante": "Eibar",
-   "hora": "2026-12-02T18:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.276,
-    0.262,
-    0.462
-   ],
-   "probModelo": [
-    0.204,
-    0.268,
-    0.528
-   ],
-   "probCuotas": [
-    0.285,
-    0.261,
-    0.454
-   ],
-   "cuotas": [
-    3.35,
-    3.65,
-    2.1
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "2",
-   "golesEsperados": [
-    1.15,
-    1.55
-   ],
-   "pleno": {
-    "local": [
-     0.317,
-     0.364,
-     0.209,
-     0.11
-    ],
-    "visitante": [
-     0.212,
-     0.329,
-     0.255,
-     0.204
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.129
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Segunda",
-     "pos": 5,
-     "pts": 27,
-     "pj": 15,
-     "gf": 26,
-     "gc": 17,
-     "racha": [
-      "D",
-      "E",
-      "E",
-      "D",
-      "V"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 0,
-    "ganaLocal": 0,
-    "empates": 0,
-    "ganaVisitante": 0,
-    "partidos": []
-   },
-   "arbitro": null,
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    3,
-    0
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936425",
-   "local": "Almería",
-   "visitante": "Granada",
-   "equipoLocal": "Almeria",
-   "equipoVisitante": "Granada",
-   "hora": "2026-12-02T19:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.458,
-    0.266,
-    0.276
-   ],
-   "probModelo": [
-    0.539,
-    0.246,
-    0.215
-   ],
-   "probCuotas": [
-    0.466,
-    0.265,
-    0.269
-   ],
-   "cuotas": [
-    2.05,
-    3.6,
-    3.55
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "1",
-   "golesEsperados": [
-    1.65,
-    1.25
-   ],
-   "pleno": {
-    "local": [
-     0.192,
-     0.317,
-     0.261,
-     0.23
-    ],
-    "visitante": [
-     0.287,
-     0.358,
-     0.224,
-     0.132
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.123
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Segunda",
-     "pos": 1,
-     "pts": 38,
-     "pj": 16,
-     "gf": 30,
-     "gc": 13,
-     "racha": [
-      "E",
-      "V",
-      "V",
-      "V",
-      "V"
-     ]
-    },
-    "visitante": {
-     "division": "Segunda",
-     "pos": 3,
-     "pts": 30,
-     "pj": 15,
-     "gf": 25,
-     "gc": 16,
-     "racha": [
-      "V",
-      "V",
-      "V",
-      "E",
-      "V"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 6,
-    "ganaLocal": 3,
-    "empates": 2,
-    "ganaVisitante": 1,
-    "partidos": [
-     {
-      "fecha": "2026-04-26",
-      "local": "Granada",
-      "visitante": "Almeria",
-      "gl": 2,
-      "gv": 4
-     },
-     {
-      "fecha": "2026-01-03",
-      "local": "Almeria",
-      "visitante": "Granada",
-      "gl": 3,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-04-05",
-      "local": "Granada",
-      "visitante": "Almeria",
-      "gl": 3,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-11-30",
-      "local": "Almeria",
-      "visitante": "Granada",
-      "gl": 2,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-02-18",
-      "local": "Granada",
-      "visitante": "Almeria",
-      "gl": 1,
-      "gv": 1
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "José Luis Guzmán",
-    "partidos": 8,
-    "efecto": -0.04032489249880553,
-    "pct": [
-     0.25,
-     0.25,
-     0.5
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    0,
-    2
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936402",
-   "local": "CD Sabadell",
-   "visitante": "Sporting Gijón",
-   "equipoLocal": "Sabadell",
-   "equipoVisitante": "Sp Gijon",
-   "hora": "2026-12-02T19:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.393,
-    0.306,
-    0.3
-   ],
-   "probModelo": [
-    0.365,
-    0.367,
-    0.268
-   ],
-   "probCuotas": [
-    0.423,
-    0.297,
-    0.28
-   ],
-   "cuotas": [
-    2.25,
-    3.2,
-    3.4
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "1",
-   "golesEsperados": [
-    1.15,
-    0.95
-   ],
-   "pleno": {
-    "local": [
-     0.317,
-     0.364,
-     0.209,
-     0.11
-    ],
-    "visitante": [
-     0.387,
-     0.367,
-     0.175,
-     0.071
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.144
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Segunda",
-     "pos": 13,
-     "pts": 20,
-     "pj": 16,
-     "gf": 13,
-     "gc": 14,
-     "racha": [
-      "D",
-      "E",
-      "D",
-      "E",
-      "E"
-     ]
-    },
-    "visitante": {
-     "division": "Segunda",
-     "pos": 10,
-     "pts": 23,
-     "pj": 16,
-     "gf": 16,
-     "gc": 20,
-     "racha": [
-      "V",
-      "D",
-      "E",
-      "D",
-      "D"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 3,
-    "ganaLocal": 0,
-    "empates": 2,
-    "ganaVisitante": 1,
-    "partidos": [
-     {
-      "fecha": "2026-08-17",
-      "local": "Sp Gijon",
-      "visitante": "Sabadell",
-      "gl": 0,
-      "gv": 0
-     },
-     {
-      "fecha": "2021-03-20",
-      "local": "Sabadell",
-      "visitante": "Sp Gijon",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2020-11-25",
-      "local": "Sp Gijon",
-      "visitante": "Sabadell",
-      "gl": 3,
-      "gv": 1
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "Manuel Ángel Pérez",
-    "partidos": 8,
-    "efecto": -0.06641184902054467,
-    "pct": [
-     0.125,
-     0.625,
-     0.25
-    ],
-    "local": {
-     "partidos": 1,
-     "ganados": 1,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    0,
-    3
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936405",
-   "local": "Cultural Leonesa",
-   "visitante": "Castellón",
-   "equipoLocal": "Cultural Leonesa",
-   "equipoVisitante": "Castellon",
-   "hora": "2026-12-02T19:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.237,
-    0.264,
-    0.5
-   ],
-   "probModelo": [
-    0.131,
-    0.244,
-    0.625
-   ],
-   "probCuotas": [
-    0.239,
-    0.261,
-    0.5
-   ],
-   "cuotas": [
-    4,
-    3.65,
-    1.91
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "2",
-   "golesEsperados": [
-    1,
-    1.55
-   ],
-   "pleno": {
-    "local": [
-     0.368,
-     0.368,
-     0.184,
-     0.08
-    ],
-    "visitante": [
-     0.212,
-     0.329,
-     0.255,
-     0.204
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.131
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Segunda",
-     "pos": 2,
-     "pts": 34,
-     "pj": 15,
-     "gf": 26,
-     "gc": 5,
-     "racha": [
-      "V",
-      "E",
-      "V",
-      "V",
-      "E"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 2,
-    "ganaLocal": 0,
-    "empates": 1,
-    "ganaVisitante": 1,
-    "partidos": [
-     {
-      "fecha": "2026-03-23",
-      "local": "Castellon",
-      "visitante": "Cultural Leonesa",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-09-20",
-      "local": "Cultural Leonesa",
-      "visitante": "Castellon",
-      "gl": 1,
-      "gv": 3
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "Daniel Miranda",
-    "partidos": 8,
-    "efecto": 0.03793597706641185,
-    "pct": [
-     0.625,
-     0.125,
-     0.25
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    0,
-    4
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936433",
-   "local": "Eldense",
-   "visitante": "Tenerife",
-   "equipoLocal": "Eldense",
-   "equipoVisitante": "Tenerife",
-   "hora": "2026-12-02T19:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.434,
-    0.302,
-    0.264
-   ],
-   "probModelo": [
-    0.492,
-    0.274,
-    0.233
-   ],
-   "probCuotas": [
-    0.398,
-    0.308,
-    0.294
-   ],
-   "cuotas": [
-    2.4,
-    3.1,
-    3.25
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "1",
-   "golesEsperados": [
-    1.35,
-    1
-   ],
-   "pleno": {
-    "local": [
-     0.259,
-     0.35,
-     0.236,
-     0.155
-    ],
-    "visitante": [
-     0.368,
-     0.368,
-     0.184,
-     0.08
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.139
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Segunda",
-     "pos": 14,
-     "pts": 20,
-     "pj": 16,
-     "gf": 18,
-     "gc": 23,
-     "racha": [
-      "D",
-      "D",
-      "V",
-      "D",
-      "V"
-     ]
-    },
-    "visitante": {
-     "division": "Segunda",
-     "pos": 15,
-     "pts": 19,
-     "pj": 15,
-     "gf": 17,
-     "gc": 21,
-     "racha": [
-      "E",
-      "E",
-      "V",
-      "E",
-      "D"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 4,
-    "ganaLocal": 2,
-    "empates": 0,
-    "ganaVisitante": 2,
-    "partidos": [
-     {
-      "fecha": "2025-01-25",
-      "local": "Tenerife",
-      "visitante": "Eldense",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-08-19",
-      "local": "Eldense",
-      "visitante": "Tenerife",
-      "gl": 2,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-02-19",
-      "local": "Tenerife",
-      "visitante": "Eldense",
-      "gl": 1,
-      "gv": 0
-     },
-     {
-      "fecha": "2023-12-02",
-      "local": "Eldense",
-      "visitante": "Tenerife",
-      "gl": 0,
-      "gv": 3
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "Alejandro Morilla",
-    "partidos": 9,
-    "efecto": 0.07527472527472527,
-    "pct": [
-     0.7777777777777778,
-     0.1111111111111111,
-     0.1111111111111111
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 1,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    2
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936403",
-   "local": "Mirandés",
-   "visitante": "Leganés",
-   "equipoLocal": "Mirandes",
-   "equipoVisitante": "Leganes",
-   "hora": "2026-12-02T19:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.353,
-    0.288,
-    0.359
-   ],
-   "probModelo": [
-    0.374,
-    0.291,
-    0.335
-   ],
-   "probCuotas": [
-    0.356,
-    0.287,
-    0.356
-   ],
-   "cuotas": [
-    2.7,
-    3.35,
-    2.7
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "2",
-   "golesEsperados": [
-    1.25,
-    1.25
-   ],
-   "pleno": {
-    "local": [
-     0.287,
-     0.358,
-     0.224,
-     0.132
-    ],
-    "visitante": [
-     0.287,
-     0.358,
-     0.224,
-     0.132
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.139
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Segunda",
-     "pos": 16,
-     "pts": 19,
-     "pj": 16,
-     "gf": 17,
-     "gc": 25,
-     "racha": [
-      "D",
-      "D",
-      "V",
-      "V",
-      "E"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 8,
-    "ganaLocal": 0,
-    "empates": 3,
-    "ganaVisitante": 5,
-    "partidos": [
-     {
-      "fecha": "2026-05-31",
-      "local": "Leganes",
-      "visitante": "Mirandes",
-      "gl": 1,
-      "gv": 0
-     },
-     {
-      "fecha": "2025-10-11",
-      "local": "Mirandes",
-      "visitante": "Leganes",
-      "gl": 0,
-      "gv": 0
-     },
-     {
-      "fecha": "2024-03-17",
-      "local": "Leganes",
-      "visitante": "Mirandes",
-      "gl": 4,
-      "gv": 0
-     },
-     {
-      "fecha": "2023-09-24",
-      "local": "Mirandes",
-      "visitante": "Leganes",
-      "gl": 1,
-      "gv": 3
-     },
-     {
-      "fecha": "2023-02-25",
-      "local": "Mirandes",
-      "visitante": "Leganes",
-      "gl": 0,
-      "gv": 0
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "Iosu Galech",
-    "partidos": 8,
-    "efecto": -0.014237935977066407,
-    "pct": [
-     0.375,
-     0.25,
-     0.375
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 0,
-     "empatados": 1,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    5,
-    4
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936404",
-   "local": "Zamora CF",
-   "visitante": "Real Valladolid",
-   "equipoLocal": "Zamora CF",
-   "equipoVisitante": "Valladolid",
-   "hora": "2026-12-02T19:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.319,
-    0.262,
-    0.419
-   ],
-   "probModelo": [
-    0.319,
-    0.274,
-    0.407
-   ],
-   "probCuotas": [
-    0.289,
-    0.258,
-    0.454
-   ],
-   "cuotas": [
-    3.3,
-    3.7,
-    2.1
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "2",
-   "golesEsperados": [
-    1.3,
-    1.5
-   ],
-   "pleno": {
-    "local": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
-    ],
-    "visitante": [
-     0.223,
-     0.335,
-     0.251,
-     0.191
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.128
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Segunda",
-     "pos": 11,
-     "pts": 22,
-     "pj": 16,
-     "gf": 26,
-     "gc": 23,
-     "racha": [
-      "V",
-      "V",
-      "D",
-      "E",
-      "V"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 0,
-    "ganaLocal": 0,
-    "empates": 0,
-    "ganaVisitante": 0,
-    "partidos": []
-   },
-   "arbitro": {
-    "nombre": "Andrés Fuentes",
-    "partidos": 8,
-    "efecto": 0.08,
-    "pct": [
-     0.875,
-     0,
-     0.125
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 1
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    0
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936416",
-   "local": "Arosa",
-   "visitante": "Celta Vigo",
-   "equipoLocal": "Arosa",
-   "equipoVisitante": "Celta",
-   "hora": "2026-12-02T20:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.084,
-    0.141,
-    0.775
-   ],
-   "probModelo": [
-    0.213,
-    0.296,
-    0.491
-   ],
-   "probCuotas": [
-    0.086,
-    0.136,
-    0.778
-   ],
-   "cuotas": [
-    11,
-    7,
-    1.22
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "2",
-   "golesEsperados": [
-    0.45,
-    2.15
-   ],
-   "pleno": {
-    "local": [
-     0.638,
-     0.287,
-     0.065,
-     0.011
-    ],
-    "visitante": [
-     0.116,
-     0.25,
-     0.269,
-     0.364
-    ]
-   },
-   "marcador": {
-    "goles": [
-     0,
-     2
-    ],
-    "prob": 0.172
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Primera",
-     "pos": 15,
-     "pts": 13,
-     "pj": 14,
-     "gf": 12,
-     "gc": 14,
-     "racha": [
-      "E",
-      "D",
-      "E",
-      "D",
-      "D"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 0,
-    "ganaLocal": 0,
-    "empates": 0,
-    "ganaVisitante": 0,
-    "partidos": []
-   },
-   "arbitro": {
-    "nombre": "Luis Bestard",
-    "partidos": 7,
-    "efecto": -0.08,
-    "pct": [
-     0,
-     0.42857142857142855,
-     0.5714285714285714
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    0
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936421",
-   "local": "Rayo Majadahonda",
-   "visitante": "Mallorca",
-   "equipoLocal": "Rayo Majadahonda",
-   "equipoVisitante": "Mallorca",
-   "hora": "2026-12-02T20:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.21,
-    0.254,
-    0.536
-   ],
-   "probModelo": [
-    0.205,
-    0.292,
-    0.503
-   ],
-   "probCuotas": [
-    0.212,
-    0.25,
-    0.538
-   ],
-   "cuotas": [
-    4.5,
-    3.8,
-    1.77
-   ],
-   "fuenteCuotas": "DraftKings (vía ESPN)",
-   "signo": "2",
-   "golesEsperados": [
-    0.9,
-    1.6
-   ],
-   "pleno": {
-    "local": [
-     0.407,
-     0.366,
-     0.165,
-     0.063
-    ],
-    "visitante": [
-     0.202,
-     0.323,
-     0.258,
-     0.217
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.128
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Segunda",
-     "pos": 9,
-     "pts": 25,
-     "pj": 15,
-     "gf": 18,
-     "gc": 10,
-     "racha": [
-      "E",
-      "V",
-      "E",
-      "E",
-      "E"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 0,
-    "ganaLocal": 0,
-    "empates": 0,
-    "ganaVisitante": 0,
-    "partidos": []
-   },
-   "arbitro": {
-    "nombre": "Alejandro Ojaos",
-    "partidos": 7,
-    "efecto": -0.0027972027972027976,
-    "pct": [
-     0.42857142857142855,
-     0.14285714285714285,
-     0.42857142857142855
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    1
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401936398",
-   "local": "Sestao",
-   "visitante": "Villarreal",
-   "equipoLocal": "Sestao",
-   "equipoVisitante": "Villarreal",
-   "hora": "2026-12-02T20:00:00.000Z",
-   "competicion": "esp.copa_del_rey",
-   "prob": [
-    0.133,
-    0.205,
-    0.662
-   ],
-   "probModelo": [
-    0.131,
-    0.204,
-    0.665
-   ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
-   "signo": "2",
-   "golesEsperados": [
-    0.9,
-    2.2
-   ],
-   "pleno": {
-    "local": [
-     0.407,
-     0.366,
-     0.165,
-     0.063
-    ],
-    "visitante": [
-     0.111,
-     0.244,
-     0.268,
-     0.377
-    ]
-   },
-   "marcador": {
-    "goles": [
-     0,
-     2
-    ],
-    "prob": 0.109
-   },
-   "sinDatos": [
-    true,
-    false
-   ],
-   "tabla": {
-    "local": null,
-    "visitante": {
-     "division": "Primera",
-     "pos": 10,
-     "pts": 18,
-     "pj": 14,
-     "gf": 21,
-     "gc": 19,
-     "racha": [
-      "V",
-      "D",
-      "V",
-      "D",
-      "V"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 0,
-    "ganaLocal": 0,
-    "empates": 0,
-    "ganaVisitante": 0,
-    "partidos": []
-   },
-   "arbitro": {
-    "nombre": "Manuel Jesús Orellana",
-    "partidos": 6,
-    "efecto": 0.009733124018838307,
-    "pct": [
-     0.5,
-     0.5,
-     0
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    2
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401882700",
-   "local": "Barcelona",
-   "visitante": "Atlético Madrid",
-   "equipoLocal": "Barcelona",
-   "equipoVisitante": "Ath Madrid",
-   "hora": "2026-12-02T20:30:00.000Z",
-   "competicion": "esp.1",
-   "prob": [
-    0.676,
-    0.173,
-    0.151
-   ],
-   "probModelo": [
-    0.67,
-    0.174,
-    0.156
-   ],
-   "probCuotas": [
-    0.678,
-    0.172,
-    0.15
-   ],
-   "cuotas": [
-    1.38,
-    5.43,
-    6.24
-   ],
-   "fuenteCuotas": "media de varias casas",
-   "signo": "1",
-   "golesEsperados": [
-    2.75,
-    1.3
-   ],
-   "pleno": {
-    "local": [
-     0.064,
-     0.176,
-     0.242,
-     0.518
-    ],
-    "visitante": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
-    ]
-   },
-   "marcador": {
-    "goles": [
-     2,
-     1
-    ],
-    "prob": 0.086
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Primera",
-     "pos": 1,
-     "pts": 39,
-     "pj": 14,
-     "gf": 56,
-     "gc": 16,
-     "racha": [
-      "D",
-      "V",
-      "V",
-      "V",
-      "V"
-     ]
-    },
-    "visitante": {
-     "division": "Primera",
-     "pos": 2,
-     "pts": 34,
-     "pj": 14,
-     "gf": 29,
-     "gc": 12,
-     "racha": [
-      "V",
-      "V",
-      "D",
-      "V",
-      "V"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 8,
-    "ganaLocal": 7,
-    "empates": 0,
-    "ganaVisitante": 1,
-    "partidos": [
-     {
-      "fecha": "2026-11-08",
-      "local": "Ath Madrid",
-      "visitante": "Barcelona",
-      "gl": 1,
-      "gv": 2
-     },
-     {
-      "fecha": "2026-04-04",
-      "local": "Ath Madrid",
-      "visitante": "Barcelona",
-      "gl": 1,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-12-02",
-      "local": "Barcelona",
-      "visitante": "Ath Madrid",
-      "gl": 3,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-03-16",
-      "local": "Ath Madrid",
-      "visitante": "Barcelona",
-      "gl": 2,
-      "gv": 4
-     },
-     {
-      "fecha": "2024-12-21",
-      "local": "Barcelona",
-      "visitante": "Ath Madrid",
-      "gl": 1,
-      "gv": 2
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "José Luis Munuera",
-    "partidos": 7,
-    "efecto": -0.0027972027972027976,
-    "pct": [
-     0.42857142857142855,
-     0.14285714285714285,
-     0.42857142857142855
-    ],
-    "local": {
-     "partidos": 1,
-     "ganados": 1,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 1
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    2,
-    1
-   ],
-   "enJuego": false
-  },
   {
    "id": "401936409",
    "local": "Atlético Paso",
@@ -5546,7 +3615,7 @@
    "hora": "2026-12-07T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.513,
+    0.514,
     0.269,
     0.217
    ],
@@ -6416,12 +4485,12 @@
    "hora": "2026-12-11T19:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.616,
+    0.615,
     0.222,
     0.163
    ],
    "probModelo": [
-    0.616,
+    0.615,
     0.222,
     0.163
    ],
@@ -6703,7 +4772,7 @@
    "probModelo": [
     0.358,
     0.275,
-    0.366
+    0.367
    ],
    "probCuotas": [
     0.37,
@@ -7099,14 +5168,14 @@
    "hora": "2026-12-12T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.361,
+    0.36,
     0.358,
-    0.281
+    0.282
    ],
    "probModelo": [
-    0.361,
+    0.36,
     0.358,
-    0.281
+    0.282
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -7307,35 +5376,43 @@
    "hora": "2026-12-12T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.558,
-    0.243,
-    0.2
+    0.52,
+    0.256,
+    0.224
    ],
    "probModelo": [
     0.558,
     0.243,
     0.2
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.516,
+    0.258,
+    0.226
+   ],
+   "cuotas": [
+    1.8,
+    3.6,
+    4.1
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    1.8,
-    1
+    1.75,
+    1.1
    ],
    "pleno": {
     "local": [
-     0.165,
-     0.298,
-     0.268,
-     0.269
+     0.174,
+     0.304,
+     0.266,
+     0.256
     ],
     "visitante": [
-     0.368,
-     0.368,
-     0.184,
-     0.08
+     0.333,
+     0.366,
+     0.201,
+     0.1
     ]
    },
    "marcador": {
@@ -7343,7 +5420,7 @@
      1,
      1
     ],
-    "prob": 0.118
+    "prob": 0.12
    },
    "sinDatos": [
     false,
@@ -7610,6 +5687,1155 @@
     "empates": 0,
     "ganaVisitante": 0,
     "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882776",
+   "local": "Atlético Madrid",
+   "visitante": "Valencia",
+   "equipoLocal": "Ath Madrid",
+   "equipoVisitante": "Valencia",
+   "hora": "2026-12-13T13:00:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.714,
+    0.176,
+    0.11
+   ],
+   "probModelo": [
+    0.688,
+    0.211,
+    0.101
+   ],
+   "probCuotas": [
+    0.716,
+    0.172,
+    0.111
+   ],
+   "cuotas": [
+    1.32,
+    5.5,
+    8.5
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "1",
+   "golesEsperados": [
+    2.2,
+    0.7
+   ],
+   "pleno": {
+    "local": [
+     0.111,
+     0.244,
+     0.268,
+     0.377
+    ],
+    "visitante": [
+     0.497,
+     0.348,
+     0.122,
+     0.034
+    ]
+   },
+   "marcador": {
+    "goles": [
+     2,
+     0
+    ],
+    "prob": 0.133
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 3,
+     "pts": 34,
+     "pj": 15,
+     "gf": 30,
+     "gc": 14,
+     "racha": [
+      "V",
+      "D",
+      "V",
+      "V",
+      "D"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 16,
+     "pts": 13,
+     "pj": 14,
+     "gf": 10,
+     "gc": 21,
+     "racha": [
+      "D",
+      "V",
+      "D",
+      "V",
+      "E"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 8,
+    "ganaLocal": 7,
+    "empates": 0,
+    "ganaVisitante": 1,
+    "partidos": [
+     {
+      "fecha": "2026-05-02",
+      "local": "Valencia",
+      "visitante": "Ath Madrid",
+      "gl": 0,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-12-13",
+      "local": "Ath Madrid",
+      "visitante": "Valencia",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-02-22",
+      "local": "Valencia",
+      "visitante": "Ath Madrid",
+      "gl": 0,
+      "gv": 3
+     },
+     {
+      "fecha": "2024-09-15",
+      "local": "Ath Madrid",
+      "visitante": "Valencia",
+      "gl": 3,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-01-28",
+      "local": "Ath Madrid",
+      "visitante": "Valencia",
+      "gl": 2,
+      "gv": 0
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883091",
+   "local": "Eibar",
+   "visitante": "Sporting Gijón",
+   "equipoLocal": "Eibar",
+   "equipoVisitante": "Sp Gijon",
+   "hora": "2026-12-13T13:00:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.563,
+    0.263,
+    0.174
+   ],
+   "probModelo": [
+    0.563,
+    0.263,
+    0.174
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.65,
+    0.8
+   ],
+   "pleno": {
+    "local": [
+     0.192,
+     0.317,
+     0.261,
+     0.23
+    ],
+    "visitante": [
+     0.449,
+     0.359,
+     0.144,
+     0.047
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     0
+    ],
+    "prob": 0.133
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 5,
+     "pts": 27,
+     "pj": 15,
+     "gf": 26,
+     "gc": 17,
+     "racha": [
+      "D",
+      "E",
+      "E",
+      "D",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 10,
+     "pts": 23,
+     "pj": 16,
+     "gf": 16,
+     "gc": 20,
+     "racha": [
+      "V",
+      "D",
+      "E",
+      "D",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 8,
+    "ganaLocal": 1,
+    "empates": 4,
+    "ganaVisitante": 3,
+    "partidos": [
+     {
+      "fecha": "2026-02-01",
+      "local": "Eibar",
+      "visitante": "Sp Gijon",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-11-16",
+      "local": "Sp Gijon",
+      "visitante": "Eibar",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-02-08",
+      "local": "Sp Gijon",
+      "visitante": "Eibar",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-10-05",
+      "local": "Eibar",
+      "visitante": "Sp Gijon",
+      "gl": 1,
+      "gv": 3
+     },
+     {
+      "fecha": "2024-05-26",
+      "local": "Sp Gijon",
+      "visitante": "Eibar",
+      "gl": 1,
+      "gv": 0
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882774",
+   "local": "Deportivo",
+   "visitante": "Athletic Club",
+   "equipoLocal": "La Coruna",
+   "equipoVisitante": "Ath Bilbao",
+   "hora": "2026-12-13T15:15:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.306,
+    0.279,
+    0.414
+   ],
+   "probModelo": [
+    0.357,
+    0.285,
+    0.357
+   ],
+   "probCuotas": [
+    0.301,
+    0.279,
+    0.421
+   ],
+   "cuotas": [
+    3.15,
+    3.4,
+    2.25
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "2",
+   "golesEsperados": [
+    1.2,
+    1.45
+   ],
+   "pleno": {
+    "local": [
+     0.301,
+     0.361,
+     0.217,
+     0.121
+    ],
+    "visitante": [
+     0.235,
+     0.34,
+     0.247,
+     0.179
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.133
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 13,
+     "pts": 15,
+     "pj": 14,
+     "gf": 17,
+     "gc": 22,
+     "racha": [
+      "D",
+      "V",
+      "E",
+      "D",
+      "D"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 8,
+     "pts": 19,
+     "pj": 13,
+     "gf": 19,
+     "gc": 15,
+     "racha": [
+      "V",
+      "V",
+      "E",
+      "D",
+      "V"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883090",
+   "local": "Granada",
+   "visitante": "Girona",
+   "equipoLocal": "Granada",
+   "equipoVisitante": "Girona",
+   "hora": "2026-12-13T15:15:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.369,
+    0.288,
+    0.343
+   ],
+   "probModelo": [
+    0.369,
+    0.288,
+    0.343
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.3,
+    1.25
+   ],
+   "pleno": {
+    "local": [
+     0.273,
+     0.354,
+     0.23,
+     0.143
+    ],
+    "visitante": [
+     0.287,
+     0.358,
+     0.224,
+     0.132
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.137
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 3,
+     "pts": 30,
+     "pj": 15,
+     "gf": 25,
+     "gc": 16,
+     "racha": [
+      "V",
+      "V",
+      "V",
+      "E",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 4,
+     "pts": 27,
+     "pj": 16,
+     "gf": 28,
+     "gc": 17,
+     "racha": [
+      "D",
+      "D",
+      "V",
+      "V",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 2,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 2,
+    "partidos": [
+     {
+      "fecha": "2024-05-24",
+      "local": "Girona",
+      "visitante": "Granada",
+      "gl": 7,
+      "gv": 0
+     },
+     {
+      "fecha": "2023-09-18",
+      "local": "Granada",
+      "visitante": "Girona",
+      "gl": 2,
+      "gv": 4
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882768",
+   "local": "Real Sociedad",
+   "visitante": "Getafe",
+   "equipoLocal": "Sociedad",
+   "equipoVisitante": "Getafe",
+   "hora": "2026-12-13T17:30:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.591,
+    0.234,
+    0.175
+   ],
+   "probModelo": [
+    0.539,
+    0.263,
+    0.198
+   ],
+   "probCuotas": [
+    0.597,
+    0.231,
+    0.172
+   ],
+   "cuotas": [
+    1.59,
+    4.1,
+    5.5
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "1",
+   "golesEsperados": [
+    1.85,
+    0.9
+   ],
+   "pleno": {
+    "local": [
+     0.157,
+     0.291,
+     0.269,
+     0.283
+    ],
+    "visitante": [
+     0.407,
+     0.366,
+     0.165,
+     0.063
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.115
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 6,
+     "pts": 22,
+     "pj": 15,
+     "gf": 25,
+     "gc": 31,
+     "racha": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "D"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 17,
+     "pts": 13,
+     "pj": 14,
+     "gf": 8,
+     "gc": 21,
+     "racha": [
+      "D",
+      "V",
+      "D",
+      "D",
+      "E"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 8,
+    "ganaLocal": 3,
+    "empates": 2,
+    "ganaVisitante": 3,
+    "partidos": [
+     {
+      "fecha": "2026-04-22",
+      "local": "Sociedad",
+      "visitante": "Getafe",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2026-01-09",
+      "local": "Getafe",
+      "visitante": "Sociedad",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-01-26",
+      "local": "Sociedad",
+      "visitante": "Getafe",
+      "gl": 0,
+      "gv": 3
+     },
+     {
+      "fecha": "2024-09-01",
+      "local": "Getafe",
+      "visitante": "Sociedad",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-04-21",
+      "local": "Getafe",
+      "visitante": "Sociedad",
+      "gl": 1,
+      "gv": 1
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883092",
+   "local": "Córdoba",
+   "visitante": "Castellón",
+   "equipoLocal": "Cordoba",
+   "equipoVisitante": "Castellon",
+   "hora": "2026-12-13T17:30:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.25,
+    0.262,
+    0.488
+   ],
+   "probModelo": [
+    0.25,
+    0.262,
+    0.488
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "2",
+   "golesEsperados": [
+    1.15,
+    1.7
+   ],
+   "pleno": {
+    "local": [
+     0.317,
+     0.364,
+     0.209,
+     0.11
+    ],
+    "visitante": [
+     0.183,
+     0.311,
+     0.264,
+     0.243
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.122
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 7,
+     "pts": 26,
+     "pj": 16,
+     "gf": 31,
+     "gc": 26,
+     "racha": [
+      "E",
+      "V",
+      "E",
+      "V",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 2,
+     "pts": 34,
+     "pj": 15,
+     "gf": 26,
+     "gc": 5,
+     "racha": [
+      "V",
+      "E",
+      "V",
+      "V",
+      "E"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 4,
+    "ganaLocal": 3,
+    "empates": 1,
+    "ganaVisitante": 0,
+    "partidos": [
+     {
+      "fecha": "2026-05-02",
+      "local": "Castellon",
+      "visitante": "Cordoba",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-09-05",
+      "local": "Cordoba",
+      "visitante": "Castellon",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-01-19",
+      "local": "Castellon",
+      "visitante": "Cordoba",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2024-11-10",
+      "local": "Cordoba",
+      "visitante": "Castellon",
+      "gl": 2,
+      "gv": 2
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883088",
+   "local": "Mallorca",
+   "visitante": "Burgos",
+   "equipoLocal": "Mallorca",
+   "equipoVisitante": "Burgos",
+   "hora": "2026-12-13T17:30:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.464,
+    0.325,
+    0.21
+   ],
+   "probModelo": [
+    0.464,
+    0.325,
+    0.21
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.2,
+    0.7
+   ],
+   "pleno": {
+    "local": [
+     0.301,
+     0.361,
+     0.217,
+     0.121
+    ],
+    "visitante": [
+     0.497,
+     0.348,
+     0.122,
+     0.034
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     0
+    ],
+    "prob": 0.169
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 9,
+     "pts": 25,
+     "pj": 15,
+     "gf": 18,
+     "gc": 10,
+     "racha": [
+      "E",
+      "V",
+      "E",
+      "E",
+      "E"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 6,
+     "pts": 27,
+     "pj": 16,
+     "gf": 21,
+     "gc": 20,
+     "racha": [
+      "E",
+      "V",
+      "D",
+      "V",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882769",
+   "local": "Real Madrid",
+   "visitante": "Osasuna",
+   "equipoLocal": "Real Madrid",
+   "equipoVisitante": "Osasuna",
+   "hora": "2026-12-13T20:00:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.818,
+    0.112,
+    0.07
+   ],
+   "probModelo": [
+    0.827,
+    0.124,
+    0.049
+   ],
+   "probCuotas": [
+    0.817,
+    0.111,
+    0.072
+   ],
+   "cuotas": [
+    1.15,
+    8.5,
+    13
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "1",
+   "golesEsperados": [
+    2.85,
+    0.7
+   ],
+   "pleno": {
+    "local": [
+     0.058,
+     0.165,
+     0.235,
+     0.542
+    ],
+    "visitante": [
+     0.497,
+     0.348,
+     0.122,
+     0.034
+    ]
+   },
+   "marcador": {
+    "goles": [
+     2,
+     0
+    ],
+    "prob": 0.117
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 2,
+     "pts": 36,
+     "pj": 15,
+     "gf": 38,
+     "gc": 13,
+     "racha": [
+      "V",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 12,
+     "pts": 16,
+     "pj": 14,
+     "gf": 14,
+     "gc": 24,
+     "racha": [
+      "D",
+      "D",
+      "E",
+      "V",
+      "E"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 8,
+    "ganaLocal": 5,
+    "empates": 2,
+    "ganaVisitante": 1,
+    "partidos": [
+     {
+      "fecha": "2026-02-21",
+      "local": "Osasuna",
+      "visitante": "Real Madrid",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-08-19",
+      "local": "Real Madrid",
+      "visitante": "Osasuna",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-02-15",
+      "local": "Osasuna",
+      "visitante": "Real Madrid",
+      "gl": 1,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-11-09",
+      "local": "Real Madrid",
+      "visitante": "Osasuna",
+      "gl": 4,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-03-16",
+      "local": "Osasuna",
+      "visitante": "Real Madrid",
+      "gl": 2,
+      "gv": 4
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883087",
+   "local": "Real Valladolid",
+   "visitante": "Tenerife",
+   "equipoLocal": "Valladolid",
+   "equipoVisitante": "Tenerife",
+   "hora": "2026-12-13T20:00:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.502,
+    0.266,
+    0.232
+   ],
+   "probModelo": [
+    0.502,
+    0.266,
+    0.232
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.65,
+    1.05
+   ],
+   "pleno": {
+    "local": [
+     0.192,
+     0.317,
+     0.261,
+     0.23
+    ],
+    "visitante": [
+     0.35,
+     0.367,
+     0.193,
+     0.09
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.126
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 11,
+     "pts": 22,
+     "pj": 16,
+     "gf": 26,
+     "gc": 23,
+     "racha": [
+      "V",
+      "V",
+      "D",
+      "E",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 15,
+     "pts": 19,
+     "pj": 15,
+     "gf": 17,
+     "gc": 21,
+     "racha": [
+      "E",
+      "E",
+      "V",
+      "E",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 4,
+    "ganaLocal": 2,
+    "empates": 0,
+    "ganaVisitante": 2,
+    "partidos": [
+     {
+      "fecha": "2024-06-02",
+      "local": "Tenerife",
+      "visitante": "Valladolid",
+      "gl": 2,
+      "gv": 1
+     },
+     {
+      "fecha": "2023-11-04",
+      "local": "Valladolid",
+      "visitante": "Tenerife",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2022-03-05",
+      "local": "Tenerife",
+      "visitante": "Valladolid",
+      "gl": 1,
+      "gv": 4
+     },
+     {
+      "fecha": "2021-09-12",
+      "local": "Valladolid",
+      "visitante": "Tenerife",
+      "gl": 0,
+      "gv": 2
+     }
+    ]
    },
    "arbitro": null,
    "bajas": {
