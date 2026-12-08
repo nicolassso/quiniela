@@ -151,7 +151,12 @@
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_sabado_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_sabado_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_17_lunes.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_lunes.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_lunes.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_13_aplazados.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_8_aplazado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_femenina_-_temp_2026-27_-_jornada_13.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_rfef_femenina_-_temp_2026-27_-_jornada_5_-_aplazado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_rfef_masculina_-_temp_2026-27_-_jornada_5_-_grupo_2_aplazado_1.pdf"
  ],
  "partidos": [
   {
@@ -3393,6 +3398,42 @@
    "textoPDF": "Sevilla FC Málaga CF",
    "arbitro": "Francisco José Hernández",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_15_lunes.pdf"
+  },
+  {
+   "fecha": "2026-12-09",
+   "comp": "SP2",
+   "local": "Granada",
+   "visitante": "Tenerife",
+   "textoPDF": "Granada CF CD Tenerife",
+   "arbitro": "Gorka Etayo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_13_aplazados.pdf"
+  },
+  {
+   "fecha": "2026-12-09",
+   "comp": "SP2",
+   "local": "Andorra",
+   "visitante": "Mallorca",
+   "textoPDF": "FC Andorra RCD Mallorca",
+   "arbitro": "Salvador Lax",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_13_aplazados.pdf"
+  },
+  {
+   "fecha": "2026-12-09",
+   "comp": "SP2",
+   "local": "Castellon",
+   "visitante": "Eibar",
+   "textoPDF": "CD Castellón SD Eibar",
+   "arbitro": "José Luis Guzmán",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_13_aplazados.pdf"
+  },
+  {
+   "fecha": "2026-12-09",
+   "comp": "SP1",
+   "local": "Vallecano",
+   "visitante": "Ath Bilbao",
+   "textoPDF": "Rayo Vallecano de Madrid Athletic Club",
+   "arbitro": "José María Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_8_aplazado.pdf"
   }
  ]
 }
