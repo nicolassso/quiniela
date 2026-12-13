@@ -170,7 +170,9 @@
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_sabado.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_lunes.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf"
  ],
  "partidos": [
   {
@@ -3772,6 +3774,24 @@
    "textoPDF": "Real Betis Balompié Real Racing Club de Santander",
    "arbitro": "Miguel Ángel Ortiz",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf"
+  },
+  {
+   "fecha": "2026-12-14",
+   "comp": "SP2",
+   "local": "Eldense",
+   "visitante": "Andorra",
+   "textoPDF": "CD Eldense FC Andorra",
+   "arbitro": "José Antonio Villalobos",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_lunes.pdf"
+  },
+  {
+   "fecha": "2026-12-14",
+   "comp": "SP1",
+   "local": "Espanol",
+   "visitante": "Celta",
+   "textoPDF": "RCD Espanyol de Barcelona RC Celta de Vigo",
+   "arbitro": "César Soto",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf"
   }
  ]
 }

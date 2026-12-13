@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T00:11:55.922Z",
+ "actualizado": "2026-12-13T13:31:37.952Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 299,
  "aciertos": {
@@ -1497,7 +1497,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401883091",
@@ -1662,7 +1662,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401882774",
@@ -1680,7 +1680,7 @@
    "probModelo": [
     0.324,
     0.287,
-    0.39
+    0.389
    ],
    "probCuotas": [
     0.287,
@@ -2721,9 +2721,9 @@
    "hora": "2026-12-14T19:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.399,
-    0.283,
-    0.318
+    0.378,
+    0.284,
+    0.338
    ],
    "probModelo": [
     0.484,
@@ -2743,21 +2743,21 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "1",
    "golesEsperados": [
-    1.5,
-    1.3
+    1.45,
+    1.35
    ],
    "pleno": {
     "local": [
-     0.223,
-     0.335,
-     0.251,
-     0.191
+     0.235,
+     0.34,
+     0.247,
+     0.179
     ],
     "visitante": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
+     0.259,
+     0.35,
+     0.236,
+     0.155
     ]
    },
    "marcador": {
@@ -2765,7 +2765,7 @@
      1,
      1
     ],
-    "prob": 0.128
+    "prob": 0.129
    },
    "sinDatos": [
     false,
@@ -2825,7 +2825,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "José Antonio Villalobos",
+    "partidos": 7,
+    "efecto": -0.058285193067801756,
+    "pct": [
+     0.14285714285714285,
+     0.42857142857142855,
+     0.42857142857142855
+    ],
+    "local": {
+     "partidos": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -2844,9 +2865,9 @@
    "hora": "2026-12-14T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.37,
+    0.346,
     0.303,
-    0.328
+    0.351
    ],
    "probModelo": [
     0.384,
@@ -2864,23 +2885,23 @@
     2.8
    ],
    "fuenteCuotas": "media de varias casas",
-   "signo": "1",
+   "signo": "2",
    "golesEsperados": [
-    1.1,
-    1
+    1.05,
+    1.05
    ],
    "pleno": {
     "local": [
-     0.333,
-     0.366,
-     0.201,
-     0.1
+     0.35,
+     0.367,
+     0.193,
+     0.09
     ],
     "visitante": [
-     0.368,
-     0.368,
-     0.184,
-     0.08
+     0.35,
+     0.367,
+     0.193,
+     0.09
     ]
    },
    "marcador": {
@@ -2888,7 +2909,7 @@
      1,
      1
     ],
-    "prob": 0.145
+    "prob": 0.146
    },
    "sinDatos": [
     false,
@@ -2969,7 +2990,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "César Soto",
+    "partidos": 5,
+    "efecto": -0.06722408026755852,
+    "pct": [
+     0,
+     0.4,
+     0.6
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -3160,14 +3202,14 @@
    "hora": "2026-12-15T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.129,
+    0.13,
     0.207,
-    0.664
+    0.663
    ],
    "probModelo": [
-    0.129,
+    0.13,
     0.207,
-    0.664
+    0.663
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -3777,13 +3819,13 @@
    "competicion": "esp.copa_del_rey",
    "prob": [
     0.096,
-    0.166,
-    0.738
+    0.167,
+    0.737
    ],
    "probModelo": [
     0.096,
-    0.166,
-    0.738
+    0.167,
+    0.737
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -3986,12 +4028,12 @@
    "prob": [
     0.267,
     0.288,
-    0.445
+    0.444
    ],
    "probModelo": [
     0.267,
     0.288,
-    0.445
+    0.444
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -5139,7 +5181,7 @@
    "probModelo": [
     0.254,
     0.27,
-    0.476
+    0.475
    ],
    "probCuotas": [
     0.345,
@@ -5276,12 +5318,12 @@
    "hora": "2026-12-19T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.327,
+    0.328,
     0.301,
     0.371
    ],
    "probModelo": [
-    0.327,
+    0.328,
     0.301,
     0.371
    ],
@@ -5924,12 +5966,12 @@
    "competicion": "esp.2",
    "prob": [
     0.289,
-    0.333,
+    0.332,
     0.378
    ],
    "probModelo": [
     0.289,
-    0.333,
+    0.332,
     0.378
    ],
    "probCuotas": null,
@@ -6468,8 +6510,8 @@
    ],
    "probModelo": [
     0.302,
-    0.337,
-    0.361
+    0.336,
+    0.362
    ],
    "probCuotas": [
     0.41,
