@@ -166,7 +166,11 @@
   "https://rfef.es/sites/default/files/designaciones_2a_rfef_masculina_-_temp_2026-27_-_jornada_15_-_grupo_5.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_16_-_grupo_1_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_16_-_grupo_2_0.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_femenina_-_temp_2026-27_-_jornada_14_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_femenina_-_temp_2026-27_-_jornada_14_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_sabado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf"
  ],
  "partidos": [
   {
@@ -3624,6 +3628,150 @@
    "textoPDF": "Hércules de Alicante CF UD Ibiza",
    "arbitro": "José María Aranda",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_16_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP2",
+   "local": "Eibar",
+   "visitante": "Sp Gijon",
+   "textoPDF": "SD Eibar Real Sporting de Gijón",
+   "arbitro": "Pablo Morales",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP2",
+   "local": "Granada",
+   "visitante": "Girona",
+   "textoPDF": "Granada CF Girona FC",
+   "arbitro": "Daniel Palencia",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP2",
+   "local": "Mallorca",
+   "visitante": "Burgos",
+   "textoPDF": "RCD Mallorca Burgos CF",
+   "arbitro": "Manuel Ángel Pérez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP2",
+   "local": "Cordoba",
+   "visitante": "Castellon",
+   "textoPDF": "Córdoba CF CD Castellón",
+   "arbitro": "Iosu Galech",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP2",
+   "local": "Valladolid",
+   "visitante": "Tenerife",
+   "textoPDF": "Real Valladolid CF CD Tenerife",
+   "arbitro": "Rafael Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP1",
+   "local": "Ath Madrid",
+   "visitante": "Valencia",
+   "textoPDF": "Club Atlético de Madrid Valencia CF",
+   "arbitro": "Isidro Díaz De Mera",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP1",
+   "local": "La Coruna",
+   "visitante": "Ath Bilbao",
+   "textoPDF": "RC Deportivo Athletic Club",
+   "arbitro": "Carlos Muñiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP1",
+   "local": "Sociedad",
+   "visitante": "Getafe",
+   "textoPDF": "Real Sociedad de Fútbol Getafe CF",
+   "arbitro": "Luis Bestard",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-13",
+   "comp": "SP1",
+   "local": "Real Madrid",
+   "visitante": "Osasuna",
+   "textoPDF": "Real Madrid CF Club Atlético Osasuna",
+   "arbitro": "Alejandro Quintero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-12",
+   "comp": "SP2",
+   "local": "Cadiz",
+   "visitante": "Sabadell",
+   "textoPDF": "Cádiz CF CE Sabadell FC",
+   "arbitro": "Eder Mallo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-12",
+   "comp": "SP2",
+   "local": "Oviedo",
+   "visitante": "Real Sociedad",
+   "textoPDF": "Real Oviedo Real Sociedad de Fútbol SAD",
+   "arbitro": "Salvador Lax",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-12",
+   "comp": "SP2",
+   "local": "Las Palmas",
+   "visitante": "Celta B",
+   "textoPDF": "UD Las Palmas RC Celta Fortuna",
+   "arbitro": "Juan Manuel Gordillo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-12",
+   "comp": "SP1",
+   "local": "Levante",
+   "visitante": "Alaves",
+   "textoPDF": "Levante UD Deportivo Alavés",
+   "arbitro": "Mateo Busquets",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf"
+  },
+  {
+   "fecha": "2026-12-12",
+   "comp": "SP1",
+   "local": "Villarreal",
+   "visitante": "Vallecano",
+   "textoPDF": "Villarreal CF Rayo Vallecano de Madrid",
+   "arbitro": "Javier Alberola",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf"
+  },
+  {
+   "fecha": "2026-12-12",
+   "comp": "SP1",
+   "local": "Malaga",
+   "visitante": "Barcelona",
+   "textoPDF": "Málaga CF FC Barcelona",
+   "arbitro": "Miguel Sesma",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf"
+  },
+  {
+   "fecha": "2026-12-12",
+   "comp": "SP1",
+   "local": "Betis",
+   "visitante": "Santander",
+   "textoPDF": "Real Betis Balompié Real Racing Club de Santander",
+   "arbitro": "Miguel Ángel Ortiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf"
   }
  ]
 }
