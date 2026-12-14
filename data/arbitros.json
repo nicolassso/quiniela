@@ -172,7 +172,8 @@
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_sabado.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_lunes.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf",
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
  ],
  "partidos": [
   {
@@ -3792,6 +3793,51 @@
    "textoPDF": "RCD Espanyol de Barcelona RC Celta de Vigo",
    "arbitro": "César Soto",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf"
+  },
+  {
+   "fecha": "2026-12-15",
+   "comp": "COPA",
+   "local": "Zamora CF",
+   "visitante": "Betis",
+   "textoPDF": "Zamora CF Real Betis Balompié",
+   "arbitro": "Mateo Busquets",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-15",
+   "comp": "COPA",
+   "local": "CE Europa",
+   "visitante": "Malaga",
+   "textoPDF": "CE Europa Málaga CF",
+   "arbitro": "Carlos Muñiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-15",
+   "comp": "COPA",
+   "local": "Zaragoza",
+   "visitante": "Barcelona",
+   "textoPDF": "Real Zaragoza FC Barcelona",
+   "arbitro": "Alejandro Quintero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-15",
+   "comp": "COPA",
+   "local": "Cartagena",
+   "visitante": "Sevilla",
+   "textoPDF": "FC Cartagena Sevilla FC",
+   "arbitro": "Isidro Díaz De Mera",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-15",
+   "comp": "COPA",
+   "local": "Antequera CF",
+   "visitante": "Villarreal",
+   "textoPDF": "Antequera CF Villarreal CF",
+   "arbitro": "José María Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
   }
  ]
 }
