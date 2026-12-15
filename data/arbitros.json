@@ -173,7 +173,9 @@
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_sabado_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_18_lunes.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf",
-  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_femenina_-_temp_2026-27_-_jornada_10_aplazado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
  ],
  "partidos": [
   {
@@ -3838,6 +3840,69 @@
    "textoPDF": "Antequera CF Villarreal CF",
    "arbitro": "José María Sánchez",
    "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf"
+  },
+  {
+   "fecha": "2026-12-16",
+   "comp": "COPA",
+   "local": "Girona",
+   "visitante": "Alaves",
+   "textoPDF": "Girona FC Deportivo Alavés",
+   "arbitro": "Javier Alberola",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  },
+  {
+   "fecha": "2026-12-16",
+   "comp": "COPA",
+   "local": "Reus FC Reddis",
+   "visitante": "Sociedad",
+   "textoPDF": "Reus FC Reddis Real Sociedad de Fútbol",
+   "arbitro": "Miguel Ángel Ortiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  },
+  {
+   "fecha": "2026-12-16",
+   "comp": "COPA",
+   "local": "Castellon",
+   "visitante": "Albacete",
+   "textoPDF": "CD Castellón Albacete Balompié",
+   "arbitro": "Rafael Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  },
+  {
+   "fecha": "2026-12-16",
+   "comp": "COPA",
+   "local": "Sant Andreu",
+   "visitante": "Valencia",
+   "textoPDF": "UE Sant Andreu Valencia CF",
+   "arbitro": "José Luis Munuera",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  },
+  {
+   "fecha": "2026-12-16",
+   "comp": "COPA",
+   "local": "Arosa",
+   "visitante": "Ath Madrid",
+   "textoPDF": "Arosa SC Club Atlético de Madrid",
+   "arbitro": "Miguel Sesma",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  },
+  {
+   "fecha": "2026-12-16",
+   "comp": "COPA",
+   "local": "Rayo Majadahonda",
+   "visitante": "Osasuna",
+   "textoPDF": "CF Rayo Majadahonda Club Atlético Osasuna",
+   "arbitro": "César Soto",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  },
+  {
+   "fecha": "2026-12-16",
+   "comp": "COPA",
+   "local": "Mirandes",
+   "visitante": "La Coruna",
+   "textoPDF": "CD Mirandés RC Deportivo",
+   "arbitro": "Adrián Cordero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
   }
  ]
 }

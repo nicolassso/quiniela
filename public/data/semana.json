@@ -1,349 +1,13 @@
 {
- "actualizado": "2026-12-14T22:45:49.518Z",
+ "actualizado": "2026-12-15T16:51:21.847Z",
  "pesoCuotas": 0.9,
- "arbitrosGuardados": 299,
+ "arbitrosGuardados": 318,
  "aciertos": {
   "partidos": 82,
   "acertados": 42,
   "desde": "2026-11-29"
  },
  "partidos": [
-  {
-   "id": "401883094",
-   "local": "Almería",
-   "visitante": "Albacete",
-   "equipoLocal": "Almeria",
-   "equipoVisitante": "Albacete",
-   "hora": "2026-12-11T19:30:00.000Z",
-   "competicion": "esp.2",
-   "prob": [
-    0.493,
-    0.256,
-    0.252
-   ],
-   "probModelo": [
-    0.603,
-    0.231,
-    0.166
-   ],
-   "probCuotas": [
-    0.488,
-    0.256,
-    0.256
-   ],
-   "cuotas": [
-    1.88,
-    3.58,
-    3.59
-   ],
-   "fuenteCuotas": "media de varias casas",
-   "signo": "1",
-   "golesEsperados": [
-    1.7,
-    1.15
-   ],
-   "pleno": {
-    "local": [
-     0.183,
-     0.311,
-     0.264,
-     0.243
-    ],
-    "visitante": [
-     0.317,
-     0.364,
-     0.209,
-     0.11
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.122
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Segunda",
-     "pos": 2,
-     "pts": 38,
-     "pj": 17,
-     "gf": 30,
-     "gc": 15,
-     "racha": [
-      "V",
-      "V",
-      "V",
-      "V",
-      "D"
-     ]
-    },
-    "visitante": {
-     "division": "Segunda",
-     "pos": 17,
-     "pts": 17,
-     "pj": 17,
-     "gf": 18,
-     "gc": 25,
-     "racha": [
-      "V",
-      "V",
-      "D",
-      "V",
-      "E"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 8,
-    "ganaLocal": 4,
-    "empates": 3,
-    "ganaVisitante": 1,
-    "partidos": [
-     {
-      "fecha": "2026-02-27",
-      "local": "Albacete",
-      "visitante": "Almeria",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-08-18",
-      "local": "Almeria",
-      "visitante": "Albacete",
-      "gl": 4,
-      "gv": 4
-     },
-     {
-      "fecha": "2025-01-26",
-      "local": "Albacete",
-      "visitante": "Almeria",
-      "gl": 2,
-      "gv": 1
-     },
-     {
-      "fecha": "2024-10-24",
-      "local": "Almeria",
-      "visitante": "Albacete",
-      "gl": 3,
-      "gv": 1
-     },
-     {
-      "fecha": "2021-05-15",
-      "local": "Almeria",
-      "visitante": "Albacete",
-      "gl": 1,
-      "gv": 1
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "Saúl Ais",
-    "partidos": 6,
-    "efecto": -0.01968466316292403,
-    "pct": [
-     0.3333333333333333,
-     0.5,
-     0.16666666666666666
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 1
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    3,
-    3
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401882773",
-   "local": "Elche",
-   "visitante": "Sevilla",
-   "equipoLocal": "Elche",
-   "equipoVisitante": "Sevilla",
-   "hora": "2026-12-11T20:00:00.000Z",
-   "competicion": "esp.1",
-   "prob": [
-    0.247,
-    0.266,
-    0.486
-   ],
-   "probModelo": [
-    0.35,
-    0.262,
-    0.388
-   ],
-   "probCuotas": [
-    0.244,
-    0.267,
-    0.489
-   ],
-   "cuotas": [
-    3.85,
-    3.51,
-    1.92
-   ],
-   "fuenteCuotas": "media de varias casas",
-   "signo": "2",
-   "golesEsperados": [
-    1.15,
-    1.7
-   ],
-   "pleno": {
-    "local": [
-     0.317,
-     0.364,
-     0.209,
-     0.11
-    ],
-    "visitante": [
-     0.183,
-     0.311,
-     0.264,
-     0.243
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.122
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Primera",
-     "pos": 19,
-     "pts": 11,
-     "pj": 15,
-     "gf": 17,
-     "gc": 26,
-     "racha": [
-      "D",
-      "D",
-      "E",
-      "D",
-      "D"
-     ]
-    },
-    "visitante": {
-     "division": "Primera",
-     "pos": 5,
-     "pts": 25,
-     "pj": 15,
-     "gf": 28,
-     "gc": 23,
-     "racha": [
-      "D",
-      "E",
-      "E",
-      "V",
-      "V"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 8,
-    "ganaLocal": 1,
-    "empates": 4,
-    "ganaVisitante": 3,
-    "partidos": [
-     {
-      "fecha": "2026-01-19",
-      "local": "Elche",
-      "visitante": "Sevilla",
-      "gl": 2,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-09-12",
-      "local": "Sevilla",
-      "visitante": "Elche",
-      "gl": 2,
-      "gv": 2
-     },
-     {
-      "fecha": "2023-05-24",
-      "local": "Elche",
-      "visitante": "Sevilla",
-      "gl": 1,
-      "gv": 1
-     },
-     {
-      "fecha": "2023-01-28",
-      "local": "Sevilla",
-      "visitante": "Elche",
-      "gl": 3,
-      "gv": 0
-     },
-     {
-      "fecha": "2022-02-11",
-      "local": "Sevilla",
-      "visitante": "Elche",
-      "gl": 2,
-      "gv": 0
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "Jon Ander González",
-    "partidos": 6,
-    "efecto": -0.01968466316292403,
-    "pct": [
-     0.3333333333333333,
-     0.16666666666666666,
-     0.5
-    ],
-    "local": {
-     "partidos": 1,
-     "ganados": 1,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    0,
-    0
-   ],
-   "enJuego": false
-  },
   {
    "id": "401882771",
    "local": "Levante",
@@ -3063,24 +2727,24 @@
    "hora": "2026-12-15T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.317,
-    0.267,
-    0.416
+    0.318,
+    0.269,
+    0.413
    ],
    "probModelo": [
-    0.342,
-    0.264,
-    0.394
+    0.363,
+    0.263,
+    0.374
    ],
    "probCuotas": [
-    0.311,
-    0.267,
-    0.422
+    0.314,
+    0.27,
+    0.416
    ],
    "cuotas": [
     3.05,
     3.55,
-    2.25
+    2.3
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
@@ -3119,9 +2783,9 @@
      "division": "Primera",
      "pos": 20,
      "pts": 5,
-     "pj": 15,
+     "pj": 16,
      "gf": 13,
-     "gc": 34,
+     "gc": 40,
      "racha": [
       "D",
       "D",
@@ -3140,12 +2804,12 @@
    },
    "arbitro": {
     "nombre": "Carlos Muñiz",
-    "partidos": 6,
-    "efecto": 0.008886765408504542,
+    "partidos": 7,
+    "efecto": -0.0016295025728988064,
     "pct": [
-     0.5,
-     0.3333333333333333,
-     0.16666666666666666
+     0.42857142857142855,
+     0.42857142857142855,
+     0.14285714285714285
     ],
     "local": {
      "partidos": 0,
@@ -3178,43 +2842,43 @@
    "hora": "2026-12-15T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.139,
-    0.198,
-    0.663
+    0.13,
+    0.189,
+    0.681
    ],
    "probModelo": [
-    0.145,
-    0.206,
-    0.65
+    0.149,
+    0.213,
+    0.638
    ],
    "probCuotas": [
-    0.127,
-    0.191,
-    0.682
+    0.12,
+    0.182,
+    0.698
    ],
    "cuotas": [
-    7.5,
-    5,
-    1.4
+    8,
+    5.25,
+    1.37
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    0.95,
-    2.25
+    0.9,
+    2.3
    ],
    "pleno": {
     "local": [
-     0.387,
-     0.367,
-     0.175,
-     0.071
+     0.407,
+     0.366,
+     0.165,
+     0.063
     ],
     "visitante": [
-     0.105,
-     0.237,
-     0.267,
-     0.391
+     0.1,
+     0.231,
+     0.265,
+     0.404
     ]
    },
    "marcador": {
@@ -3222,7 +2886,7 @@
      0,
      2
     ],
-    "prob": 0.103
+    "prob": 0.108
    },
    "sinDatos": [
     true,
@@ -3233,16 +2897,16 @@
     "visitante": {
      "division": "Primera",
      "pos": 4,
-     "pts": 30,
-     "pj": 15,
-     "gf": 27,
-     "gc": 22,
+     "pts": 31,
+     "pj": 16,
+     "gf": 28,
+     "gc": 23,
      "racha": [
-      "V",
       "V",
       "E",
       "D",
-      "V"
+      "V",
+      "E"
      ]
     }
    },
@@ -3255,12 +2919,12 @@
    },
    "arbitro": {
     "nombre": "Mateo Busquets",
-    "partidos": 7,
-    "efecto": 0.05080571602310734,
+    "partidos": 8,
+    "efecto": 0.03921246923707957,
     "pct": [
-     0.7142857142857143,
-     0,
-     0.2857142857142857
+     0.625,
+     0.125,
+     0.25
     ],
     "local": {
      "partidos": 0,
@@ -3293,43 +2957,43 @@
    "hora": "2026-12-15T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.144,
-    0.191,
-    0.665
+    0.107,
+    0.163,
+    0.73
    ],
    "probModelo": [
-    0.13,
-    0.207,
-    0.663
+    0.119,
+    0.201,
+    0.68
    ],
    "probCuotas": [
-    0.146,
-    0.19,
-    0.665
+    0.106,
+    0.159,
+    0.736
    ],
    "cuotas": [
-    6.5,
-    5,
-    1.43
+    9,
+    6,
+    1.29
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    0.9,
-    2.2
+    0.75,
+    2.35
    ],
    "pleno": {
     "local": [
-     0.407,
-     0.366,
-     0.165,
-     0.063
+     0.472,
+     0.354,
+     0.133,
+     0.041
     ],
     "visitante": [
-     0.111,
-     0.244,
-     0.268,
-     0.377
+     0.095,
+     0.224,
+     0.263,
+     0.417
     ]
    },
    "marcador": {
@@ -3337,7 +3001,7 @@
      0,
      2
     ],
-    "prob": 0.109
+    "prob": 0.124
    },
    "sinDatos": [
     true,
@@ -3348,14 +3012,14 @@
     "visitante": {
      "division": "Primera",
      "pos": 8,
-     "pts": 21,
-     "pj": 15,
-     "gf": 24,
+     "pts": 24,
+     "pj": 16,
+     "gf": 26,
      "gc": 20,
      "racha": [
-      "D",
       "V",
       "D",
+      "V",
       "V",
       "V"
      ]
@@ -3371,7 +3035,7 @@
    "arbitro": {
     "nombre": "José María Sánchez",
     "partidos": 9,
-    "efecto": -0.0008361204013377934,
+    "efecto": 0.0016509433962264063,
     "pct": [
      0.4444444444444444,
      0.1111111111111111,
@@ -3408,14 +3072,14 @@
    "hora": "2026-12-15T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.185,
+    0.182,
     0.211,
-    0.605
+    0.608
    ],
    "probModelo": [
-    0.177,
-    0.224,
-    0.6
+    0.174,
+    0.231,
+    0.596
    ],
    "probCuotas": [
     0.182,
@@ -3430,21 +3094,21 @@
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    1.05,
-    2.05
+    1,
+    2
    ],
    "pleno": {
     "local": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
+     0.368,
+     0.368,
+     0.184,
+     0.08
     ],
     "visitante": [
-     0.129,
-     0.264,
+     0.135,
      0.271,
-     0.337
+     0.271,
+     0.323
     ]
    },
    "marcador": {
@@ -3452,7 +3116,7 @@
      1,
      1
     ],
-    "prob": 0.105
+    "prob": 0.108
    },
    "sinDatos": [
     true,
@@ -3463,16 +3127,16 @@
     "visitante": {
      "division": "Primera",
      "pos": 5,
-     "pts": 25,
-     "pj": 15,
+     "pts": 26,
+     "pj": 16,
      "gf": 28,
      "gc": 23,
      "racha": [
-      "D",
       "E",
       "E",
       "V",
-      "V"
+      "V",
+      "E"
      ]
     }
    },
@@ -3485,12 +3149,12 @@
    },
    "arbitro": {
     "nombre": "Isidro Díaz De Mera",
-    "partidos": 8,
-    "efecto": 0.010818670932092487,
+    "partidos": 9,
+    "efecto": 0.0016509433962264063,
     "pct": [
-     0.5,
-     0.125,
-     0.375
+     0.4444444444444444,
+     0.2222222222222222,
+     0.3333333333333333
     ],
     "local": {
      "partidos": 0,
@@ -3523,43 +3187,43 @@
    "hora": "2026-12-15T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.057,
-    0.088,
-    0.855
+    0.048,
+    0.075,
+    0.877
    ],
    "probModelo": [
-    0.027,
-    0.063,
-    0.911
+    0.021,
+    0.054,
+    0.925
    ],
    "probCuotas": [
-    0.068,
-    0.095,
-    0.837
+    0.056,
+    0.079,
+    0.865
    ],
    "cuotas": [
-    14,
-    10,
-    1.13
+    17,
+    12,
+    1.1
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    1.05,
-    3.85
+    1,
+    4
    ],
    "pleno": {
     "local": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
+     0.368,
+     0.368,
+     0.184,
+     0.08
     ],
     "visitante": [
-     0.021,
-     0.082,
-     0.158,
-     0.739
+     0.018,
+     0.073,
+     0.147,
+     0.761
     ]
    },
    "marcador": {
@@ -3567,7 +3231,7 @@
      1,
      3
     ],
-    "prob": 0.075
+    "prob": 0.072
    },
    "sinDatos": [
     true,
@@ -3578,9 +3242,9 @@
     "visitante": {
      "division": "Primera",
      "pos": 1,
-     "pts": 45,
-     "pj": 16,
-     "gf": 62,
+     "pts": 48,
+     "pj": 17,
+     "gf": 68,
      "gc": 18,
      "racha": [
       "V",
@@ -3600,12 +3264,12 @@
    },
    "arbitro": {
     "nombre": "Alejandro Quintero",
-    "partidos": 6,
-    "efecto": -0.048256091734352594,
+    "partidos": 7,
+    "efecto": -0.028902229845626074,
     "pct": [
-     0.16666666666666666,
-     0.16666666666666666,
-     0.6666666666666666
+     0.2857142857142857,
+     0.14285714285714285,
+     0.5714285714285714
     ],
     "local": {
      "partidos": 0,
@@ -3638,22 +3302,30 @@
    "hora": "2026-12-16T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.686,
-    0.219,
-    0.095
+    0.631,
+    0.213,
+    0.156
    ],
    "probModelo": [
-    0.686,
-    0.219,
-    0.095
+    0.707,
+    0.202,
+    0.091
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.611,
+    0.216,
+    0.173
+   ],
+   "cuotas": [
+    1.56,
+    4.4,
+    5.5
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
     1.95,
-    0.6
+    0.85
    ],
    "pleno": {
     "local": [
@@ -3663,10 +3335,10 @@
      0.31
     ],
     "visitante": [
-     0.549,
-     0.329,
-     0.099,
-     0.023
+     0.427,
+     0.363,
+     0.154,
+     0.055
     ]
    },
    "marcador": {
@@ -3674,7 +3346,7 @@
      2,
      0
     ],
-    "prob": 0.148
+    "prob": 0.116
    },
    "sinDatos": [
     false,
@@ -3684,30 +3356,30 @@
     "local": {
      "division": "Segunda",
      "pos": 1,
-     "pts": 40,
-     "pj": 17,
-     "gf": 30,
-     "gc": 5,
+     "pts": 43,
+     "pj": 18,
+     "gf": 34,
+     "gc": 6,
      "racha": [
       "V",
-      "V",
       "E",
+      "V",
       "V",
       "V"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 17,
-     "pts": 17,
-     "pj": 17,
-     "gf": 18,
-     "gc": 25,
+     "pos": 18,
+     "pts": 18,
+     "pj": 18,
+     "gf": 21,
+     "gc": 28,
      "racha": [
-      "V",
       "V",
       "D",
       "V",
+      "E",
       "E"
      ]
     }
@@ -3755,7 +3427,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Rafael Sánchez",
+    "partidos": 11,
+    "efecto": 0.027503628447024656,
+    "pct": [
+     0.5454545454545454,
+     0.45454545454545453,
+     0
+    ],
+    "local": {
+     "partidos": 2,
+     "ganados": 1,
+     "empatados": 1,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -3774,35 +3467,43 @@
    "hora": "2026-12-16T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.438,
-    0.28,
-    0.282
+    0.352,
+    0.275,
+    0.373
    ],
    "probModelo": [
-    0.438,
-    0.28,
-    0.282
+    0.433,
+    0.279,
+    0.288
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
-   "signo": "1",
+   "probCuotas": [
+    0.342,
+    0.274,
+    0.384
+   ],
+   "cuotas": [
+    2.8,
+    3.5,
+    2.5
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "2",
    "golesEsperados": [
-    1.5,
-    1.15
+    1.3,
+    1.35
    ],
    "pleno": {
     "local": [
-     0.223,
-     0.335,
-     0.251,
-     0.191
+     0.273,
+     0.354,
+     0.23,
+     0.143
     ],
     "visitante": [
-     0.317,
-     0.364,
-     0.209,
-     0.11
+     0.259,
+     0.35,
+     0.236,
+     0.155
     ]
    },
    "marcador": {
@@ -3810,7 +3511,7 @@
      1,
      1
     ],
-    "prob": 0.132
+    "prob": 0.134
    },
    "sinDatos": [
     false,
@@ -3820,30 +3521,30 @@
     "local": {
      "division": "Segunda",
      "pos": 4,
-     "pts": 30,
-     "pj": 17,
+     "pts": 31,
+     "pj": 18,
      "gf": 30,
      "gc": 17,
      "racha": [
-      "D",
       "V",
       "V",
       "D",
-      "V"
+      "V",
+      "E"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 9,
-     "pts": 20,
-     "pj": 15,
-     "gf": 22,
-     "gc": 21,
+     "pts": 21,
+     "pj": 16,
+     "gf": 25,
+     "gc": 24,
      "racha": [
-      "D",
       "E",
       "V",
       "V",
+      "E",
       "E"
      ]
     }
@@ -3891,7 +3592,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Javier Alberola",
+    "partidos": 9,
+    "efecto": 0.0016509433962264063,
+    "pct": [
+     0.4444444444444444,
+     0.3333333333333333,
+     0.2222222222222222
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -3910,43 +3632,51 @@
    "hora": "2026-12-16T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.24,
-    0.228,
-    0.532
+    0.112,
+    0.164,
+    0.724
    ],
    "probModelo": [
-    0.24,
-    0.228,
-    0.532
+    0.224,
+    0.223,
+    0.552
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.106,
+    0.159,
+    0.736
+   ],
+   "cuotas": [
+    9,
+    6,
+    1.29
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    1.35,
-    2.05
+    0.95,
+    2.6
    ],
    "pleno": {
     "local": [
-     0.259,
-     0.35,
-     0.236,
-     0.155
+     0.387,
+     0.367,
+     0.175,
+     0.071
     ],
     "visitante": [
-     0.129,
-     0.264,
-     0.271,
-     0.337
+     0.074,
+     0.193,
+     0.251,
+     0.482
     ]
    },
    "marcador": {
     "goles": [
-     1,
-     1
+     0,
+     2
     ],
-    "prob": 0.1
+    "prob": 0.097
    },
    "sinDatos": [
     true,
@@ -3956,17 +3686,17 @@
     "local": null,
     "visitante": {
      "division": "Primera",
-     "pos": 7,
-     "pts": 22,
-     "pj": 16,
-     "gf": 26,
+     "pos": 6,
+     "pts": 25,
+     "pj": 17,
+     "gf": 28,
      "gc": 34,
      "racha": [
-      "V",
       "D",
       "D",
       "D",
-      "D"
+      "D",
+      "V"
      ]
     }
    },
@@ -3977,7 +3707,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Miguel Ángel Ortiz",
+    "partidos": 8,
+    "efecto": -0.012961443806398689,
+    "pct": [
+     0.375,
+     0.25,
+     0.375
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -3996,35 +3747,43 @@
    "hora": "2026-12-16T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.096,
-    0.167,
-    0.737
+    0.057,
+    0.106,
+    0.837
    ],
    "probModelo": [
-    0.096,
-    0.167,
+    0.098,
+    0.165,
     0.737
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.06,
+    0.106,
+    0.834
+   ],
+   "cuotas": [
+    16,
+    9,
+    1.14
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    0.85,
-    2.55
+    0.6,
+    2.9
    ],
    "pleno": {
     "local": [
-     0.427,
-     0.363,
-     0.154,
-     0.055
+     0.549,
+     0.329,
+     0.099,
+     0.023
     ],
     "visitante": [
-     0.078,
-     0.199,
-     0.254,
-     0.469
+     0.055,
+     0.16,
+     0.231,
+     0.554
     ]
    },
    "marcador": {
@@ -4032,7 +3791,7 @@
      0,
      2
     ],
-    "prob": 0.109
+    "prob": 0.127
    },
    "sinDatos": [
     true,
@@ -4043,16 +3802,16 @@
     "visitante": {
      "division": "Primera",
      "pos": 3,
-     "pts": 34,
-     "pj": 16,
-     "gf": 35,
-     "gc": 20,
+     "pts": 35,
+     "pj": 17,
+     "gf": 37,
+     "gc": 22,
      "racha": [
-      "D",
       "V",
       "V",
       "D",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -4063,7 +3822,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Miguel Sesma",
+    "partidos": 7,
+    "efecto": -0.056174957118353346,
+    "pct": [
+     0.14285714285714285,
+     0.2857142857142857,
+     0.5714285714285714
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -4082,35 +3862,43 @@
    "hora": "2026-12-16T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.243,
-    0.281,
-    0.476
+    0.277,
+    0.256,
+    0.467
    ],
    "probModelo": [
-    0.243,
+    0.238,
     0.281,
-    0.476
+    0.482
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.283,
+    0.253,
+    0.463
+   ],
+   "cuotas": [
+    3.35,
+    3.75,
+    2.05
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    1,
-    1.5
+    1.15,
+    1.55
    ],
    "pleno": {
     "local": [
-     0.368,
-     0.368,
-     0.184,
-     0.08
+     0.317,
+     0.364,
+     0.209,
+     0.11
     ],
     "visitante": [
-     0.223,
-     0.335,
-     0.251,
-     0.191
+     0.212,
+     0.329,
+     0.255,
+     0.204
     ]
    },
    "marcador": {
@@ -4118,7 +3906,7 @@
      1,
      1
     ],
-    "prob": 0.133
+    "prob": 0.129
    },
    "sinDatos": [
     true,
@@ -4128,17 +3916,17 @@
     "local": null,
     "visitante": {
      "division": "Primera",
-     "pos": 12,
-     "pts": 18,
-     "pj": 15,
-     "gf": 19,
-     "gc": 23,
+     "pos": 11,
+     "pts": 19,
+     "pj": 16,
+     "gf": 20,
+     "gc": 24,
      "racha": [
-      "V",
       "E",
       "D",
       "D",
-      "V"
+      "V",
+      "E"
      ]
     }
    },
@@ -4185,7 +3973,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Adrián Cordero",
+    "partidos": 5,
+    "efecto": -0.0055660377358490555,
+    "pct": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -4204,35 +4013,43 @@
    "hora": "2026-12-16T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.267,
-    0.289,
-    0.444
+    0.222,
+    0.239,
+    0.54
    ],
    "probModelo": [
-    0.267,
-    0.289,
-    0.444
+    0.291,
+    0.287,
+    0.423
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.239,
+    0.239,
+    0.522
+   ],
+   "cuotas": [
+    4,
+    4,
+    1.83
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    1.05,
-    1.4
+    1,
+    1.7
    ],
    "pleno": {
     "local": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
+     0.368,
+     0.368,
+     0.184,
+     0.08
     ],
     "visitante": [
-     0.247,
-     0.345,
-     0.242,
-     0.167
+     0.183,
+     0.311,
+     0.264,
+     0.243
     ]
    },
    "marcador": {
@@ -4240,7 +4057,7 @@
      1,
      1
     ],
-    "prob": 0.137
+    "prob": 0.123
    },
    "sinDatos": [
     true,
@@ -4250,17 +4067,17 @@
     "local": null,
     "visitante": {
      "division": "Primera",
-     "pos": 11,
+     "pos": 12,
      "pts": 19,
-     "pj": 15,
+     "pj": 16,
      "gf": 16,
-     "gc": 24,
+     "gc": 29,
      "racha": [
-      "D",
       "E",
       "V",
       "E",
-      "V"
+      "V",
+      "D"
      ]
     }
    },
@@ -4271,7 +4088,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "César Soto",
+    "partidos": 6,
+    "efecto": -0.07493261455525606,
+    "pct": [
+     0,
+     0.5,
+     0.5
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -4290,35 +4128,43 @@
    "hora": "2026-12-16T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.228,
-    0.29,
+    0.253,
+    0.265,
     0.482
    ],
    "probModelo": [
-    0.228,
-    0.29,
-    0.482
+    0.211,
+    0.278,
+    0.512
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.248,
+    0.262,
+    0.49
+   ],
+   "cuotas": [
+    3.85,
+    3.65,
+    1.95
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    0.9,
-    1.4
+    1.05,
+    1.55
    ],
    "pleno": {
     "local": [
-     0.407,
-     0.366,
-     0.165,
-     0.063
+     0.35,
+     0.367,
+     0.193,
+     0.09
     ],
     "visitante": [
-     0.247,
-     0.345,
-     0.242,
-     0.167
+     0.212,
+     0.329,
+     0.255,
+     0.204
     ]
    },
    "marcador": {
@@ -4326,7 +4172,7 @@
      1,
      1
     ],
-    "prob": 0.136
+    "prob": 0.131
    },
    "sinDatos": [
     true,
@@ -4337,16 +4183,16 @@
     "visitante": {
      "division": "Primera",
      "pos": 15,
-     "pts": 16,
-     "pj": 15,
-     "gf": 13,
-     "gc": 21,
+     "pts": 17,
+     "pj": 16,
+     "gf": 15,
+     "gc": 23,
      "racha": [
-      "V",
       "D",
       "V",
       "E",
-      "V"
+      "V",
+      "E"
      ]
     }
    },
@@ -4357,7 +4203,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "José Luis Munuera",
+    "partidos": 9,
+    "efecto": 0.026650943396226413,
+    "pct": [
+     0.5555555555555556,
+     0.1111111111111111,
+     0.3333333333333333
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 2,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 1
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -4376,14 +4243,14 @@
    "hora": "2026-12-17T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.395,
-    0.289,
-    0.316
+    0.381,
+    0.291,
+    0.328
    ],
    "probModelo": [
-    0.395,
-    0.289,
-    0.316
+    0.381,
+    0.291,
+    0.328
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -4391,7 +4258,7 @@
    "signo": "1",
    "golesEsperados": [
     1.3,
-    1.15
+    1.2
    ],
    "pleno": {
     "local": [
@@ -4401,10 +4268,10 @@
      0.143
     ],
     "visitante": [
-     0.317,
-     0.364,
-     0.209,
-     0.11
+     0.301,
+     0.361,
+     0.217,
+     0.121
     ]
    },
    "marcador": {
@@ -4412,7 +4279,7 @@
      1,
      1
     ],
-    "prob": 0.139
+    "prob": 0.138
    },
    "sinDatos": [
     false,
@@ -4422,30 +4289,30 @@
     "local": {
      "division": "Segunda",
      "pos": 21,
-     "pts": 14,
-     "pj": 17,
-     "gf": 24,
-     "gc": 26,
+     "pts": 15,
+     "pj": 18,
+     "gf": 26,
+     "gc": 28,
      "racha": [
-      "D",
       "E",
       "V",
       "D",
-      "D"
+      "D",
+      "E"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 10,
-     "pts": 24,
-     "pj": 17,
+     "pos": 12,
+     "pts": 25,
+     "pj": 18,
      "gf": 16,
      "gc": 20,
      "racha": [
-      "D",
       "E",
       "D",
       "D",
+      "E",
       "E"
      ]
     }
@@ -4512,35 +4379,35 @@
    "hora": "2026-12-17T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.432,
-    0.271,
-    0.297
+    0.454,
+    0.267,
+    0.279
    ],
    "probModelo": [
-    0.432,
-    0.271,
-    0.297
+    0.454,
+    0.267,
+    0.279
    ],
    "probCuotas": null,
    "cuotas": null,
    "fuenteCuotas": null,
    "signo": "1",
    "golesEsperados": [
-    1.55,
-    1.25
+    1.6,
+    1.2
    ],
    "pleno": {
     "local": [
-     0.212,
-     0.329,
-     0.255,
-     0.204
+     0.202,
+     0.323,
+     0.258,
+     0.217
     ],
     "visitante": [
-     0.287,
-     0.358,
-     0.224,
-     0.132
+     0.301,
+     0.361,
+     0.217,
+     0.121
     ]
    },
    "marcador": {
@@ -4548,7 +4415,7 @@
      1,
      1
     ],
-    "prob": 0.127
+    "prob": 0.126
    },
    "sinDatos": [
     false,
@@ -4557,32 +4424,32 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 18,
-     "pts": 17,
-     "pj": 17,
-     "gf": 22,
-     "gc": 31,
+     "pos": 16,
+     "pts": 20,
+     "pj": 18,
+     "gf": 24,
+     "gc": 32,
      "racha": [
       "D",
       "D",
-      "D",
+      "V",
       "V",
       "V"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 11,
+     "pos": 13,
      "pts": 23,
-     "pj": 17,
-     "gf": 20,
-     "gc": 22,
+     "pj": 18,
+     "gf": 21,
+     "gc": 24,
      "racha": [
-      "V",
       "E",
       "D",
       "E",
-      "V"
+      "V",
+      "D"
      ]
     }
    },
@@ -4648,35 +4515,35 @@
    "hora": "2026-12-17T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.285,
-    0.283,
-    0.432
+    0.278,
+    0.293,
+    0.429
    ],
    "probModelo": [
-    0.285,
-    0.283,
-    0.432
+    0.278,
+    0.293,
+    0.429
    ],
    "probCuotas": null,
    "cuotas": null,
    "fuenteCuotas": null,
    "signo": "2",
    "golesEsperados": [
-    1.1,
-    1.4
+    1.05,
+    1.35
    ],
    "pleno": {
     "local": [
-     0.333,
-     0.366,
-     0.201,
-     0.1
+     0.35,
+     0.367,
+     0.193,
+     0.09
     ],
     "visitante": [
-     0.247,
-     0.345,
-     0.242,
-     0.167
+     0.259,
+     0.35,
+     0.236,
+     0.155
     ]
    },
    "marcador": {
@@ -4684,7 +4551,7 @@
      1,
      1
     ],
-    "prob": 0.137
+    "prob": 0.139
    },
    "sinDatos": [
     false,
@@ -4694,30 +4561,30 @@
     "local": {
      "division": "Segunda",
      "pos": 3,
-     "pts": 31,
-     "pj": 17,
+     "pts": 32,
+     "pj": 18,
      "gf": 25,
      "gc": 18,
      "racha": [
-      "V",
       "E",
       "V",
       "E",
-      "D"
+      "D",
+      "E"
      ]
     },
     "visitante": {
      "division": "Primera",
-     "pos": 6,
-     "pts": 23,
-     "pj": 15,
-     "gf": 25,
-     "gc": 16,
+     "pos": 7,
+     "pts": 24,
+     "pj": 16,
+     "gf": 26,
+     "gc": 17,
      "racha": [
-      "V",
       "E",
       "D",
       "V",
+      "E",
       "E"
      ]
     }
@@ -4784,14 +4651,14 @@
    "hora": "2026-12-17T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.054,
-    0.135,
-    0.811
+    0.044,
+    0.117,
+    0.839
    ],
    "probModelo": [
-    0.054,
-    0.135,
-    0.811
+    0.044,
+    0.117,
+    0.839
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -4799,7 +4666,7 @@
    "signo": "2",
    "golesEsperados": [
     0.6,
-    2.7
+    2.95
    ],
    "pleno": {
     "local": [
@@ -4809,10 +4676,10 @@
      0.023
     ],
     "visitante": [
-     0.067,
-     0.181,
-     0.245,
-     0.506
+     0.052,
+     0.154,
+     0.228,
+     0.565
     ]
    },
    "marcador": {
@@ -4820,7 +4687,7 @@
      0,
      2
     ],
-    "prob": 0.134
+    "prob": 0.125
    },
    "sinDatos": [
     true,
@@ -4831,16 +4698,16 @@
     "visitante": {
      "division": "Primera",
      "pos": 2,
-     "pts": 37,
-     "pj": 16,
-     "gf": 39,
+     "pts": 40,
+     "pj": 17,
+     "gf": 44,
      "gc": 14,
      "racha": [
       "V",
-      "V",
       "D",
       "V",
-      "E"
+      "E",
+      "V"
      ]
     }
    },
@@ -4870,14 +4737,14 @@
    "hora": "2026-12-19T13:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.618,
-    0.202,
-    0.18
+    0.614,
+    0.204,
+    0.182
    ],
    "probModelo": [
-    0.631,
-    0.181,
-    0.189
+    0.595,
+    0.2,
+    0.205
    ],
    "probCuotas": [
     0.616,
@@ -4892,21 +4759,21 @@
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    2.65,
-    1.45
+    2.45,
+    1.3
    ],
    "pleno": {
     "local": [
-     0.071,
-     0.187,
-     0.248,
-     0.494
+     0.086,
+     0.211,
+     0.259,
+     0.443
     ],
     "visitante": [
-     0.235,
-     0.34,
-     0.247,
-     0.179
+     0.273,
+     0.354,
+     0.23,
+     0.143
     ]
    },
    "marcador": {
@@ -4914,7 +4781,7 @@
      2,
      1
     ],
-    "prob": 0.084
+    "prob": 0.092
    },
    "sinDatos": [
     false,
@@ -4924,31 +4791,31 @@
     "local": {
      "division": "Primera",
      "pos": 5,
-     "pts": 25,
-     "pj": 15,
+     "pts": 26,
+     "pj": 16,
      "gf": 28,
      "gc": 23,
      "racha": [
-      "D",
       "E",
       "E",
       "V",
-      "V"
+      "V",
+      "E"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 10,
-     "pts": 20,
-     "pj": 15,
-     "gf": 24,
-     "gc": 35,
+     "pts": 21,
+     "pj": 16,
+     "gf": 25,
+     "gc": 36,
      "racha": [
+      "V",
+      "V",
+      "V",
       "D",
-      "V",
-      "V",
-      "V",
-      "D"
+      "E"
      ]
     }
    },
@@ -4978,14 +4845,14 @@
    "hora": "2026-12-19T13:00:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.472,
-    0.285,
-    0.243
+    0.474,
+    0.284,
+    0.242
    ],
    "probModelo": [
-    0.343,
-    0.348,
-    0.308
+    0.358,
+    0.337,
+    0.306
    ],
    "probCuotas": [
     0.487,
@@ -5032,13 +4899,13 @@
     "local": {
      "division": "Segunda",
      "pos": 14,
-     "pts": 21,
-     "pj": 17,
-     "gf": 13,
-     "gc": 14,
+     "pts": 22,
+     "pj": 18,
+     "gf": 15,
+     "gc": 16,
      "racha": [
-      "E",
       "D",
+      "E",
       "E",
       "E",
       "E"
@@ -5047,16 +4914,16 @@
     "visitante": {
      "division": "Segunda",
      "pos": 9,
-     "pts": 26,
-     "pj": 17,
-     "gf": 26,
-     "gc": 27,
+     "pts": 27,
+     "pj": 18,
+     "gf": 27,
+     "gc": 28,
      "racha": [
-      "V",
       "D",
       "V",
       "V",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -5101,14 +4968,14 @@
    "hora": "2026-12-19T15:15:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.445,
-    0.288,
-    0.267
+    0.447,
+    0.287,
+    0.266
    ],
    "probModelo": [
-    0.391,
-    0.337,
-    0.272
+    0.411,
+    0.328,
+    0.261
    ],
    "probCuotas": [
     0.451,
@@ -5155,29 +5022,29 @@
     "local": {
      "division": "Primera",
      "pos": 15,
-     "pts": 16,
-     "pj": 15,
-     "gf": 13,
-     "gc": 21,
+     "pts": 17,
+     "pj": 16,
+     "gf": 15,
+     "gc": 23,
      "racha": [
-      "V",
       "D",
       "V",
       "E",
-      "V"
+      "V",
+      "E"
      ]
     },
     "visitante": {
      "division": "Primera",
-     "pos": 14,
-     "pts": 17,
-     "pj": 15,
-     "gf": 16,
-     "gc": 16,
+     "pos": 13,
+     "pts": 18,
+     "pj": 16,
+     "gf": 17,
+     "gc": 17,
      "racha": [
-      "V",
       "E",
       "V",
+      "E",
       "E",
       "E"
      ]
@@ -5245,14 +5112,14 @@
    "hora": "2026-12-19T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.284,
-    0.268,
-    0.448
+    0.286,
+    0.269,
+    0.446
    ],
    "probModelo": [
-    0.166,
-    0.249,
-    0.585
+    0.179,
+    0.254,
+    0.567
    ],
    "probCuotas": [
     0.299,
@@ -5299,31 +5166,31 @@
     "local": {
      "division": "Segunda",
      "pos": 22,
-     "pts": 6,
-     "pj": 17,
-     "gf": 13,
-     "gc": 38,
+     "pts": 7,
+     "pj": 18,
+     "gf": 16,
+     "gc": 41,
      "racha": [
       "D",
       "D",
       "D",
-      "D",
+      "E",
       "E"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 8,
-     "pts": 28,
-     "pj": 17,
+     "pos": 7,
+     "pts": 29,
+     "pj": 18,
      "gf": 26,
      "gc": 19,
      "racha": [
-      "E",
       "D",
       "V",
       "E",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -5368,30 +5235,30 @@
    "hora": "2026-12-19T17:30:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.322,
+    0.308,
     0.262,
-    0.416
+    0.43
    ],
    "probModelo": [
-    0.255,
-    0.27,
-    0.475
+    0.215,
+    0.256,
+    0.529
    ],
    "probCuotas": [
-    0.33,
-    0.261,
-    0.409
+    0.319,
+    0.262,
+    0.419
    ],
    "cuotas": [
-    2.85,
+    2.95,
     3.6,
-    2.3
+    2.25
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
     1.3,
-    1.5
+    1.55
    ],
    "pleno": {
     "local": [
@@ -5401,10 +5268,10 @@
      0.143
     ],
     "visitante": [
-     0.223,
-     0.335,
-     0.251,
-     0.191
+     0.212,
+     0.329,
+     0.255,
+     0.204
     ]
    },
    "marcador": {
@@ -5412,7 +5279,7 @@
      1,
      1
     ],
-    "prob": 0.128
+    "prob": 0.126
    },
    "sinDatos": [
     false,
@@ -5421,30 +5288,30 @@
    "tabla": {
     "local": {
      "division": "Primera",
-     "pos": 11,
+     "pos": 12,
      "pts": 19,
-     "pj": 15,
+     "pj": 16,
      "gf": 16,
-     "gc": 24,
+     "gc": 29,
      "racha": [
-      "D",
       "E",
       "V",
       "E",
-      "V"
+      "V",
+      "D"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 8,
-     "pts": 21,
-     "pj": 15,
-     "gf": 24,
+     "pts": 24,
+     "pj": 16,
+     "gf": 26,
      "gc": 20,
      "racha": [
-      "D",
       "V",
       "D",
+      "V",
       "V",
       "V"
      ]
@@ -5512,14 +5379,14 @@
    "hora": "2026-12-19T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.329,
-    0.289,
-    0.382
+    0.327,
+    0.29,
+    0.383
    ],
    "probModelo": [
-    0.328,
-    0.301,
-    0.371
+    0.312,
+    0.313,
+    0.375
    ],
    "probCuotas": [
     0.329,
@@ -5565,32 +5432,32 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 5,
+     "pos": 6,
      "pts": 30,
-     "pj": 17,
+     "pj": 18,
      "gf": 25,
-     "gc": 23,
+     "gc": 24,
      "racha": [
-      "V",
       "D",
       "V",
       "D",
-      "V"
+      "V",
+      "D"
      ]
     },
     "visitante": {
      "division": "Segunda",
      "pos": 4,
-     "pts": 30,
-     "pj": 17,
+     "pts": 31,
+     "pj": 18,
      "gf": 30,
      "gc": 17,
      "racha": [
-      "D",
       "V",
       "V",
       "D",
-      "V"
+      "V",
+      "E"
      ]
     }
    },
@@ -5635,14 +5502,14 @@
    "hora": "2026-12-19T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.331,
-    0.249,
-    0.42
+    0.333,
+    0.248,
+    0.418
    ],
    "probModelo": [
-    0.281,
-    0.228,
-    0.491
+    0.299,
+    0.227,
+    0.474
    ],
    "probCuotas": [
     0.337,
@@ -5657,21 +5524,21 @@
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
-    1.6,
-    1.8
+    1.65,
+    1.85
    ],
    "pleno": {
     "local": [
-     0.202,
-     0.323,
-     0.258,
-     0.217
+     0.192,
+     0.317,
+     0.261,
+     0.23
     ],
     "visitante": [
-     0.165,
-     0.298,
-     0.268,
-     0.269
+     0.157,
+     0.291,
+     0.269,
+     0.283
     ]
    },
    "marcador": {
@@ -5679,7 +5546,7 @@
      1,
      1
     ],
-    "prob": 0.104
+    "prob": 0.1
    },
    "sinDatos": [
     false,
@@ -5688,32 +5555,32 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 19,
+     "pos": 20,
      "pts": 16,
-     "pj": 17,
-     "gf": 20,
-     "gc": 30,
+     "pj": 18,
+     "gf": 21,
+     "gc": 32,
      "racha": [
       "E",
-      "E",
       "D",
       "D",
-      "V"
+      "V",
+      "D"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 6,
+     "pos": 8,
      "pts": 29,
-     "pj": 17,
-     "gf": 35,
-     "gc": 27,
+     "pj": 18,
+     "gf": 36,
+     "gc": 31,
      "racha": [
-      "V",
       "E",
       "V",
       "V",
-      "V"
+      "V",
+      "D"
      ]
     }
    },
@@ -5763,9 +5630,9 @@
     0.058
    ],
    "probModelo": [
-    0.923,
-    0.049,
-    0.027
+    0.927,
+    0.048,
+    0.026
    ],
    "probCuotas": [
     0.842,
@@ -5812,9 +5679,9 @@
     "local": {
      "division": "Primera",
      "pos": 1,
-     "pts": 45,
-     "pj": 16,
-     "gf": 62,
+     "pts": 48,
+     "pj": 17,
+     "gf": 68,
      "gc": 18,
      "racha": [
       "V",
@@ -5826,17 +5693,17 @@
     },
     "visitante": {
      "division": "Primera",
-     "pos": 7,
-     "pts": 22,
-     "pj": 16,
-     "gf": 26,
+     "pos": 6,
+     "pts": 25,
+     "pj": 17,
+     "gf": 28,
      "gc": 34,
      "racha": [
-      "V",
       "D",
       "D",
       "D",
-      "D"
+      "D",
+      "V"
      ]
     }
    },
@@ -5902,30 +5769,30 @@
    "hora": "2026-12-19T20:00:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.528,
-    0.245,
-    0.227
-   ],
-   "probModelo": [
-    0.625,
-    0.213,
-    0.162
-   ],
-   "probCuotas": [
-    0.517,
+    0.518,
     0.248,
     0.235
    ],
+   "probModelo": [
+    0.609,
+    0.212,
+    0.179
+   ],
+   "probCuotas": [
+    0.507,
+    0.251,
+    0.242
+   ],
    "cuotas": [
-    1.8,
-    3.75,
-    3.95
+    1.83,
+    3.7,
+    3.85
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
     1.9,
-    1.2
+    1.25
    ],
    "pleno": {
     "local": [
@@ -5935,10 +5802,10 @@
      0.296
     ],
     "visitante": [
-     0.301,
-     0.361,
-     0.217,
-     0.121
+     0.287,
+     0.358,
+     0.224,
+     0.132
     ]
    },
    "marcador": {
@@ -5946,7 +5813,7 @@
      1,
      1
     ],
-    "prob": 0.111
+    "prob": 0.11
    },
    "sinDatos": [
     false,
@@ -5956,31 +5823,31 @@
     "local": {
      "division": "Segunda",
      "pos": 2,
-     "pts": 38,
-     "pj": 17,
-     "gf": 30,
-     "gc": 15,
+     "pts": 39,
+     "pj": 18,
+     "gf": 33,
+     "gc": 18,
      "racha": [
       "V",
       "V",
       "V",
-      "V",
-      "D"
+      "D",
+      "E"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 12,
-     "pts": 22,
-     "pj": 17,
-     "gf": 26,
-     "gc": 25,
+     "pos": 10,
+     "pts": 25,
+     "pj": 18,
+     "gf": 28,
+     "gc": 26,
      "racha": [
-      "V",
       "D",
       "E",
       "V",
-      "D"
+      "D",
+      "V"
      ]
     }
    },
@@ -6046,24 +5913,24 @@
    "hora": "2026-12-20T13:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.57,
-    0.236,
-    0.194
+    0.579,
+    0.231,
+    0.19
    ],
    "probModelo": [
-    0.553,
-    0.239,
-    0.207
+    0.564,
+    0.238,
+    0.198
    ],
    "probCuotas": [
-    0.572,
-    0.235,
-    0.192
+    0.581,
+    0.23,
+    0.189
    ],
    "cuotas": [
-    1.65,
-    4,
-    4.9
+    1.63,
+    4.1,
+    5
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
@@ -6099,26 +5966,26 @@
    "tabla": {
     "local": {
      "division": "Primera",
-     "pos": 13,
+     "pos": 14,
      "pts": 18,
-     "pj": 15,
+     "pj": 16,
      "gf": 18,
-     "gc": 28,
+     "gc": 30,
      "racha": [
-      "V",
       "D",
       "D",
       "V",
-      "V"
+      "V",
+      "D"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 20,
      "pts": 5,
-     "pj": 15,
+     "pj": 16,
      "gf": 13,
-     "gc": 34,
+     "gc": 40,
      "racha": [
       "D",
       "D",
@@ -6189,8 +6056,8 @@
    ],
    "probModelo": [
     0.29,
-    0.332,
-    0.378
+    0.327,
+    0.382
    ],
    "probCuotas": [
     0.377,
@@ -6236,32 +6103,32 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 17,
-     "pts": 17,
-     "pj": 17,
-     "gf": 18,
-     "gc": 25,
+     "pos": 18,
+     "pts": 18,
+     "pj": 18,
+     "gf": 21,
+     "gc": 28,
      "racha": [
-      "V",
       "V",
       "D",
       "V",
+      "E",
       "E"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 7,
-     "pts": 28,
-     "pj": 17,
-     "gf": 19,
+     "pos": 5,
+     "pts": 31,
+     "pj": 18,
+     "gf": 20,
      "gc": 11,
      "racha": [
       "E",
       "E",
-      "E",
       "V",
-      "D"
+      "D",
+      "V"
      ]
     }
    },
@@ -6306,14 +6173,14 @@
    "hora": "2026-12-20T15:15:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.242,
+    0.243,
     0.265,
-    0.494
+    0.493
    ],
    "probModelo": [
-    0.256,
-    0.276,
-    0.468
+    0.267,
+    0.275,
+    0.458
    ],
    "probCuotas": [
     0.24,
@@ -6360,31 +6227,31 @@
     "local": {
      "division": "Primera",
      "pos": 16,
-     "pts": 13,
-     "pj": 15,
-     "gf": 13,
-     "gc": 18,
+     "pts": 14,
+     "pj": 16,
+     "gf": 14,
+     "gc": 19,
      "racha": [
-      "D",
       "E",
       "D",
       "D",
-      "D"
+      "D",
+      "E"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 3,
-     "pts": 34,
-     "pj": 16,
-     "gf": 35,
-     "gc": 20,
+     "pts": 35,
+     "pj": 17,
+     "gf": 37,
+     "gc": 22,
      "racha": [
-      "D",
       "V",
       "V",
       "D",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -6450,14 +6317,14 @@
    "hora": "2026-12-20T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.439,
+    0.438,
     0.298,
-    0.262
+    0.264
    ],
    "probModelo": [
-    0.428,
-    0.296,
-    0.276
+    0.41,
+    0.297,
+    0.293
    ],
    "probCuotas": [
     0.441,
@@ -6503,32 +6370,32 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 11,
+     "pos": 13,
      "pts": 23,
-     "pj": 17,
-     "gf": 20,
-     "gc": 22,
+     "pj": 18,
+     "gf": 21,
+     "gc": 24,
      "racha": [
-      "V",
       "E",
       "D",
       "E",
-      "V"
+      "V",
+      "D"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 13,
-     "pts": 22,
-     "pj": 17,
-     "gf": 22,
-     "gc": 24,
+     "pos": 11,
+     "pts": 25,
+     "pj": 18,
+     "gf": 24,
+     "gc": 25,
      "racha": [
-      "V",
       "D",
       "D",
       "E",
-      "D"
+      "D",
+      "V"
      ]
     }
    },
@@ -6599,9 +6466,9 @@
     0.211
    ],
    "probModelo": [
-    0.519,
+    0.521,
     0.257,
-    0.223
+    0.222
    ],
    "probCuotas": [
     0.533,
@@ -6648,31 +6515,31 @@
     "local": {
      "division": "Primera",
      "pos": 9,
-     "pts": 20,
-     "pj": 15,
-     "gf": 22,
-     "gc": 21,
+     "pts": 21,
+     "pj": 16,
+     "gf": 25,
+     "gc": 24,
      "racha": [
-      "D",
       "E",
       "V",
       "V",
+      "E",
       "E"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 19,
-     "pts": 11,
-     "pj": 15,
+     "pts": 12,
+     "pj": 16,
      "gf": 17,
      "gc": 26,
      "racha": [
       "D",
-      "D",
       "E",
       "D",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -6738,43 +6605,43 @@
    "hora": "2026-12-20T17:30:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.383,
-    0.299,
-    0.319
+    0.382,
+    0.304,
+    0.314
    ],
    "probModelo": [
-    0.302,
-    0.336,
-    0.362
+    0.282,
+    0.326,
+    0.392
    ],
    "probCuotas": [
-    0.392,
-    0.294,
-    0.314
+    0.394,
+    0.3,
+    0.305
    ],
    "cuotas": [
     2.4,
-    3.2,
-    3
+    3.15,
+    3.1
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    1.2,
-    1.05
+    1.15,
+    1
    ],
    "pleno": {
     "local": [
-     0.301,
-     0.361,
-     0.217,
-     0.121
+     0.317,
+     0.364,
+     0.209,
+     0.11
     ],
     "visitante": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
+     0.368,
+     0.368,
+     0.184,
+     0.08
     ]
    },
    "marcador": {
@@ -6782,7 +6649,7 @@
      1,
      1
     ],
-    "prob": 0.143
+    "prob": 0.145
    },
    "sinDatos": [
     false,
@@ -6791,32 +6658,32 @@
    "tabla": {
     "local": {
      "division": "Primera",
-     "pos": 17,
+     "pos": 18,
      "pts": 13,
-     "pj": 15,
+     "pj": 16,
      "gf": 8,
-     "gc": 24,
+     "gc": 26,
      "racha": [
-      "V",
       "D",
       "D",
       "E",
+      "D",
       "D"
      ]
     },
     "visitante": {
      "division": "Primera",
-     "pos": 18,
-     "pts": 12,
-     "pj": 15,
-     "gf": 19,
-     "gc": 27,
+     "pos": 17,
+     "pts": 13,
+     "pj": 16,
+     "gf": 22,
+     "gc": 30,
      "racha": [
-      "D",
       "E",
       "E",
       "D",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -6882,35 +6749,43 @@
    "hora": "2026-12-20T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.488,
-    0.243,
-    0.269
+    0.578,
+    0.238,
+    0.184
    ],
    "probModelo": [
-    0.488,
-    0.243,
-    0.269
+    0.506,
+    0.235,
+    0.259
    ],
-   "probCuotas": null,
-   "cuotas": null,
-   "fuenteCuotas": null,
+   "probCuotas": [
+    0.585,
+    0.238,
+    0.177
+   ],
+   "cuotas": [
+    1.59,
+    3.9,
+    5.25
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    1.85,
-    1.35
+    2.05,
+    1.1
    ],
    "pleno": {
     "local": [
-     0.157,
-     0.291,
-     0.269,
-     0.283
+     0.129,
+     0.264,
+     0.271,
+     0.337
     ],
     "visitante": [
-     0.259,
-     0.35,
-     0.236,
-     0.155
+     0.333,
+     0.366,
+     0.201,
+     0.1
     ]
    },
    "marcador": {
@@ -6918,7 +6793,7 @@
      1,
      1
     ],
-    "prob": 0.11
+    "prob": 0.104
    },
    "sinDatos": [
     false,
@@ -6927,15 +6802,15 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 18,
-     "pts": 17,
-     "pj": 17,
-     "gf": 22,
-     "gc": 31,
+     "pos": 16,
+     "pts": 20,
+     "pj": 18,
+     "gf": 24,
+     "gc": 32,
      "racha": [
       "D",
       "D",
-      "D",
+      "V",
       "V",
       "V"
      ]
@@ -6943,16 +6818,16 @@
     "visitante": {
      "division": "Segunda",
      "pos": 21,
-     "pts": 14,
-     "pj": 17,
-     "gf": 24,
-     "gc": 26,
+     "pts": 15,
+     "pj": 18,
+     "gf": 26,
+     "gc": 28,
      "racha": [
-      "D",
       "E",
       "V",
       "D",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -6997,14 +6872,14 @@
    "hora": "2026-12-20T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.475,
+    0.476,
     0.281,
-    0.244
+    0.243
    ],
    "probModelo": [
-    0.487,
-    0.291,
-    0.222
+    0.495,
+    0.288,
+    0.216
    ],
    "probCuotas": [
     0.473,
@@ -7050,32 +6925,32 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 10,
-     "pts": 24,
-     "pj": 17,
+     "pos": 12,
+     "pts": 25,
+     "pj": 18,
      "gf": 16,
      "gc": 20,
      "racha": [
-      "D",
       "E",
       "D",
       "D",
+      "E",
       "E"
      ]
     },
     "visitante": {
      "division": "Segunda",
-     "pos": 16,
-     "pts": 19,
-     "pj": 17,
-     "gf": 17,
-     "gc": 27,
+     "pos": 17,
+     "pts": 20,
+     "pj": 18,
+     "gf": 20,
+     "gc": 30,
      "racha": [
-      "D",
       "V",
       "V",
       "E",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -7141,14 +7016,14 @@
    "hora": "2026-12-20T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.109,
-    0.164,
-    0.726
+    0.108,
+    0.163,
+    0.729
    ],
    "probModelo": [
-    0.146,
-    0.231,
-    0.623
+    0.128,
+    0.218,
+    0.654
    ],
    "probCuotas": [
     0.105,
@@ -7194,32 +7069,32 @@
    "tabla": {
     "local": {
      "division": "Primera",
-     "pos": 12,
-     "pts": 18,
-     "pj": 15,
-     "gf": 19,
-     "gc": 23,
+     "pos": 11,
+     "pts": 19,
+     "pj": 16,
+     "gf": 20,
+     "gc": 24,
      "racha": [
-      "V",
       "E",
       "D",
       "D",
-      "V"
+      "V",
+      "E"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 2,
-     "pts": 37,
-     "pj": 16,
-     "gf": 39,
+     "pts": 40,
+     "pj": 17,
+     "gf": 44,
      "gc": 14,
      "racha": [
       "V",
-      "V",
       "D",
       "V",
-      "E"
+      "E",
+      "V"
      ]
     }
    },
@@ -7251,12 +7126,12 @@
    "prob": [
     0.664,
     0.205,
-    0.131
+    0.13
    ],
    "probModelo": [
-    0.643,
-    0.242,
-    0.116
+    0.648,
+    0.241,
+    0.111
    ],
    "probCuotas": [
     0.666,
@@ -7303,14 +7178,14 @@
     "local": {
      "division": "Segunda",
      "pos": 1,
-     "pts": 40,
-     "pj": 17,
-     "gf": 30,
-     "gc": 5,
+     "pts": 43,
+     "pj": 18,
+     "gf": 34,
+     "gc": 6,
      "racha": [
       "V",
-      "V",
       "E",
+      "V",
       "V",
       "V"
      ]
@@ -7318,16 +7193,16 @@
     "visitante": {
      "division": "Segunda",
      "pos": 3,
-     "pts": 31,
-     "pj": 17,
+     "pts": 32,
+     "pj": 18,
      "gf": 25,
      "gc": 18,
      "racha": [
-      "V",
       "E",
       "V",
       "E",
-      "D"
+      "D",
+      "E"
      ]
     }
    },
@@ -7386,14 +7261,14 @@
    "hora": "2026-12-21T19:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.381,
-    0.26,
-    0.359
+    0.411,
+    0.265,
+    0.325
    ],
    "probModelo": [
-    0.381,
-    0.26,
-    0.359
+    0.411,
+    0.265,
+    0.325
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -7401,7 +7276,7 @@
    "signo": "1",
    "golesEsperados": [
     1.55,
-    1.5
+    1.35
    ],
    "pleno": {
     "local": [
@@ -7411,10 +7286,10 @@
      0.204
     ],
     "visitante": [
-     0.223,
-     0.335,
-     0.251,
-     0.191
+     0.259,
+     0.35,
+     0.236,
+     0.155
     ]
    },
    "marcador": {
@@ -7422,7 +7297,7 @@
      1,
      1
     ],
-    "prob": 0.119
+    "prob": 0.124
    },
    "sinDatos": [
     false,
@@ -7431,32 +7306,32 @@
    "tabla": {
     "local": {
      "division": "Segunda",
-     "pos": 20,
-     "pts": 15,
-     "pj": 17,
-     "gf": 22,
-     "gc": 30,
+     "pos": 19,
+     "pts": 16,
+     "pj": 18,
+     "gf": 23,
+     "gc": 31,
      "racha": [
       "D",
+      "E",
+      "E",
       "D",
-      "E",
-      "E",
-      "D"
+      "E"
      ]
     },
     "visitante": {
      "division": "Segunda",
      "pos": 15,
      "pts": 21,
-     "pj": 17,
-     "gf": 19,
-     "gc": 24,
+     "pj": 18,
+     "gf": 20,
+     "gc": 26,
      "racha": [
-      "D",
       "V",
       "D",
       "V",
-      "E"
+      "E",
+      "D"
      ]
     }
    },
@@ -7486,30 +7361,30 @@
    "hora": "2026-12-21T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.458,
-    0.262,
-    0.281
+    0.47,
+    0.253,
+    0.277
    ],
    "probModelo": [
-    0.434,
-    0.255,
-    0.311
+    0.437,
+    0.262,
+    0.301
    ],
    "probCuotas": [
-    0.46,
-    0.262,
-    0.278
+    0.473,
+    0.252,
+    0.274
    ],
    "cuotas": [
-    2.05,
-    3.6,
-    3.4
+    2,
+    3.75,
+    3.45
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
     1.7,
-    1.3
+    1.25
    ],
    "pleno": {
     "local": [
@@ -7519,10 +7394,10 @@
      0.243
     ],
     "visitante": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
+     0.287,
+     0.358,
+     0.224,
+     0.132
     ]
    },
    "marcador": {
@@ -7530,7 +7405,7 @@
      1,
      1
     ],
-    "prob": 0.119
+    "prob": 0.12
    },
    "sinDatos": [
     false,
@@ -7539,32 +7414,32 @@
    "tabla": {
     "local": {
      "division": "Primera",
-     "pos": 6,
-     "pts": 23,
-     "pj": 15,
-     "gf": 25,
-     "gc": 16,
+     "pos": 7,
+     "pts": 24,
+     "pj": 16,
+     "gf": 26,
+     "gc": 17,
      "racha": [
-      "V",
       "E",
       "D",
       "V",
+      "E",
       "E"
      ]
     },
     "visitante": {
      "division": "Primera",
      "pos": 4,
-     "pts": 30,
-     "pj": 15,
-     "gf": 27,
-     "gc": 22,
+     "pts": 31,
+     "pj": 16,
+     "gf": 28,
+     "gc": 23,
      "racha": [
-      "V",
       "V",
       "E",
       "D",
-      "V"
+      "V",
+      "E"
      ]
     }
    },
