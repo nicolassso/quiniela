@@ -175,7 +175,8 @@
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_16_lunes.pdf",
   "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_femenina_-_temp_2026-27_-_jornada_10_aplazado.pdf",
-  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf",
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf"
  ],
  "partidos": [
   {
@@ -3903,6 +3904,42 @@
    "textoPDF": "CD Mirandés RC Deportivo",
    "arbitro": "Adrián Cordero",
    "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf"
+  },
+  {
+   "fecha": "2026-12-17",
+   "comp": "COPA",
+   "local": "Andorra",
+   "visitante": "Tenerife",
+   "textoPDF": "FC Andorra CD Tenerife",
+   "arbitro": "Germán Cid",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf"
+  },
+  {
+   "fecha": "2026-12-17",
+   "comp": "COPA",
+   "local": "Cadiz",
+   "visitante": "Sp Gijon",
+   "textoPDF": "Cádiz CF Real Sporting de Gijón",
+   "arbitro": "Dámaso Arcediano",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf"
+  },
+  {
+   "fecha": "2026-12-17",
+   "comp": "COPA",
+   "local": "Real Ávila",
+   "visitante": "Real Madrid",
+   "textoPDF": "Real Ávila CF Real Madrid CF",
+   "arbitro": "Manuel Jesús Orellana",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf"
+  },
+  {
+   "fecha": "2026-12-17",
+   "comp": "COPA",
+   "local": "Granada",
+   "visitante": "Ath Bilbao",
+   "textoPDF": "Granada CF Athletic Club",
+   "arbitro": "Francisco José Hernández",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf"
   }
  ]
 }
