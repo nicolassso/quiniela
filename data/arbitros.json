@@ -176,7 +176,16 @@
   "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_martes.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_femenina_-_temp_2026-27_-_jornada_10_aplazado.pdf",
   "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_miercoles.pdf",
-  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf"
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf",
+  "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_femenina_jornada_11_1.pdf",
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_la_reina_-_temp_2026-27_-_1-8_de_final.pdf",
+  "https://rfef.es/sites/default/files/designaciones_liga_2a_rfef_masculina_jornada_16_-_grupo_1_1.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_rfef_masculina_-_temp_2026-27_-_jornada_16_-_grupo_2.pdf",
+  "https://rfef.es/sites/default/files/designaciones_liga_2a_rfef_masculina_jornada_16_-_grupo_3_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_liga_2a_rfef_masculina_jornada_16_-_grupo_4_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_rfef_masculina_-_temp_2026-27_-_jornada_16_-_grupo_5.pdf",
+  "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
  ],
  "partidos": [
   {
@@ -3940,6 +3949,186 @@
    "textoPDF": "Granada CF Athletic Club",
    "arbitro": "Francisco José Hernández",
    "pdf": "https://rfef.es/sites/default/files/designaciones_copa_sm_el_rey_-_temp_2026-27_-_1-16_de_final_jueves.pdf"
+  },
+  {
+   "fecha": "2026-12-18",
+   "comp": "OTRA",
+   "local": "Logrones",
+   "visitante": "Real Unión Club",
+   "textoPDF": "UD Logroñés Real Unión Club",
+   "arbitro": "Pol Gòdia",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "Ponferradina",
+   "visitante": "Ath Bilbao",
+   "textoPDF": "SD Ponferradina Athletic Club",
+   "arbitro": "Manuel Ramírez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "UD Ourense",
+   "visitante": "Deportivo",
+   "textoPDF": "UD Ourense RC Deportivo Fabril",
+   "arbitro": "Alejandro Tomé",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "CP",
+   "visitante": "Cacereño CD Coria",
+   "textoPDF": "CP Cacereño CD Coria",
+   "arbitro": "Federico Javier Sáiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "Cultural Leonesa",
+   "visitante": "Real Avilés Industrial",
+   "textoPDF": "CyD Leonesa Real Avilés Industrial",
+   "arbitro": "José David Martínez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "Lugo",
+   "visitante": "Barakaldo CF",
+   "textoPDF": "CD Lugo Barakaldo CF",
+   "arbitro": "Ángel Caro",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "Santander",
+   "visitante": "Zamora CF",
+   "textoPDF": "Racing Club Ferrol Zamora CF",
+   "arbitro": "Francisco García",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "Arenas",
+   "visitante": "Club Unionistas de Salamanca CF",
+   "textoPDF": "Arenas Club Unionistas de Salamanca CF",
+   "arbitro": "Álvaro Rodríguez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "Pontevedra CF",
+   "visitante": "Mirandes",
+   "textoPDF": "Pontevedra CF CD Mirandés",
+   "arbitro": "Álvaro Cánovas",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "AD Mérida",
+   "visitante": "Extremadura UD",
+   "textoPDF": "AD Mérida CD Extremadura",
+   "arbitro": "Rubén Ruipérez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf"
+  },
+  {
+   "fecha": "2026-12-18",
+   "comp": "OTRA",
+   "local": "Ath Madrid",
+   "visitante": "Madrileño Algeciras CF",
+   "textoPDF": "Atlético Madrileño Algeciras CF",
+   "arbitro": "Joaquín Béjar",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-18",
+   "comp": "OTRA",
+   "local": "Ibiza",
+   "visitante": "Real Murcia CF",
+   "textoPDF": "UD Ibiza Real Murcia CF",
+   "arbitro": "Francisco José Ortega",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "Zaragoza",
+   "visitante": "Hércules de Alicante CF",
+   "textoPDF": "Real Zaragoza Hércules de Alicante CF",
+   "arbitro": "Aimar Velasco",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "Alcorcon",
+   "visitante": "Rayo Majadahonda",
+   "textoPDF": "AD Alcorcón CF Rayo Majadahonda",
+   "arbitro": "Jesús López",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "OTRA",
+   "local": "Real",
+   "visitante": "Jaén CF Juventud de Torremolinos CF",
+   "textoPDF": "Real Jaén CF Juventud de Torremolinos CF",
+   "arbitro": "Juan Francisco Roca",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "CD Teruel",
+   "visitante": "Cartagena",
+   "textoPDF": "CD Teruel FC Cartagena",
+   "arbitro": "Gerard Rius",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "Huesca",
+   "visitante": "Real Madrid",
+   "textoPDF": "SD Huesca Real Madrid Castilla",
+   "arbitro": "Manuel Camacho",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "Antequera CF",
+   "visitante": "Águilas FC",
+   "textoPDF": "Antequera CF Águilas FC",
+   "arbitro": "Víctor Manuel Broncano",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "CE Europa",
+   "visitante": "Gimnàstic de Tarragona",
+   "textoPDF": "CE Europa Gimnàstic de Tarragona",
+   "arbitro": "Alfredo Ramo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "OTRA",
+   "local": "Villarreal",
+   "visitante": "Sant Andreu",
+   "textoPDF": "Villarreal CF UE Sant Andreu",
+   "arbitro": "Antonio Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
   }
  ]
 }
