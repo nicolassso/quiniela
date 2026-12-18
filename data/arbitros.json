@@ -185,7 +185,10 @@
   "https://rfef.es/sites/default/files/designaciones_liga_2a_rfef_masculina_jornada_16_-_grupo_4_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_rfef_masculina_-_temp_2026-27_-_jornada_16_-_grupo_5.pdf",
   "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_1_0.pdf",
-  "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_sabado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_la_reina_-_temp_2026-27_-_1-8_de_final_0.pdf"
  ],
  "partidos": [
   {
@@ -4129,6 +4132,87 @@
    "textoPDF": "Villarreal CF UE Sant Andreu",
    "arbitro": "Antonio Sánchez",
    "pdf": "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP2",
+   "local": "Sabadell",
+   "visitante": "Las Palmas",
+   "textoPDF": "CE Sabadell FC UD Las Palmas",
+   "arbitro": "Manuel Ángel Pérez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP2",
+   "local": "Ceuta",
+   "visitante": "Eibar",
+   "textoPDF": "AD Ceuta FC SD Eibar",
+   "arbitro": "Daniel Miranda",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP2",
+   "local": "Burgos",
+   "visitante": "Girona",
+   "textoPDF": "Burgos CF Girona FC",
+   "arbitro": "Saúl Ais",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP2",
+   "local": "Real Sociedad",
+   "visitante": "Cordoba",
+   "textoPDF": "Real Sociedad de Fútbol SAD Córdoba CF",
+   "arbitro": "Andrés Fuentes",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP2",
+   "local": "Almeria",
+   "visitante": "Valladolid",
+   "textoPDF": "UD Almería Real Valladolid CF",
+   "arbitro": "Dámaso Arcediano",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP1",
+   "local": "Sevilla",
+   "visitante": "Santander",
+   "textoPDF": "Sevilla FC Real Racing Club de Santander",
+   "arbitro": "César Soto",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP1",
+   "local": "Valencia",
+   "visitante": "Espanol",
+   "textoPDF": "Valencia CF RCD Espanyol de Barcelona",
+   "arbitro": "Ricardo De Burgos",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP1",
+   "local": "Osasuna",
+   "visitante": "Villarreal",
+   "textoPDF": "Club Atlético Osasuna Villarreal CF",
+   "arbitro": "Manuel Jesús Orellana",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-19",
+   "comp": "SP1",
+   "local": "Barcelona",
+   "visitante": "Sociedad",
+   "textoPDF": "FC Barcelona Real Sociedad de Fútbol",
+   "arbitro": "Francisco José Hernández",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
   }
  ]
 }
