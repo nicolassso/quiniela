@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T23:39:32.660Z",
+ "actualizado": "2026-12-18T05:29:11.064Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 318,
  "aciertos": {
@@ -8,321 +8,6 @@
   "desde": "2026-11-29"
  },
  "partidos": [
-  {
-   "id": "401882289",
-   "local": "Eldense",
-   "visitante": "FC Andorra",
-   "equipoLocal": "Eldense",
-   "equipoVisitante": "Andorra",
-   "hora": "2026-12-14T19:30:00.000Z",
-   "competicion": "esp.2",
-   "prob": [
-    0.378,
-    0.284,
-    0.338
-   ],
-   "probModelo": [
-    0.484,
-    0.251,
-    0.265
-   ],
-   "probCuotas": [
-    0.39,
-    0.286,
-    0.324
-   ],
-   "cuotas": [
-    2.34,
-    3.19,
-    2.82
-   ],
-   "fuenteCuotas": "media de varias casas",
-   "signo": "1",
-   "golesEsperados": [
-    1.45,
-    1.35
-   ],
-   "pleno": {
-    "local": [
-     0.235,
-     0.34,
-     0.247,
-     0.179
-    ],
-    "visitante": [
-     0.259,
-     0.35,
-     0.236,
-     0.155
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.129
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Segunda",
-     "pos": 15,
-     "pts": 21,
-     "pj": 17,
-     "gf": 19,
-     "gc": 24,
-     "racha": [
-      "D",
-      "V",
-      "D",
-      "V",
-      "E"
-     ]
-    },
-    "visitante": {
-     "division": "Segunda",
-     "pos": 18,
-     "pts": 17,
-     "pj": 17,
-     "gf": 22,
-     "gc": 31,
-     "racha": [
-      "D",
-      "D",
-      "D",
-      "V",
-      "V"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 2,
-    "ganaLocal": 1,
-    "empates": 0,
-    "ganaVisitante": 1,
-    "partidos": [
-     {
-      "fecha": "2024-04-06",
-      "local": "Eldense",
-      "visitante": "Andorra",
-      "gl": 0,
-      "gv": 2
-     },
-     {
-      "fecha": "2023-11-12",
-      "local": "Andorra",
-      "visitante": "Eldense",
-      "gl": 1,
-      "gv": 3
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "José Antonio Villalobos",
-    "partidos": 7,
-    "efecto": -0.058285193067801756,
-    "pct": [
-     0.14285714285714285,
-     0.42857142857142855,
-     0.42857142857142855
-    ],
-    "local": {
-     "partidos": 1,
-     "ganados": 1,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 1
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    2
-   ],
-   "enJuego": false
-  },
-  {
-   "id": "401882772",
-   "local": "Espanyol",
-   "visitante": "Celta Vigo",
-   "equipoLocal": "Espanol",
-   "equipoVisitante": "Celta",
-   "hora": "2026-12-14T20:00:00.000Z",
-   "competicion": "esp.1",
-   "prob": [
-    0.346,
-    0.303,
-    0.351
-   ],
-   "probModelo": [
-    0.384,
-    0.347,
-    0.269
-   ],
-   "probCuotas": [
-    0.368,
-    0.298,
-    0.335
-   ],
-   "cuotas": [
-    2.55,
-    3.15,
-    2.8
-   ],
-   "fuenteCuotas": "media de varias casas",
-   "signo": "2",
-   "golesEsperados": [
-    1.05,
-    1.05
-   ],
-   "pleno": {
-    "local": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
-    ],
-    "visitante": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
-    ]
-   },
-   "marcador": {
-    "goles": [
-     1,
-     1
-    ],
-    "prob": 0.146
-   },
-   "sinDatos": [
-    false,
-    false
-   ],
-   "tabla": {
-    "local": {
-     "division": "Primera",
-     "pos": 14,
-     "pts": 17,
-     "pj": 15,
-     "gf": 16,
-     "gc": 16,
-     "racha": [
-      "V",
-      "E",
-      "V",
-      "E",
-      "E"
-     ]
-    },
-    "visitante": {
-     "division": "Primera",
-     "pos": 16,
-     "pts": 13,
-     "pj": 15,
-     "gf": 13,
-     "gc": 18,
-     "racha": [
-      "D",
-      "E",
-      "D",
-      "D",
-      "D"
-     ]
-    }
-   },
-   "h2h": {
-    "n": 8,
-    "ganaLocal": 4,
-    "empates": 2,
-    "ganaVisitante": 2,
-    "partidos": [
-     {
-      "fecha": "2026-02-14",
-      "local": "Espanol",
-      "visitante": "Celta",
-      "gl": 2,
-      "gv": 2
-     },
-     {
-      "fecha": "2025-11-30",
-      "local": "Celta",
-      "visitante": "Espanol",
-      "gl": 0,
-      "gv": 1
-     },
-     {
-      "fecha": "2025-04-12",
-      "local": "Celta",
-      "visitante": "Espanol",
-      "gl": 0,
-      "gv": 2
-     },
-     {
-      "fecha": "2024-11-30",
-      "local": "Espanol",
-      "visitante": "Celta",
-      "gl": 3,
-      "gv": 1
-     },
-     {
-      "fecha": "2023-03-18",
-      "local": "Espanol",
-      "visitante": "Celta",
-      "gl": 1,
-      "gv": 3
-     }
-    ]
-   },
-   "arbitro": {
-    "nombre": "César Soto",
-    "partidos": 5,
-    "efecto": -0.06722408026755852,
-    "pct": [
-     0,
-     0.4,
-     0.6
-    ],
-    "local": {
-     "partidos": 0,
-     "ganados": 0,
-     "empatados": 0,
-     "perdidos": 0
-    },
-    "visitante": {
-     "partidos": 1,
-     "ganados": 0,
-     "empatados": 1,
-     "perdidos": 0
-    }
-   },
-   "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
-   },
-   "resultado": [
-    1,
-    1
-   ],
-   "enJuego": false
-  },
   {
    "id": "401938086",
    "local": "CE Europa",
@@ -3179,7 +2864,7 @@
    "probModelo": [
     0.312,
     0.313,
-    0.376
+    0.375
    ],
    "probCuotas": [
     0.334,
@@ -3971,7 +3656,7 @@
     0.497
    ],
    "probModelo": [
-    0.266,
+    0.267,
     0.275,
     0.458
    ],
@@ -4398,9 +4083,9 @@
    "hora": "2026-12-20T17:30:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.384,
-    0.305,
-    0.311
+    0.376,
+    0.309,
+    0.315
    ],
    "probModelo": [
     0.282,
@@ -4408,27 +4093,27 @@
     0.391
    ],
    "probCuotas": [
-    0.396,
-    0.302,
-    0.302
+    0.388,
+    0.306,
+    0.306
    ],
    "cuotas": [
-    2.4,
-    3.15,
-    3.15
+    2.45,
+    3.1,
+    3.1
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    1.15,
+    1.1,
     1
    ],
    "pleno": {
     "local": [
-     0.317,
-     0.364,
-     0.209,
-     0.11
+     0.333,
+     0.366,
+     0.201,
+     0.1
     ],
     "visitante": [
      0.368,
@@ -4672,7 +4357,7 @@
    "probModelo": [
     0.495,
     0.288,
-    0.216
+    0.217
    ],
    "probCuotas": [
     0.477,
