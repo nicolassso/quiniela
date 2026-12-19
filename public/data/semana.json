@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-19T14:15:09.233Z",
+ "actualizado": "2026-12-19T18:29:00.080Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 318,
  "aciertos": {
-  "partidos": 98,
-  "acertados": 52,
+  "partidos": 102,
+  "acertados": 55,
   "desde": "2026-11-29"
  },
  "partidos": [
@@ -1742,8 +1742,11 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
-   "enJuego": true
+   "resultado": [
+    4,
+    0
+   ],
+   "enJuego": false
   },
   {
    "id": "401883082",
@@ -1886,8 +1889,11 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
-   "enJuego": true
+   "resultado": [
+    2,
+    1
+   ],
+   "enJuego": false
   },
   {
    "id": "401882757",
@@ -2051,7 +2057,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    0,
+    2
+   ],
    "enJuego": false
   },
   {
@@ -2195,7 +2204,10 @@
     "visitante": [],
     "efecto": 0
    },
-   "resultado": null,
+   "resultado": [
+    0,
+    2
+   ],
    "enJuego": false
   },
   {
@@ -2361,7 +2373,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401883084",
@@ -2505,7 +2517,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401882285",
@@ -2628,7 +2640,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401882762",
@@ -2974,9 +2986,9 @@
     0.182
    ],
    "probModelo": [
-    0.564,
+    0.563,
     0.238,
-    0.198
+    0.199
    ],
    "probCuotas": [
     0.598,
