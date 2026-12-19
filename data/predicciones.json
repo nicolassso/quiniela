@@ -119,8 +119,11 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
-  "enJuego": true
+  "resultado": [
+   2,
+   2
+  ],
+  "enJuego": false
  },
  "401882286": {
   "id": "401882286",
@@ -2422,8 +2425,11 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
-  "enJuego": true
+  "resultado": [
+   1,
+   3
+  ],
+  "enJuego": false
  },
  "401882761": {
   "id": "401882761",
@@ -2752,7 +2758,10 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
+  "resultado": [
+   3,
+   0
+  ],
   "enJuego": false
  },
  "401882763": {
@@ -7927,8 +7936,11 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
-  "enJuego": true
+  "resultado": [
+   3,
+   1
+  ],
+  "enJuego": false
  },
  "401883085": {
   "id": "401883085",
@@ -8236,7 +8248,10 @@
    "visitante": [],
    "efecto": 0
   },
-  "resultado": null,
+  "resultado": [
+   1,
+   3
+  ],
   "enJuego": false
  },
  "401883087": {
