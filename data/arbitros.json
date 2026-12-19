@@ -188,7 +188,9 @@
   "https://rfef.es/sites/default/files/designaciones_liga_1a_rfef_masculina_jornada_17_-_grupo_2_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_sabado.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf",
-  "https://rfef.es/sites/default/files/designaciones_copa_sm_la_reina_-_temp_2026-27_-_1-8_de_final_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_copa_sm_la_reina_-_temp_2026-27_-_1-8_de_final_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
  ],
  "partidos": [
   {
@@ -4213,6 +4215,96 @@
    "textoPDF": "FC Barcelona Real Sociedad de Fútbol",
    "arbitro": "Francisco José Hernández",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP2",
+   "local": "Albacete",
+   "visitante": "Mallorca",
+   "textoPDF": "Albacete Balompié RCD Mallorca",
+   "arbitro": "Alejandro Ojaos",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP2",
+   "local": "Tenerife",
+   "visitante": "Oviedo",
+   "textoPDF": "CD Tenerife Real Oviedo",
+   "arbitro": "Gonzalo Romero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP2",
+   "local": "Sp Gijon",
+   "visitante": "Leganes",
+   "textoPDF": "Real Sporting de Gijón CD Leganés",
+   "arbitro": "Juan Manuel Gordillo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP2",
+   "local": "Andorra",
+   "visitante": "Cadiz",
+   "textoPDF": "FC Andorra Cádiz CF",
+   "arbitro": "Alejandro Morilla",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP2",
+   "local": "Castellon",
+   "visitante": "Granada",
+   "textoPDF": "CD Castellón Granada CF",
+   "arbitro": "Salvador Lax",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP1",
+   "local": "Vallecano",
+   "visitante": "Malaga",
+   "textoPDF": "Rayo Vallecano de Madrid Málaga CF",
+   "arbitro": "Adrián Cordero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP1",
+   "local": "Celta",
+   "visitante": "Ath Madrid",
+   "textoPDF": "RC Celta de Vigo Club Atlético de Madrid",
+   "arbitro": "Juan Martínez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP1",
+   "local": "Getafe",
+   "visitante": "Levante",
+   "textoPDF": "Getafe CF Levante UD",
+   "arbitro": "José Luis Munuera",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP1",
+   "local": "Alaves",
+   "visitante": "Elche",
+   "textoPDF": "Deportivo Alavés Elche CF",
+   "arbitro": "José María Sánchez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-20",
+   "comp": "SP1",
+   "local": "La Coruna",
+   "visitante": "Real Madrid",
+   "textoPDF": "RC Deportivo Real Madrid CF",
+   "arbitro": "Javier Alberola",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
   }
  ]
 }
