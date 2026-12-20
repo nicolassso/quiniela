@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T06:26:27.905Z",
+ "actualizado": "2026-12-20T13:25:06.872Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 318,
  "aciertos": {
@@ -2181,7 +2181,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401882287",
@@ -2325,7 +2325,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401882764",
@@ -3592,9 +3592,9 @@
    "hora": "2026-12-21T19:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.363,
+    0.369,
     0.28,
-    0.356
+    0.351
    ],
    "probModelo": [
     0.411,
@@ -3615,7 +3615,7 @@
    "signo": "1",
    "golesEsperados": [
     1.4,
-    1.4
+    1.35
    ],
    "pleno": {
     "local": [
@@ -3625,10 +3625,10 @@
      0.167
     ],
     "visitante": [
-     0.247,
-     0.345,
-     0.242,
-     0.167
+     0.259,
+     0.35,
+     0.236,
+     0.155
     ]
    },
    "marcador": {
@@ -3636,7 +3636,7 @@
      1,
      1
     ],
-    "prob": 0.129
+    "prob": 0.13
    },
    "sinDatos": [
     false,
@@ -3681,7 +3681,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Gorka Etayo",
+    "partidos": 10,
+    "efecto": 0.015094339622641506,
+    "pct": [
+     0.5,
+     0.1,
+     0.4
+    ],
+    "local": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -3702,7 +3723,7 @@
    "prob": [
     0.485,
     0.253,
-    0.261
+    0.262
    ],
    "probModelo": [
     0.435,
@@ -3825,7 +3846,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Jesús Gil",
+    "partidos": 7,
+    "efecto": -0.0016295025728988064,
+    "pct": [
+     0.42857142857142855,
+     0.14285714285714285,
+     0.42857142857142855
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],

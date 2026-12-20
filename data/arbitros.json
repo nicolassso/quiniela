@@ -190,7 +190,9 @@
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_sabado.pdf",
   "https://rfef.es/sites/default/files/designaciones_copa_sm_la_reina_-_temp_2026-27_-_1-8_de_final_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_lunes.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_lunes_0.pdf"
  ],
  "partidos": [
   {
@@ -4305,6 +4307,24 @@
    "textoPDF": "RC Deportivo Real Madrid CF",
    "arbitro": "Javier Alberola",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf"
+  },
+  {
+   "fecha": "2026-12-21",
+   "comp": "SP2",
+   "local": "Celta B",
+   "visitante": "Eldense",
+   "textoPDF": "RC Celta Fortuna CD Eldense",
+   "arbitro": "Gorka Etayo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_lunes.pdf"
+  },
+  {
+   "fecha": "2026-12-21",
+   "comp": "SP1",
+   "local": "Ath Bilbao",
+   "visitante": "Betis",
+   "textoPDF": "Athletic Club Real Betis Balompié",
+   "arbitro": "Jesús Gil",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_lunes_0.pdf"
   }
  ]
 }
