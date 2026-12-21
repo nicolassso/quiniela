@@ -3085,9 +3085,9 @@
   "hora": "2026-12-21T20:00:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.485,
-   0.253,
-   0.262
+   0.551,
+   0.241,
+   0.208
   ],
   "probModelo": [
    0.435,
@@ -3107,21 +3107,21 @@
   "fuenteCuotas": "media de varias casas",
   "signo": "1",
   "golesEsperados": [
-   1.7,
-   1.2
+   1.85,
+   1.05
   ],
   "pleno": {
    "local": [
-    0.183,
-    0.311,
-    0.264,
-    0.243
+    0.157,
+    0.291,
+    0.269,
+    0.283
    ],
    "visitante": [
-    0.301,
-    0.361,
-    0.217,
-    0.121
+    0.35,
+    0.367,
+    0.193,
+    0.09
    ]
   },
   "marcador": {
@@ -3129,7 +3129,7 @@
     1,
     1
    ],
-   "prob": 0.121
+   "prob": 0.115
   },
   "sinDatos": [
    false,
@@ -3233,10 +3233,19 @@
    }
   },
   "bajas": {
-   "fuente": null,
-   "local": [],
-   "visitante": [],
-   "efecto": 0
+   "fuente": "alineación confirmada",
+   "local": [
+    "Yeray",
+    "Jesús Areso"
+   ],
+   "visitante": [
+    "Fran García",
+    "Pablo Fornals",
+    "Rodrigo Riquelme",
+    "Facundo Bernal",
+    "Antony"
+   ],
+   "efecto": 0.18
   },
   "resultado": null,
   "enJuego": false
@@ -11055,9 +11064,9 @@
   "hora": "2026-12-21T19:30:00.000Z",
   "competicion": "esp.2",
   "prob": [
-   0.369,
+   0.391,
    0.28,
-   0.351
+   0.33
   ],
   "probModelo": [
    0.411,
@@ -11077,15 +11086,15 @@
   "fuenteCuotas": "media de varias casas",
   "signo": "1",
   "golesEsperados": [
-   1.4,
+   1.5,
    1.35
   ],
   "pleno": {
    "local": [
-    0.247,
-    0.345,
-    0.242,
-    0.167
+    0.223,
+    0.335,
+    0.251,
+    0.191
    ],
    "visitante": [
     0.259,
@@ -11099,7 +11108,7 @@
     1,
     1
    ],
-   "prob": 0.13
+   "prob": 0.127
   },
   "sinDatos": [
    false,
@@ -11167,10 +11176,19 @@
    }
   },
   "bajas": {
-   "fuente": null,
-   "local": [],
-   "visitante": [],
-   "efecto": 0
+   "fuente": "alineación confirmada",
+   "local": [
+    "Anxo Rodríguez",
+    "Adrià Capdevila",
+    "Ángel Arcos"
+   ],
+   "visitante": [
+    "Álex Serra",
+    "Jesus Clemente",
+    "Guillermo Macho",
+    "Mariano Carmona"
+   ],
+   "efecto": 0.06
   },
   "resultado": null,
   "enJuego": false
