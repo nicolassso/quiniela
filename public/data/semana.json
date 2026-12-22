@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-21T19:03:24.886Z",
+ "actualizado": "2026-12-22T01:29:56.306Z",
  "pesoCuotas": 0.9,
- "arbitrosGuardados": 318,
+ "arbitrosGuardados": 338,
  "aciertos": {
-  "partidos": 117,
-  "acertados": 65,
+  "partidos": 119,
+  "acertados": 66,
   "desde": "2026-11-29"
  },
  "partidos": [
@@ -3102,7 +3102,10 @@
     ],
     "efecto": 0.06
    },
-   "resultado": null,
+   "resultado": [
+    1,
+    3
+   ],
    "enJuego": false
   },
   {
@@ -3276,7 +3279,10 @@
     ],
     "efecto": 0.18
    },
-   "resultado": null,
+   "resultado": [
+    2,
+    1
+   ],
    "enJuego": false
   }
  ]

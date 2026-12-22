@@ -3247,7 +3247,10 @@
    ],
    "efecto": 0.18
   },
-  "resultado": null,
+  "resultado": [
+   2,
+   1
+  ],
   "enJuego": false
  },
  "401882766": {
@@ -11190,7 +11193,10 @@
    ],
    "efecto": 0.06
   },
-  "resultado": null,
+  "resultado": [
+   1,
+   3
+  ],
   "enJuego": false
  },
  "401883301": {
