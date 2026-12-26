@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:14:21.006Z",
+ "actualizado": "2026-12-26T18:08:41.698Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 338,
  "aciertos": {
@@ -17,9 +17,9 @@
    "hora": "2027-01-02T13:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.219,
-    0.241,
-    0.541
+    0.211,
+    0.239,
+    0.55
    ],
    "probModelo": [
     0.217,
@@ -27,20 +27,20 @@
     0.546
    ],
    "probCuotas": [
-    0.219,
-    0.241,
-    0.54
+    0.21,
+    0.239,
+    0.551
    ],
    "cuotas": [
-    4.3,
-    3.9,
-    1.74
+    4.5,
+    3.95,
+    1.71
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "2",
    "golesEsperados": [
     1.15,
-    1.9
+    1.95
    ],
    "pleno": {
     "local": [
@@ -50,10 +50,10 @@
      0.11
     ],
     "visitante": [
-     0.15,
-     0.284,
-     0.27,
-     0.296
+     0.142,
+     0.277,
+     0.271,
+     0.31
     ]
    },
    "marcador": {
@@ -61,7 +61,7 @@
      1,
      1
     ],
-    "prob": 0.112
+    "prob": 0.109
    },
    "sinDatos": [
     false,
