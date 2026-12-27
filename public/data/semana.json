@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T16:16:30.818Z",
+ "actualizado": "2026-12-27T20:43:21.290Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 338,
  "aciertos": {
@@ -449,7 +449,7 @@
    "probModelo": [
     0.491,
     0.321,
-    0.188
+    0.189
    ],
    "probCuotas": [
     0.494,
