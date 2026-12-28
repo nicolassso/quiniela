@@ -2929,9 +2929,9 @@
   "hora": "2027-01-02T20:00:00.000Z",
   "competicion": "esp.1",
   "prob": [
-   0.089,
-   0.14,
-   0.771
+   0.082,
+   0.132,
+   0.786
   ],
   "probModelo": [
    0.12,
@@ -2939,27 +2939,27 @@
    0.689
   ],
   "probCuotas": [
-   0.086,
-   0.135,
-   0.779
+   0.079,
+   0.126,
+   0.795
   ],
   "cuotas": [
-   11,
-   7,
-   1.21
+   12,
+   7.5,
+   1.19
   ],
   "fuenteCuotas": "DraftKings (vía ESPN)",
   "signo": "2",
   "golesEsperados": [
-   0.75,
+   0.7,
    2.6
   ],
   "pleno": {
    "local": [
-    0.472,
-    0.354,
-    0.133,
-    0.041
+    0.497,
+    0.348,
+    0.122,
+    0.034
    ],
    "visitante": [
     0.074,
@@ -2973,7 +2973,7 @@
     0,
     2
    ],
-   "prob": 0.119
+   "prob": 0.125
   },
   "sinDatos": [
    false,
@@ -3161,6 +3161,150 @@
    "empates": 0,
    "ganaVisitante": 0,
    "partidos": []
+  },
+  "arbitro": null,
+  "bajas": {
+   "fuente": null,
+   "local": [],
+   "visitante": [],
+   "efecto": 0
+  },
+  "resultado": null,
+  "enJuego": false
+ },
+ "401882756": {
+  "id": "401882756",
+  "local": "Real Betis",
+  "visitante": "Alavés",
+  "equipoLocal": "Betis",
+  "equipoVisitante": "Alaves",
+  "hora": "2027-01-04T20:00:00.000Z",
+  "competicion": "esp.1",
+  "prob": [
+   0.561,
+   0.232,
+   0.207
+  ],
+  "probModelo": [
+   0.494,
+   0.244,
+   0.262
+  ],
+  "probCuotas": [
+   0.568,
+   0.231,
+   0.201
+  ],
+  "cuotas": [
+   1.67,
+   4.1,
+   4.7
+  ],
+  "fuenteCuotas": "DraftKings (vía ESPN)",
+  "signo": "1",
+  "golesEsperados": [
+   2,
+   1.15
+  ],
+  "pleno": {
+   "local": [
+    0.135,
+    0.271,
+    0.271,
+    0.323
+   ],
+   "visitante": [
+    0.317,
+    0.364,
+    0.209,
+    0.11
+   ]
+  },
+  "marcador": {
+   "goles": [
+    1,
+    1
+   ],
+   "prob": 0.106
+  },
+  "sinDatos": [
+   false,
+   false
+  ],
+  "tabla": {
+   "local": {
+    "division": "Primera",
+    "pos": 4,
+    "pts": 31,
+    "pj": 17,
+    "gf": 29,
+    "gc": 25,
+    "racha": [
+     "E",
+     "D",
+     "V",
+     "E",
+     "D"
+    ]
+   },
+   "visitante": {
+    "division": "Primera",
+    "pos": 9,
+    "pts": 24,
+    "pj": 17,
+    "gf": 27,
+    "gc": 24,
+    "racha": [
+     "V",
+     "V",
+     "E",
+     "E",
+     "V"
+    ]
+   }
+  },
+  "h2h": {
+   "n": 8,
+   "ganaLocal": 3,
+   "empates": 3,
+   "ganaVisitante": 2,
+   "partidos": [
+    {
+     "fecha": "2026-01-25",
+     "local": "Alaves",
+     "visitante": "Betis",
+     "gl": 2,
+     "gv": 1
+    },
+    {
+     "fecha": "2025-08-22",
+     "local": "Betis",
+     "visitante": "Alaves",
+     "gl": 1,
+     "gv": 0
+    },
+    {
+     "fecha": "2025-01-18",
+     "local": "Betis",
+     "visitante": "Alaves",
+     "gl": 1,
+     "gv": 3
+    },
+    {
+     "fecha": "2024-08-25",
+     "local": "Alaves",
+     "visitante": "Betis",
+     "gl": 0,
+     "gv": 0
+    },
+    {
+     "fecha": "2024-02-18",
+     "local": "Betis",
+     "visitante": "Alaves",
+     "gl": 0,
+     "gv": 0
+    }
+   ]
   },
   "arbitro": null,
   "bajas": {
@@ -9257,6 +9401,114 @@
   "resultado": null,
   "enJuego": false
  },
+ "401883076": {
+  "id": "401883076",
+  "local": "Eldense",
+  "visitante": "Ceuta",
+  "equipoLocal": "Eldense",
+  "equipoVisitante": "Ceuta",
+  "hora": "2027-01-04T20:00:00.000Z",
+  "competicion": "esp.2",
+  "prob": [
+   0.562,
+   0.243,
+   0.195
+  ],
+  "probModelo": [
+   0.661,
+   0.202,
+   0.137
+  ],
+  "probCuotas": [
+   0.55,
+   0.248,
+   0.202
+  ],
+  "cuotas": [
+   1.69,
+   3.75,
+   4.6
+  ],
+  "fuenteCuotas": "DraftKings (vía ESPN)",
+  "signo": "1",
+  "golesEsperados": [
+   1.95,
+   1.1
+  ],
+  "pleno": {
+   "local": [
+    0.142,
+    0.277,
+    0.271,
+    0.31
+   ],
+   "visitante": [
+    0.333,
+    0.366,
+    0.201,
+    0.1
+   ]
+  },
+  "marcador": {
+   "goles": [
+    1,
+    1
+   ],
+   "prob": 0.11
+  },
+  "sinDatos": [
+   false,
+   false
+  ],
+  "tabla": {
+   "local": {
+    "division": "Segunda",
+    "pos": 15,
+    "pts": 24,
+    "pj": 19,
+    "gf": 23,
+    "gc": 27,
+    "racha": [
+     "D",
+     "V",
+     "E",
+     "D",
+     "V"
+    ]
+   },
+   "visitante": {
+    "division": "Segunda",
+    "pos": 22,
+    "pts": 7,
+    "pj": 19,
+    "gf": 16,
+    "gc": 43,
+    "racha": [
+     "D",
+     "D",
+     "E",
+     "E",
+     "D"
+    ]
+   }
+  },
+  "h2h": {
+   "n": 0,
+   "ganaLocal": 0,
+   "empates": 0,
+   "ganaVisitante": 0,
+   "partidos": []
+  },
+  "arbitro": null,
+  "bajas": {
+   "fuente": null,
+   "local": [],
+   "visitante": [],
+   "efecto": 0
+  },
+  "resultado": null,
+  "enJuego": false
+ },
  "401883077": {
   "id": "401883077",
   "local": "Eibar",
@@ -13492,6 +13744,106 @@
    0,
    2
   ],
+  "enJuego": false
+ },
+ "401883299": {
+  "id": "401883299",
+  "local": "Leganés",
+  "visitante": "RC Celta Fortuna",
+  "equipoLocal": "Leganes",
+  "equipoVisitante": "Celta B",
+  "hora": "2027-01-04T18:00:00.000Z",
+  "competicion": "esp.2",
+  "prob": [
+   0.421,
+   0.261,
+   0.319
+  ],
+  "probModelo": [
+   0.421,
+   0.261,
+   0.319
+  ],
+  "probCuotas": null,
+  "cuotas": null,
+  "fuenteCuotas": null,
+  "signo": "1",
+  "golesEsperados": [
+   1.6,
+   1.35
+  ],
+  "pleno": {
+   "local": [
+    0.202,
+    0.323,
+    0.258,
+    0.217
+   ],
+   "visitante": [
+    0.259,
+    0.35,
+    0.236,
+    0.155
+   ]
+  },
+  "marcador": {
+   "goles": [
+    1,
+    1
+   ],
+   "prob": 0.122
+  },
+  "sinDatos": [
+   false,
+   false
+  ],
+  "tabla": {
+   "local": {
+    "division": "Segunda",
+    "pos": 17,
+    "pts": 20,
+    "pj": 19,
+    "gf": 20,
+    "gc": 33,
+    "racha": [
+     "V",
+     "E",
+     "D",
+     "E",
+     "D"
+    ]
+   },
+   "visitante": {
+    "division": "Segunda",
+    "pos": 20,
+    "pts": 16,
+    "pj": 19,
+    "gf": 24,
+    "gc": 34,
+    "racha": [
+     "E",
+     "E",
+     "D",
+     "E",
+     "D"
+    ]
+   }
+  },
+  "h2h": {
+   "n": 0,
+   "ganaLocal": 0,
+   "empates": 0,
+   "ganaVisitante": 0,
+   "partidos": []
+  },
+  "arbitro": null,
+  "bajas": {
+   "fuente": null,
+   "local": [],
+   "visitante": [],
+   "efecto": 0
+  },
+  "resultado": null,
   "enJuego": false
  },
  "401883300": {
