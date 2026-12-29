@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:07:50.533Z",
+ "actualizado": "2026-12-29T02:27:35.461Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 338,
  "aciertos": {
@@ -1414,7 +1414,7 @@
    ],
    "probModelo": [
     0.825,
-    0.14,
+    0.141,
     0.035
    ],
    "probCuotas": [
@@ -2776,6 +2776,92 @@
       "E",
       "E",
       "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401945503",
+   "local": "Rayo Majadahonda",
+   "visitante": "Atlético Madrid",
+   "equipoLocal": "Rayo Majadahonda",
+   "equipoVisitante": "Ath Madrid",
+   "hora": "2027-01-05T20:00:00.000Z",
+   "competicion": "esp.copa_del_rey",
+   "prob": [
+    0.092,
+    0.161,
+    0.746
+   ],
+   "probModelo": [
+    0.092,
+    0.161,
+    0.746
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "2",
+   "golesEsperados": [
+    0.85,
+    2.6
+   ],
+   "pleno": {
+    "local": [
+     0.427,
+     0.363,
+     0.154,
+     0.055
+    ],
+    "visitante": [
+     0.074,
+     0.193,
+     0.251,
+     0.482
+    ]
+   },
+   "marcador": {
+    "goles": [
+     0,
+     2
+    ],
+    "prob": 0.107
+   },
+   "sinDatos": [
+    true,
+    false
+   ],
+   "tabla": {
+    "local": null,
+    "visitante": {
+     "division": "Primera",
+     "pos": 3,
+     "pts": 38,
+     "pj": 18,
+     "gf": 39,
+     "gc": 22,
+     "racha": [
+      "V",
+      "D",
+      "D",
+      "E",
+      "V"
      ]
     }
    },
