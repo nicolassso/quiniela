@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T18:53:06.637Z",
+ "actualizado": "2026-12-30T00:44:21.315Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 338,
  "aciertos": {
@@ -860,7 +860,7 @@
    "probModelo": [
     0.12,
     0.192,
-    0.689
+    0.688
    ],
    "probCuotas": [
     0.072,
@@ -1408,9 +1408,9 @@
    "hora": "2027-01-03T15:15:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.864,
+    0.866,
     0.09,
-    0.046
+    0.044
    ],
    "probModelo": [
     0.825,
@@ -1418,27 +1418,27 @@
     0.035
    ],
    "probCuotas": [
-    0.867,
+    0.87,
     0.086,
-    0.047
+    0.045
    ],
    "cuotas": [
-    1.09,
+    1.08,
     11,
-    20
+    21
    ],
    "fuenteCuotas": "DraftKings (vía ESPN)",
    "signo": "1",
    "golesEsperados": [
-    2.55,
+    2.6,
     0.3
    ],
    "pleno": {
     "local": [
-     0.078,
-     0.199,
-     0.254,
-     0.469
+     0.074,
+     0.193,
+     0.251,
+     0.482
     ],
     "visitante": [
      0.741,
@@ -1452,7 +1452,7 @@
      2,
      0
     ],
-    "prob": 0.188
+    "prob": 0.186
    },
    "sinDatos": [
     false,
@@ -2337,7 +2337,7 @@
    "probModelo": [
     0.471,
     0.333,
-    0.196
+    0.197
    ],
    "probCuotas": [
     0.517,
@@ -2805,12 +2805,12 @@
    "hora": "2027-01-05T20:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.092,
+    0.093,
     0.161,
     0.746
    ],
    "probModelo": [
-    0.092,
+    0.093,
     0.161,
     0.746
    ],
@@ -2861,6 +2861,286 @@
       "D",
       "D",
       "E",
+      "V"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401945483",
+   "local": "Antequera CF",
+   "visitante": "Real Sociedad",
+   "equipoLocal": "Antequera CF",
+   "equipoVisitante": "Sociedad",
+   "hora": "2027-01-06T15:30:00.000Z",
+   "competicion": "esp.copa_del_rey",
+   "prob": [
+    0.222,
+    0.229,
+    0.549
+   ],
+   "probModelo": [
+    0.222,
+    0.229,
+    0.549
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "2",
+   "golesEsperados": [
+    1.25,
+    2.05
+   ],
+   "pleno": {
+    "local": [
+     0.287,
+     0.358,
+     0.224,
+     0.132
+    ],
+    "visitante": [
+     0.129,
+     0.264,
+     0.271,
+     0.337
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.102
+   },
+   "sinDatos": [
+    true,
+    false
+   ],
+   "tabla": {
+    "local": null,
+    "visitante": {
+     "division": "Primera",
+     "pos": 8,
+     "pts": 25,
+     "pj": 18,
+     "gf": 28,
+     "gc": 37,
+     "racha": [
+      "D",
+      "D",
+      "D",
+      "V",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401945484",
+   "local": "Athletic Club",
+   "visitante": "Deportivo",
+   "equipoLocal": "Ath Bilbao",
+   "equipoVisitante": "La Coruna",
+   "hora": "2027-01-06T17:45:00.000Z",
+   "competicion": "esp.copa_del_rey",
+   "prob": [
+    0.57,
+    0.251,
+    0.179
+   ],
+   "probModelo": [
+    0.57,
+    0.251,
+    0.179
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.7,
+    0.85
+   ],
+   "pleno": {
+    "local": [
+     0.183,
+     0.311,
+     0.264,
+     0.243
+    ],
+    "visitante": [
+     0.427,
+     0.363,
+     0.154,
+     0.055
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     0
+    ],
+    "prob": 0.124
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 6,
+     "pts": 27,
+     "pj": 17,
+     "gf": 28,
+     "gc": 18,
+     "racha": [
+      "D",
+      "V",
+      "E",
+      "E",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 13,
+     "pts": 19,
+     "pj": 17,
+     "gf": 20,
+     "gc": 27,
+     "racha": [
+      "D",
+      "D",
+      "V",
+      "E",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 1,
+    "ganaLocal": 0,
+    "empates": 1,
+    "ganaVisitante": 0,
+    "partidos": [
+     {
+      "fecha": "2026-12-13",
+      "local": "La Coruna",
+      "visitante": "Ath Bilbao",
+      "gl": 1,
+      "gv": 1
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401945482",
+   "local": "CE Europa",
+   "visitante": "Real Madrid",
+   "equipoLocal": "CE Europa",
+   "equipoVisitante": "Real Madrid",
+   "hora": "2027-01-06T20:00:00.000Z",
+   "competicion": "esp.copa_del_rey",
+   "prob": [
+    0.041,
+    0.112,
+    0.848
+   ],
+   "probModelo": [
+    0.041,
+    0.112,
+    0.848
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "2",
+   "golesEsperados": [
+    0.55,
+    2.95
+   ],
+   "pleno": {
+    "local": [
+     0.577,
+     0.317,
+     0.087,
+     0.018
+    ],
+    "visitante": [
+     0.052,
+     0.154,
+     0.228,
+     0.565
+    ]
+   },
+   "marcador": {
+    "goles": [
+     0,
+     2
+    ],
+    "prob": 0.131
+   },
+   "sinDatos": [
+    true,
+    false
+   ],
+   "tabla": {
+    "local": null,
+    "visitante": {
+     "division": "Primera",
+     "pos": 2,
+     "pts": 43,
+     "pj": 18,
+     "gf": 47,
+     "gc": 14,
+     "racha": [
+      "D",
+      "V",
+      "E",
+      "V",
       "V"
      ]
     }
