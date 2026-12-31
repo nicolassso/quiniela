@@ -1969,7 +1969,7 @@
    0.255
   ],
   "probModelo": [
-   0.533,
+   0.532,
    0.239,
    0.228
   ],
@@ -2115,7 +2115,7 @@
   "probModelo": [
    0.574,
    0.221,
-   0.205
+   0.206
   ],
   "probCuotas": [
    0.579,
@@ -2257,7 +2257,7 @@
    0.044
   ],
   "probModelo": [
-   0.825,
+   0.824,
    0.141,
    0.035
   ],
@@ -2670,21 +2670,21 @@
   "fuenteCuotas": "DraftKings (vía ESPN)",
   "signo": "1",
   "golesEsperados": [
-   1.45,
-   1.4
+   1.5,
+   1.45
   ],
   "pleno": {
    "local": [
+    0.223,
+    0.335,
+    0.251,
+    0.191
+   ],
+   "visitante": [
     0.235,
     0.34,
     0.247,
     0.179
-   ],
-   "visitante": [
-    0.247,
-    0.345,
-    0.242,
-    0.167
    ]
   },
   "marcador": {
@@ -2692,7 +2692,7 @@
     1,
     1
    ],
-   "prob": 0.127
+   "prob": 0.123
   },
   "sinDatos": [
    false,
@@ -13755,12 +13755,12 @@
   "hora": "2027-01-04T18:00:00.000Z",
   "competicion": "esp.2",
   "prob": [
-   0.421,
+   0.42,
    0.261,
    0.319
   ],
   "probModelo": [
-   0.421,
+   0.42,
    0.261,
    0.319
   ],
@@ -20458,6 +20458,206 @@
   "resultado": null,
   "enJuego": false
  },
+ "401945485": {
+  "id": "401945485",
+  "local": "Castellón",
+  "visitante": "Real Betis",
+  "equipoLocal": "Castellon",
+  "equipoVisitante": "Betis",
+  "hora": "2027-01-07T18:00:00.000Z",
+  "competicion": "esp.copa_del_rey",
+  "prob": [
+   0.537,
+   0.267,
+   0.196
+  ],
+  "probModelo": [
+   0.537,
+   0.267,
+   0.196
+  ],
+  "probCuotas": null,
+  "cuotas": null,
+  "fuenteCuotas": null,
+  "signo": "1",
+  "golesEsperados": [
+   1.65,
+   0.9
+  ],
+  "pleno": {
+   "local": [
+    0.192,
+    0.317,
+    0.261,
+    0.23
+   ],
+   "visitante": [
+    0.407,
+    0.366,
+    0.165,
+    0.063
+   ]
+  },
+  "marcador": {
+   "goles": [
+    1,
+    1
+   ],
+   "prob": 0.125
+  },
+  "sinDatos": [
+   false,
+   false
+  ],
+  "tabla": {
+   "local": {
+    "division": "Segunda",
+    "pos": 1,
+    "pts": 46,
+    "pj": 19,
+    "gf": 35,
+    "gc": 6,
+    "racha": [
+     "E",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   },
+   "visitante": {
+    "division": "Primera",
+    "pos": 4,
+    "pts": 31,
+    "pj": 17,
+    "gf": 29,
+    "gc": 25,
+    "racha": [
+     "E",
+     "D",
+     "V",
+     "E",
+     "D"
+    ]
+   }
+  },
+  "h2h": {
+   "n": 0,
+   "ganaLocal": 0,
+   "empates": 0,
+   "ganaVisitante": 0,
+   "partidos": []
+  },
+  "arbitro": null,
+  "bajas": {
+   "fuente": null,
+   "local": [],
+   "visitante": [],
+   "efecto": 0
+  },
+  "resultado": null,
+  "enJuego": false
+ },
+ "401945486": {
+  "id": "401945486",
+  "local": "Tenerife",
+  "visitante": "Sevilla",
+  "equipoLocal": "Tenerife",
+  "equipoVisitante": "Sevilla",
+  "hora": "2027-01-07T19:00:00.000Z",
+  "competicion": "esp.copa_del_rey",
+  "prob": [
+   0.223,
+   0.271,
+   0.507
+  ],
+  "probModelo": [
+   0.223,
+   0.271,
+   0.507
+  ],
+  "probCuotas": null,
+  "cuotas": null,
+  "fuenteCuotas": null,
+  "signo": "2",
+  "golesEsperados": [
+   0.95,
+   1.55
+  ],
+  "pleno": {
+   "local": [
+    0.387,
+    0.367,
+    0.175,
+    0.071
+   ],
+   "visitante": [
+    0.212,
+    0.329,
+    0.255,
+    0.204
+   ]
+  },
+  "marcador": {
+   "goles": [
+    1,
+    1
+   ],
+   "prob": 0.131
+  },
+  "sinDatos": [
+   false,
+   false
+  ],
+  "tabla": {
+   "local": {
+    "division": "Segunda",
+    "pos": 14,
+    "pts": 24,
+    "pj": 19,
+    "gf": 21,
+    "gc": 24,
+    "racha": [
+     "D",
+     "E",
+     "V",
+     "D",
+     "E"
+    ]
+   },
+   "visitante": {
+    "division": "Primera",
+    "pos": 5,
+    "pts": 29,
+    "pj": 17,
+    "gf": 32,
+    "gc": 23,
+    "racha": [
+     "E",
+     "V",
+     "V",
+     "E",
+     "V"
+    ]
+   }
+  },
+  "h2h": {
+   "n": 0,
+   "ganaLocal": 0,
+   "empates": 0,
+   "ganaVisitante": 0,
+   "partidos": []
+  },
+  "arbitro": null,
+  "bajas": {
+   "fuente": null,
+   "local": [],
+   "visitante": [],
+   "efecto": 0
+  },
+  "resultado": null,
+  "enJuego": false
+ },
  "401945503": {
   "id": "401945503",
   "local": "Rayo Majadahonda",
@@ -20533,6 +20733,242 @@
    "empates": 0,
    "ganaVisitante": 0,
    "partidos": []
+  },
+  "arbitro": null,
+  "bajas": {
+   "fuente": null,
+   "local": [],
+   "visitante": [],
+   "efecto": 0
+  },
+  "resultado": null,
+  "enJuego": false
+ },
+ "401945504": {
+  "id": "401945504",
+  "local": "Sporting Gijón",
+  "visitante": "Barcelona",
+  "equipoLocal": "Sp Gijon",
+  "equipoVisitante": "Barcelona",
+  "hora": "2027-01-07T20:00:00.000Z",
+  "competicion": "esp.copa_del_rey",
+  "prob": [
+   0.065,
+   0.13,
+   0.805
+  ],
+  "probModelo": [
+   0.065,
+   0.13,
+   0.805
+  ],
+  "probCuotas": null,
+  "cuotas": null,
+  "fuenteCuotas": null,
+  "signo": "2",
+  "golesEsperados": [
+   0.75,
+   2.9
+  ],
+  "pleno": {
+   "local": [
+    0.472,
+    0.354,
+    0.133,
+    0.041
+   ],
+   "visitante": [
+    0.055,
+    0.16,
+    0.231,
+    0.554
+   ]
+  },
+  "marcador": {
+   "goles": [
+    0,
+    2
+   ],
+   "prob": 0.109
+  },
+  "sinDatos": [
+   false,
+   false
+  ],
+  "tabla": {
+   "local": {
+    "division": "Segunda",
+    "pos": 10,
+    "pts": 28,
+    "pj": 19,
+    "gf": 19,
+    "gc": 20,
+    "racha": [
+     "D",
+     "D",
+     "E",
+     "E",
+     "V"
+    ]
+   },
+   "visitante": {
+    "division": "Primera",
+    "pos": 1,
+    "pts": 51,
+    "pj": 18,
+    "gf": 71,
+    "gc": 18,
+    "racha": [
+     "V",
+     "V",
+     "V",
+     "V",
+     "V"
+    ]
+   }
+  },
+  "h2h": {
+   "n": 0,
+   "ganaLocal": 0,
+   "empates": 0,
+   "ganaVisitante": 0,
+   "partidos": []
+  },
+  "arbitro": null,
+  "bajas": {
+   "fuente": null,
+   "local": [],
+   "visitante": [],
+   "efecto": 0
+  },
+  "resultado": null,
+  "enJuego": false
+ },
+ "401945505": {
+  "id": "401945505",
+  "local": "Valencia",
+  "visitante": "Alavés",
+  "equipoLocal": "Valencia",
+  "equipoVisitante": "Alaves",
+  "hora": "2027-01-07T20:00:00.000Z",
+  "competicion": "esp.copa_del_rey",
+  "prob": [
+   0.361,
+   0.287,
+   0.352
+  ],
+  "probModelo": [
+   0.361,
+   0.287,
+   0.352
+  ],
+  "probCuotas": null,
+  "cuotas": null,
+  "fuenteCuotas": null,
+  "signo": "1",
+  "golesEsperados": [
+   1.3,
+   1.3
+  ],
+  "pleno": {
+   "local": [
+    0.273,
+    0.354,
+    0.23,
+    0.143
+   ],
+   "visitante": [
+    0.273,
+    0.354,
+    0.23,
+    0.143
+   ]
+  },
+  "marcador": {
+   "goles": [
+    1,
+    1
+   ],
+   "prob": 0.136
+  },
+  "sinDatos": [
+   false,
+   false
+  ],
+  "tabla": {
+   "local": {
+    "division": "Primera",
+    "pos": 15,
+    "pts": 17,
+    "pj": 17,
+    "gf": 15,
+    "gc": 25,
+    "racha": [
+     "V",
+     "E",
+     "V",
+     "E",
+     "D"
+    ]
+   },
+   "visitante": {
+    "division": "Primera",
+    "pos": 9,
+    "pts": 24,
+    "pj": 17,
+    "gf": 27,
+    "gc": 24,
+    "racha": [
+     "V",
+     "V",
+     "E",
+     "E",
+     "V"
+    ]
+   }
+  },
+  "h2h": {
+   "n": 8,
+   "ganaLocal": 2,
+   "empates": 2,
+   "ganaVisitante": 4,
+   "partidos": [
+    {
+     "fecha": "2026-09-15",
+     "local": "Alaves",
+     "visitante": "Valencia",
+     "gl": 0,
+     "gv": 1
+    },
+    {
+     "fecha": "2026-03-08",
+     "local": "Valencia",
+     "visitante": "Alaves",
+     "gl": 3,
+     "gv": 2
+    },
+    {
+     "fecha": "2025-10-20",
+     "local": "Alaves",
+     "visitante": "Valencia",
+     "gl": 0,
+     "gv": 0
+    },
+    {
+     "fecha": "2025-05-14",
+     "local": "Alaves",
+     "visitante": "Valencia",
+     "gl": 1,
+     "gv": 0
+    },
+    {
+     "fecha": "2024-12-22",
+     "local": "Valencia",
+     "visitante": "Alaves",
+     "gl": 2,
+     "gv": 2
+    }
+   ]
   },
   "arbitro": null,
   "bajas": {
