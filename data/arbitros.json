@@ -192,7 +192,9 @@
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_domingo.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_domingo.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_lunes.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_lunes_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_lunes_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_sabado.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf"
  ],
  "partidos": [
   {
@@ -4325,6 +4327,78 @@
    "textoPDF": "Athletic Club Real Betis Balompié",
    "arbitro": "Jesús Gil",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_lunes_0.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP2",
+   "local": "Eibar",
+   "visitante": "Real Sociedad",
+   "textoPDF": "SD Eibar Real Sociedad de Fútbol SAD",
+   "arbitro": "Daniel Palencia",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_sabado.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP2",
+   "local": "Girona",
+   "visitante": "Sabadell",
+   "textoPDF": "Girona FC CE Sabadell FC",
+   "arbitro": "Andrés Fuentes",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_sabado.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP2",
+   "local": "Valladolid",
+   "visitante": "Burgos",
+   "textoPDF": "Real Valladolid CF Burgos CF",
+   "arbitro": "José Luis Guzmán",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_sabado.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP2",
+   "local": "Granada",
+   "visitante": "Almeria",
+   "textoPDF": "Granada CF UD Almería",
+   "arbitro": "Iosu Galech",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_sabado.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP1",
+   "local": "Vallecano",
+   "visitante": "Ath Madrid",
+   "textoPDF": "Rayo Vallecano de Madrid Club Atlético de Madrid",
+   "arbitro": "Carlos Muñiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP1",
+   "local": "Levante",
+   "visitante": "Valencia",
+   "textoPDF": "Levante UD Valencia CF",
+   "arbitro": "Alejandro Quintero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP1",
+   "local": "Sociedad",
+   "visitante": "Osasuna",
+   "textoPDF": "Real Sociedad de Fútbol Club Atlético Osasuna",
+   "arbitro": "Isidro Díaz De Mera",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "SP1",
+   "local": "Espanol",
+   "visitante": "Barcelona",
+   "textoPDF": "RCD Espanyol de Barcelona FC Barcelona",
+   "arbitro": "Javier Alberola",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf"
   }
  ]
 }
