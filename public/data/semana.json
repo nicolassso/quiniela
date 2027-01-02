@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:44:53.787Z",
+ "actualizado": "2027-01-02T06:31:05.787Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 338,
  "aciertos": {
@@ -188,7 +188,7 @@
    ],
    "probModelo": [
     0.646,
-    0.225,
+    0.226,
     0.129
    ],
    "probCuotas": [
@@ -1295,7 +1295,7 @@
    "probModelo": [
     0.532,
     0.239,
-    0.228
+    0.229
    ],
    "probCuotas": [
     0.494,
@@ -1704,9 +1704,9 @@
     0.354
    ],
    "probModelo": [
-    0.377,
+    0.376,
     0.272,
-    0.351
+    0.352
    ],
    "probCuotas": [
     0.367,
@@ -2093,7 +2093,7 @@
     0.262
    ],
    "probModelo": [
-    0.48,
+    0.479,
     0.277,
     0.243
    ],
@@ -2477,7 +2477,7 @@
    "hora": "2027-01-03T20:00:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.517,
+    0.516,
     0.272,
     0.211
    ],
@@ -2605,7 +2605,7 @@
     0.225
    ],
    "probModelo": [
-    0.42,
+    0.421,
     0.261,
     0.319
    ],
@@ -2715,7 +2715,7 @@
    "probModelo": [
     0.494,
     0.244,
-    0.262
+    0.263
    ],
    "probCuotas": [
     0.562,
@@ -2852,14 +2852,14 @@
    "hora": "2027-01-04T20:00:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.564,
+    0.563,
     0.246,
     0.19
    ],
    "probModelo": [
-    0.661,
+    0.66,
     0.202,
-    0.137
+    0.138
    ],
    "probCuotas": [
     0.552,
@@ -3241,12 +3241,12 @@
    "competicion": "esp.copa_del_rey",
    "prob": [
     0.041,
-    0.112,
+    0.113,
     0.846
    ],
    "probModelo": [
     0.041,
-    0.112,
+    0.113,
     0.846
    ],
    "probCuotas": null,
@@ -3326,12 +3326,12 @@
    "hora": "2027-01-07T18:00:00.000Z",
    "competicion": "esp.copa_del_rey",
    "prob": [
-    0.538,
+    0.539,
     0.267,
     0.195
    ],
    "probModelo": [
-    0.538,
+    0.539,
     0.267,
     0.195
    ],
@@ -3440,21 +3440,21 @@
    "fuenteCuotas": null,
    "signo": "2",
    "golesEsperados": [
-    0.95,
-    1.55
+    1,
+    1.6
    ],
    "pleno": {
     "local": [
-     0.387,
-     0.367,
-     0.175,
-     0.071
+     0.368,
+     0.368,
+     0.184,
+     0.08
     ],
     "visitante": [
-     0.212,
-     0.329,
-     0.255,
-     0.204
+     0.202,
+     0.323,
+     0.258,
+     0.217
     ]
    },
    "marcador": {
@@ -3462,7 +3462,7 @@
      1,
      1
     ],
-    "prob": 0.131
+    "prob": 0.128
    },
    "sinDatos": [
     false,
@@ -3986,6 +3986,982 @@
       "gv": 1
      }
     ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882744",
+   "local": "Atlético Madrid",
+   "visitante": "Racing Santander",
+   "equipoLocal": "Ath Madrid",
+   "equipoVisitante": "Santander",
+   "hora": "2027-01-09T13:00:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.777,
+    0.133,
+    0.089
+   ],
+   "probModelo": [
+    0.786,
+    0.125,
+    0.089
+   ],
+   "probCuotas": [
+    0.776,
+    0.134,
+    0.089
+   ],
+   "cuotas": [
+    1.21,
+    7,
+    10.5
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "1",
+   "golesEsperados": [
+    3.35,
+    1.2
+   ],
+   "pleno": {
+    "local": [
+     0.035,
+     0.118,
+     0.197,
+     0.65
+    ],
+    "visitante": [
+     0.301,
+     0.361,
+     0.217,
+     0.121
+    ]
+   },
+   "marcador": {
+    "goles": [
+     3,
+     1
+    ],
+    "prob": 0.08
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 3,
+     "pts": 38,
+     "pj": 18,
+     "gf": 39,
+     "gc": 22,
+     "racha": [
+      "V",
+      "D",
+      "D",
+      "E",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 12,
+     "pts": 21,
+     "pj": 17,
+     "gf": 25,
+     "gc": 40,
+     "racha": [
+      "V",
+      "V",
+      "D",
+      "E",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883298",
+   "local": "RC Celta Fortuna",
+   "visitante": "Granada",
+   "equipoLocal": "Celta B",
+   "equipoVisitante": "Granada",
+   "hora": "2027-01-09T13:00:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.306,
+    0.281,
+    0.414
+   ],
+   "probModelo": [
+    0.306,
+    0.281,
+    0.414
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "2",
+   "golesEsperados": [
+    1.2,
+    1.45
+   ],
+   "pleno": {
+    "local": [
+     0.301,
+     0.361,
+     0.217,
+     0.121
+    ],
+    "visitante": [
+     0.235,
+     0.34,
+     0.247,
+     0.179
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.133
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 20,
+     "pts": 16,
+     "pj": 19,
+     "gf": 24,
+     "gc": 34,
+     "racha": [
+      "E",
+      "E",
+      "D",
+      "E",
+      "D"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 6,
+     "pts": 32,
+     "pj": 19,
+     "gf": 25,
+     "gc": 19,
+     "racha": [
+      "V",
+      "E",
+      "D",
+      "E",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882743",
+   "local": "Deportivo",
+   "visitante": "Rayo Vallecano",
+   "equipoLocal": "La Coruna",
+   "equipoVisitante": "Vallecano",
+   "hora": "2027-01-09T15:15:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.397,
+    0.28,
+    0.323
+   ],
+   "probModelo": [
+    0.422,
+    0.29,
+    0.288
+   ],
+   "probCuotas": [
+    0.395,
+    0.279,
+    0.327
+   ],
+   "cuotas": [
+    2.4,
+    3.4,
+    2.9
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "1",
+   "golesEsperados": [
+    1.35,
+    1.2
+   ],
+   "pleno": {
+    "local": [
+     0.259,
+     0.35,
+     0.236,
+     0.155
+    ],
+    "visitante": [
+     0.301,
+     0.361,
+     0.217,
+     0.121
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.137
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 13,
+     "pts": 19,
+     "pj": 17,
+     "gf": 20,
+     "gc": 27,
+     "racha": [
+      "D",
+      "D",
+      "V",
+      "E",
+      "D"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 11,
+     "pts": 21,
+     "pj": 17,
+     "gf": 21,
+     "gc": 32,
+     "racha": [
+      "D",
+      "V",
+      "V",
+      "D",
+      "V"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 2,
+    "ganaLocal": 0,
+    "empates": 1,
+    "ganaVisitante": 1,
+    "partidos": [
+     {
+      "fecha": "2020-06-20",
+      "local": "La Coruna",
+      "visitante": "Vallecano",
+      "gl": 3,
+      "gv": 3
+     },
+     {
+      "fecha": "2019-09-01",
+      "local": "Vallecano",
+      "visitante": "La Coruna",
+      "gl": 3,
+      "gv": 1
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883070",
+   "local": "Albacete",
+   "visitante": "FC Andorra",
+   "equipoLocal": "Albacete",
+   "equipoVisitante": "Andorra",
+   "hora": "2027-01-09T15:15:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.461,
+    0.261,
+    0.278
+   ],
+   "probModelo": [
+    0.461,
+    0.261,
+    0.278
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.65,
+    1.25
+   ],
+   "pleno": {
+    "local": [
+     0.192,
+     0.317,
+     0.261,
+     0.23
+    ],
+    "visitante": [
+     0.287,
+     0.358,
+     0.224,
+     0.132
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.123
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 18,
+     "pts": 19,
+     "pj": 19,
+     "gf": 22,
+     "gc": 29,
+     "racha": [
+      "D",
+      "V",
+      "E",
+      "E",
+      "E"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 16,
+     "pts": 23,
+     "pj": 19,
+     "gf": 25,
+     "gc": 32,
+     "racha": [
+      "D",
+      "V",
+      "V",
+      "V",
+      "V"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 6,
+    "ganaLocal": 5,
+    "empates": 1,
+    "ganaVisitante": 0,
+    "partidos": [
+     {
+      "fecha": "2026-05-01",
+      "local": "Andorra",
+      "visitante": "Albacete",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2025-11-15",
+      "local": "Albacete",
+      "visitante": "Andorra",
+      "gl": 1,
+      "gv": 0
+     },
+     {
+      "fecha": "2024-05-05",
+      "local": "Andorra",
+      "visitante": "Albacete",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2023-09-30",
+      "local": "Albacete",
+      "visitante": "Andorra",
+      "gl": 3,
+      "gv": 1
+     },
+     {
+      "fecha": "2023-01-23",
+      "local": "Andorra",
+      "visitante": "Albacete",
+      "gl": 0,
+      "gv": 1
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883069",
+   "local": "Almería",
+   "visitante": "Las Palmas",
+   "equipoLocal": "Almeria",
+   "equipoVisitante": "Las Palmas",
+   "hora": "2027-01-09T17:30:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.551,
+    0.225,
+    0.224
+   ],
+   "probModelo": [
+    0.551,
+    0.225,
+    0.224
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    2.1,
+    1.3
+   ],
+   "pleno": {
+    "local": [
+     0.122,
+     0.257,
+     0.27,
+     0.35
+    ],
+    "visitante": [
+     0.273,
+     0.354,
+     0.23,
+     0.143
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     1
+    ],
+    "prob": 0.098
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 2,
+     "pts": 39,
+     "pj": 19,
+     "gf": 34,
+     "gc": 21,
+     "racha": [
+      "V",
+      "V",
+      "D",
+      "E",
+      "D"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 11,
+     "pts": 27,
+     "pj": 19,
+     "gf": 28,
+     "gc": 30,
+     "racha": [
+      "V",
+      "V",
+      "D",
+      "E",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 8,
+    "ganaLocal": 3,
+    "empates": 2,
+    "ganaVisitante": 3,
+    "partidos": [
+     {
+      "fecha": "2026-05-16",
+      "local": "Almeria",
+      "visitante": "Las Palmas",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2025-09-27",
+      "local": "Las Palmas",
+      "visitante": "Almeria",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2024-03-17",
+      "local": "Las Palmas",
+      "visitante": "Almeria",
+      "gl": 0,
+      "gv": 1
+     },
+     {
+      "fecha": "2023-10-28",
+      "local": "Almeria",
+      "visitante": "Las Palmas",
+      "gl": 1,
+      "gv": 2
+     },
+     {
+      "fecha": "2022-01-09",
+      "local": "Las Palmas",
+      "visitante": "Almeria",
+      "gl": 1,
+      "gv": 1
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882283",
+   "local": "Mallorca",
+   "visitante": "Real Oviedo",
+   "equipoLocal": "Mallorca",
+   "equipoVisitante": "Oviedo",
+   "hora": "2027-01-09T17:30:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.516,
+    0.308,
+    0.176
+   ],
+   "probModelo": [
+    0.516,
+    0.308,
+    0.176
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "1",
+   "golesEsperados": [
+    1.3,
+    0.65
+   ],
+   "pleno": {
+    "local": [
+     0.273,
+     0.354,
+     0.23,
+     0.143
+    ],
+    "visitante": [
+     0.522,
+     0.339,
+     0.11,
+     0.028
+    ]
+   },
+   "marcador": {
+    "goles": [
+     1,
+     0
+    ],
+    "prob": 0.175
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 5,
+     "pts": 32,
+     "pj": 19,
+     "gf": 21,
+     "gc": 12,
+     "racha": [
+      "E",
+      "V",
+      "D",
+      "V",
+      "E"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 12,
+     "pts": 26,
+     "pj": 19,
+     "gf": 24,
+     "gc": 25,
+     "racha": [
+      "D",
+      "E",
+      "D",
+      "V",
+      "E"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 4,
+    "ganaLocal": 1,
+    "empates": 3,
+    "ganaVisitante": 0,
+    "partidos": [
+     {
+      "fecha": "2026-05-23",
+      "local": "Mallorca",
+      "visitante": "Oviedo",
+      "gl": 3,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-12-05",
+      "local": "Oviedo",
+      "visitante": "Mallorca",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2021-03-20",
+      "local": "Mallorca",
+      "visitante": "Oviedo",
+      "gl": 0,
+      "gv": 0
+     },
+     {
+      "fecha": "2021-01-03",
+      "local": "Oviedo",
+      "visitante": "Mallorca",
+      "gl": 2,
+      "gv": 2
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401882739",
+   "local": "Real Madrid",
+   "visitante": "Levante",
+   "equipoLocal": "Real Madrid",
+   "equipoVisitante": "Levante",
+   "hora": "2027-01-09T20:00:00.000Z",
+   "competicion": "esp.1",
+   "prob": [
+    0.885,
+    0.071,
+    0.045
+   ],
+   "probModelo": [
+    0.85,
+    0.106,
+    0.044
+   ],
+   "probCuotas": [
+    0.888,
+    0.067,
+    0.045
+   ],
+   "cuotas": [
+    1.06,
+    14,
+    21
+   ],
+   "fuenteCuotas": "DraftKings (vía ESPN)",
+   "signo": "1",
+   "golesEsperados": [
+    3.25,
+    0.55
+   ],
+   "pleno": {
+    "local": [
+     0.039,
+     0.126,
+     0.205,
+     0.63
+    ],
+    "visitante": [
+     0.577,
+     0.317,
+     0.087,
+     0.018
+    ]
+   },
+   "marcador": {
+    "goles": [
+     3,
+     0
+    ],
+    "prob": 0.128
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Primera",
+     "pos": 2,
+     "pts": 43,
+     "pj": 18,
+     "gf": 47,
+     "gc": 14,
+     "racha": [
+      "D",
+      "V",
+      "E",
+      "V",
+      "V"
+     ]
+    },
+    "visitante": {
+     "division": "Primera",
+     "pos": 18,
+     "pts": 13,
+     "pj": 17,
+     "gf": 22,
+     "gc": 31,
+     "racha": [
+      "E",
+      "D",
+      "D",
+      "E",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 8,
+    "ganaLocal": 5,
+    "empates": 1,
+    "ganaVisitante": 2,
+    "partidos": [
+     {
+      "fecha": "2026-01-17",
+      "local": "Real Madrid",
+      "visitante": "Levante",
+      "gl": 2,
+      "gv": 0
+     },
+     {
+      "fecha": "2025-09-23",
+      "local": "Levante",
+      "visitante": "Real Madrid",
+      "gl": 1,
+      "gv": 4
+     },
+     {
+      "fecha": "2022-05-12",
+      "local": "Real Madrid",
+      "visitante": "Levante",
+      "gl": 6,
+      "gv": 0
+     },
+     {
+      "fecha": "2021-08-22",
+      "local": "Levante",
+      "visitante": "Real Madrid",
+      "gl": 3,
+      "gv": 3
+     },
+     {
+      "fecha": "2021-01-30",
+      "local": "Real Madrid",
+      "visitante": "Levante",
+      "gl": 1,
+      "gv": 2
+     }
+    ]
+   },
+   "arbitro": null,
+   "bajas": {
+    "fuente": null,
+    "local": [],
+    "visitante": [],
+    "efecto": 0
+   },
+   "resultado": null,
+   "enJuego": false
+  },
+  {
+   "id": "401883067",
+   "local": "Ceuta",
+   "visitante": "Girona",
+   "equipoLocal": "Ceuta",
+   "equipoVisitante": "Girona",
+   "hora": "2027-01-09T20:00:00.000Z",
+   "competicion": "esp.2",
+   "prob": [
+    0.161,
+    0.231,
+    0.609
+   ],
+   "probModelo": [
+    0.161,
+    0.231,
+    0.609
+   ],
+   "probCuotas": null,
+   "cuotas": null,
+   "fuenteCuotas": null,
+   "signo": "2",
+   "golesEsperados": [
+    0.9,
+    1.95
+   ],
+   "pleno": {
+    "local": [
+     0.407,
+     0.366,
+     0.165,
+     0.063
+    ],
+    "visitante": [
+     0.142,
+     0.277,
+     0.271,
+     0.31
+    ]
+   },
+   "marcador": {
+    "goles": [
+     0,
+     2
+    ],
+    "prob": 0.11
+   },
+   "sinDatos": [
+    false,
+    false
+   ],
+   "tabla": {
+    "local": {
+     "division": "Segunda",
+     "pos": 22,
+     "pts": 7,
+     "pj": 19,
+     "gf": 16,
+     "gc": 43,
+     "racha": [
+      "D",
+      "D",
+      "E",
+      "E",
+      "D"
+     ]
+    },
+    "visitante": {
+     "division": "Segunda",
+     "pos": 7,
+     "pts": 31,
+     "pj": 19,
+     "gf": 31,
+     "gc": 20,
+     "racha": [
+      "V",
+      "D",
+      "V",
+      "E",
+      "D"
+     ]
+    }
+   },
+   "h2h": {
+    "n": 0,
+    "ganaLocal": 0,
+    "empates": 0,
+    "ganaVisitante": 0,
+    "partidos": []
    },
    "arbitro": null,
    "bajas": {
