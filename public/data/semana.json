@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T06:31:05.787Z",
+ "actualizado": "2027-01-02T14:34:58.925Z",
  "pesoCuotas": 0.9,
  "arbitrosGuardados": 338,
  "aciertos": {
@@ -171,7 +171,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401883077",
@@ -308,7 +308,7 @@
     "efecto": 0
    },
    "resultado": null,
-   "enJuego": false
+   "enJuego": true
   },
   {
    "id": "401882753",
@@ -319,9 +319,9 @@
    "hora": "2027-01-02T15:15:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.357,
+    0.379,
     0.286,
-    0.357
+    0.335
    ],
    "probModelo": [
     0.396,
@@ -341,21 +341,21 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "1",
    "golesEsperados": [
-    1.3,
-    1.3
+    1.35,
+    1.25
    ],
    "pleno": {
     "local": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
+     0.259,
+     0.35,
+     0.236,
+     0.155
     ],
     "visitante": [
-     0.273,
-     0.354,
-     0.23,
-     0.143
+     0.287,
+     0.358,
+     0.224,
+     0.132
     ]
    },
    "marcador": {
@@ -363,7 +363,7 @@
      1,
      1
     ],
-    "prob": 0.136
+    "prob": 0.135
    },
    "sinDatos": [
     false,
@@ -467,10 +467,21 @@
     }
    },
    "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
+    "fuente": "alineación confirmada",
+    "local": [
+     "Manu Sánchez",
+     "Nacho Pérez",
+     "Enzo Bardeli",
+     "Thiago Fernández"
+    ],
+    "visitante": [
+     "Filip Ugrinic",
+     "Ryunosuke Sato",
+     "Arnaut Danjuma",
+     "Mouctar Diakhaby",
+     "Jesús Vázquez"
+    ],
+    "efecto": 0.06
    },
    "resultado": null,
    "enJuego": false
@@ -484,9 +495,9 @@
    "hora": "2027-01-02T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.525,
-    0.269,
-    0.206
+    0.482,
+    0.279,
+    0.24
    ],
    "probModelo": [
     0.49,
@@ -506,29 +517,29 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "1",
    "golesEsperados": [
-    1.45,
-    0.8
+    1.4,
+    0.9
    ],
    "pleno": {
     "local": [
-     0.235,
-     0.34,
      0.247,
-     0.179
+     0.345,
+     0.242,
+     0.167
     ],
     "visitante": [
-     0.449,
-     0.359,
-     0.144,
-     0.047
+     0.407,
+     0.366,
+     0.165,
+     0.063
     ]
    },
    "marcador": {
     "goles": [
      1,
-     0
+     1
     ],
-    "prob": 0.143
+    "prob": 0.136
    },
    "sinDatos": [
     false,
@@ -611,10 +622,18 @@
     }
    },
    "bajas": {
-    "fuente": null,
-    "local": [],
-    "visitante": [],
-    "efecto": 0
+    "fuente": "alineación confirmada",
+    "local": [
+     "Paulo Gazzaniga",
+     "Holmes Zamorano",
+     "Abel Ruiz",
+     "Fran Beltrán"
+    ],
+    "visitante": [
+     "Nicholas Gioacchini",
+     "Arthur Bonaldo"
+    ],
+    "efecto": -0.12
    },
    "resultado": null,
    "enJuego": false
@@ -1288,9 +1307,9 @@
    "hora": "2027-01-03T13:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.497,
-    0.247,
-    0.255
+    0.492,
+    0.248,
+    0.26
    ],
    "probModelo": [
     0.532,
@@ -1310,21 +1329,21 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "1",
    "golesEsperados": [
-    1.8,
-    1.25
+    1.85,
+    1.3
    ],
    "pleno": {
     "local": [
-     0.165,
-     0.298,
-     0.268,
-     0.269
+     0.157,
+     0.291,
+     0.269,
+     0.283
     ],
     "visitante": [
-     0.287,
-     0.358,
-     0.224,
-     0.132
+     0.273,
+     0.354,
+     0.23,
+     0.143
     ]
    },
    "marcador": {
@@ -1332,7 +1351,7 @@
      1,
      1
     ],
-    "prob": 0.115
+    "prob": 0.111
    },
    "sinDatos": [
     false,
@@ -1413,7 +1432,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Miguel Ángel Ortiz",
+    "partidos": 8,
+    "efecto": -0.014355544121430407,
+    "pct": [
+     0.375,
+     0.25,
+     0.375
+    ],
+    "local": {
+     "partidos": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -1555,9 +1595,9 @@
    "hora": "2027-01-03T15:15:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.867,
-    0.088,
-    0.045
+    0.862,
+    0.09,
+    0.047
    ],
    "probModelo": [
     0.824,
@@ -1578,7 +1618,7 @@
    "signo": "1",
    "golesEsperados": [
     2.6,
-    0.3
+    0.35
    ],
    "pleno": {
     "local": [
@@ -1588,10 +1628,10 @@
      0.482
     ],
     "visitante": [
-     0.741,
-     0.222,
-     0.033,
-     0.004
+     0.705,
+     0.247,
+     0.043,
+     0.006
     ]
    },
    "marcador": {
@@ -1599,7 +1639,7 @@
      2,
      0
     ],
-    "prob": 0.186
+    "prob": 0.177
    },
    "sinDatos": [
     false,
@@ -1680,7 +1720,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Jon Ander González",
+    "partidos": 7,
+    "efecto": -0.03017751479289941,
+    "pct": [
+     0.2857142857142857,
+     0.2857142857142857,
+     0.42857142857142855
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 2,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 1
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -1699,9 +1760,9 @@
    "hora": "2027-01-03T15:15:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.368,
-    0.279,
-    0.354
+    0.377,
+    0.278,
+    0.345
    ],
    "probModelo": [
     0.376,
@@ -1824,7 +1885,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Juan Manuel Gordillo",
+    "partidos": 9,
+    "efecto": 0.025147928994082847,
+    "pct": [
+     0.5555555555555556,
+     0.2222222222222222,
+     0.2222222222222222
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -1843,12 +1925,12 @@
    "hora": "2027-01-03T17:30:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.374,
+    0.373,
     0.269,
-    0.357
+    0.358
    ],
    "probModelo": [
-    0.349,
+    0.35,
     0.266,
     0.384
    ],
@@ -1961,7 +2043,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Víctor García",
+    "partidos": 7,
+    "efecto": -0.002904787520172138,
+    "pct": [
+     0.42857142857142855,
+     0.5714285714285714,
+     0
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -1980,9 +2083,9 @@
    "hora": "2027-01-03T17:30:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.229,
-    0.224,
-    0.547
+    0.209,
+    0.219,
+    0.571
    ],
    "probModelo": [
     0.296,
@@ -2002,15 +2105,15 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "2",
    "golesEsperados": [
-    1.35,
+    1.25,
     2.15
    ],
    "pleno": {
     "local": [
-     0.259,
-     0.35,
-     0.236,
-     0.155
+     0.287,
+     0.358,
+     0.224,
+     0.132
     ],
     "visitante": [
      0.116,
@@ -2024,7 +2127,7 @@
      1,
      1
     ],
-    "prob": 0.095
+    "prob": 0.097
    },
    "sinDatos": [
     false,
@@ -2069,7 +2172,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Luis Bestard",
+    "partidos": 8,
+    "efecto": -0.06652945716490867,
+    "pct": [
+     0.125,
+     0.375,
+     0.5
+    ],
+    "local": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 1,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -2088,9 +2212,9 @@
    "hora": "2027-01-03T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.455,
-    0.284,
-    0.262
+    0.469,
+    0.281,
+    0.25
    ],
    "probModelo": [
     0.479,
@@ -2111,7 +2235,7 @@
    "signo": "1",
    "golesEsperados": [
     1.45,
-    1.05
+    1
    ],
    "pleno": {
     "local": [
@@ -2121,10 +2245,10 @@
      0.179
     ],
     "visitante": [
-     0.35,
-     0.367,
-     0.193,
-     0.09
+     0.368,
+     0.368,
+     0.184,
+     0.08
     ]
    },
    "marcador": {
@@ -2213,7 +2337,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Germán Cid",
+    "partidos": 6,
+    "efecto": 0.03820794590025358,
+    "pct": [
+     0.6666666666666666,
+     0.16666666666666666,
+     0.16666666666666666
+    ],
+    "local": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -2232,9 +2377,9 @@
    "hora": "2027-01-03T17:30:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.239,
-    0.271,
-    0.49
+    0.226,
+    0.268,
+    0.506
    ],
    "probModelo": [
     0.157,
@@ -2254,15 +2399,15 @@
    "fuenteCuotas": "media de varias casas",
    "signo": "2",
    "golesEsperados": [
-    0.95,
+    0.9,
     1.5
    ],
    "pleno": {
     "local": [
-     0.387,
-     0.367,
-     0.175,
-     0.071
+     0.407,
+     0.366,
+     0.165,
+     0.063
     ],
     "visitante": [
      0.223,
@@ -2276,7 +2421,7 @@
      1,
      1
     ],
-    "prob": 0.133
+    "prob": 0.132
    },
    "sinDatos": [
     false,
@@ -2350,7 +2495,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Eder Mallo",
+    "partidos": 11,
+    "efecto": -0.043422849340009104,
+    "pct": [
+     0.2727272727272727,
+     0.2727272727272727,
+     0.45454545454545453
+    ],
+    "local": {
+     "partidos": 1,
+     "ganados": 1,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -2369,9 +2535,9 @@
    "hora": "2027-01-03T20:00:00.000Z",
    "competicion": "esp.1",
    "prob": [
-    0.486,
+    0.485,
     0.276,
-    0.238
+    0.239
    ],
    "probModelo": [
     0.432,
@@ -2458,7 +2624,28 @@
     "ganaVisitante": 0,
     "partidos": []
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "Alejandro José Hernández",
+    "partidos": 7,
+    "efecto": -0.002904787520172138,
+    "pct": [
+     0.42857142857142855,
+     0.2857142857142857,
+     0.2857142857142857
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 1,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 1
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -2477,9 +2664,9 @@
    "hora": "2027-01-03T20:00:00.000Z",
    "competicion": "esp.2",
    "prob": [
-    0.516,
-    0.272,
-    0.211
+    0.492,
+    0.277,
+    0.23
    ],
    "probModelo": [
     0.47,
@@ -2500,7 +2687,7 @@
    "signo": "1",
    "golesEsperados": [
     1.4,
-    0.8
+    0.85
    ],
    "pleno": {
     "local": [
@@ -2510,10 +2697,10 @@
      0.167
     ],
     "visitante": [
-     0.449,
-     0.359,
-     0.144,
-     0.047
+     0.427,
+     0.363,
+     0.154,
+     0.055
     ]
    },
    "marcador": {
@@ -2521,7 +2708,7 @@
      1,
      0
     ],
-    "prob": 0.145
+    "prob": 0.138
    },
    "sinDatos": [
     false,
@@ -2581,7 +2768,28 @@
      }
     ]
    },
-   "arbitro": null,
+   "arbitro": {
+    "nombre": "José Antonio Villalobos",
+    "partidos": 8,
+    "efecto": -0.06652945716490867,
+    "pct": [
+     0.125,
+     0.375,
+     0.5
+    ],
+    "local": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    },
+    "visitante": {
+     "partidos": 0,
+     "ganados": 0,
+     "empatados": 0,
+     "perdidos": 0
+    }
+   },
    "bajas": {
     "fuente": null,
     "local": [],
@@ -2961,12 +3169,12 @@
    "competicion": "esp.copa_del_rey",
    "prob": [
     0.094,
-    0.162,
+    0.163,
     0.744
    ],
    "probModelo": [
     0.094,
-    0.162,
+    0.163,
     0.744
    ],
    "probCuotas": null,
@@ -3528,12 +3736,12 @@
    "prob": [
     0.065,
     0.131,
-    0.804
+    0.803
    ],
    "probModelo": [
     0.065,
     0.131,
-    0.804
+    0.803
    ],
    "probCuotas": null,
    "cuotas": null,
@@ -4744,7 +4952,7 @@
    ],
    "probModelo": [
     0.85,
-    0.106,
+    0.107,
     0.044
    ],
    "probCuotas": [

@@ -194,7 +194,12 @@
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_19_lunes.pdf",
   "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_17_lunes_0.pdf",
   "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_sabado.pdf",
-  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf"
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf",
+  "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf",
+  "https://rfef.es/sites/default/files/designaciones_aplazados_2rfef.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf",
+  "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
  ],
  "partidos": [
   {
@@ -4399,6 +4404,249 @@
    "textoPDF": "RCD Espanyol de Barcelona FC Barcelona",
    "arbitro": "Javier Alberola",
    "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_sabado_0.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP2",
+   "local": "Cadiz",
+   "visitante": "Albacete",
+   "textoPDF": "Cádiz CF Albacete Balompié",
+   "arbitro": "Juan Manuel Gordillo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP2",
+   "local": "Oviedo",
+   "visitante": "Castellon",
+   "textoPDF": "Real Oviedo CD Castellón",
+   "arbitro": "Eder Mallo",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP2",
+   "local": "Las Palmas",
+   "visitante": "Tenerife",
+   "textoPDF": "UD Las Palmas CD Tenerife",
+   "arbitro": "Germán Cid",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP2",
+   "local": "Mallorca",
+   "visitante": "Sp Gijon",
+   "textoPDF": "RCD Mallorca Real Sporting de Gijón",
+   "arbitro": "José Antonio Villalobos",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_2a_division_masculina_-_temp_2026-27_-_jornada_20_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP1",
+   "local": "Villarreal",
+   "visitante": "Sevilla",
+   "textoPDF": "Villarreal CF Sevilla FC",
+   "arbitro": "Miguel Ángel Ortiz",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP1",
+   "local": "Real Madrid",
+   "visitante": "Getafe",
+   "textoPDF": "Real Madrid CF Getafe CF",
+   "arbitro": "Jon Ander González",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP1",
+   "local": "Santander",
+   "visitante": "Ath Bilbao",
+   "textoPDF": "Real Racing Club de Santander Athletic Club",
+   "arbitro": "Luis Bestard",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP1",
+   "local": "Malaga",
+   "visitante": "Elche",
+   "textoPDF": "Málaga CF Elche CF",
+   "arbitro": "Víctor García",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "SP1",
+   "local": "Celta",
+   "visitante": "La Coruna",
+   "textoPDF": "RC Celta de Vigo RC Deportivo",
+   "arbitro": "Alejandro José Hernández",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_division_masculina_-_temp_2026-27_-_jornada_18_domingo.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "OTRA",
+   "local": "Mirandes",
+   "visitante": "Cultural Leonesa",
+   "textoPDF": "CD Mirandés CyD Leonesa",
+   "arbitro": "Pablo Monterrubio",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "OTRA",
+   "local": "La Coruna",
+   "visitante": "Fabril Pontevedra CF",
+   "textoPDF": "RC Deportivo Fabril Pontevedra CF",
+   "arbitro": "Joan Masip",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "OTRA",
+   "local": "Unionistas de Salamanca",
+   "visitante": "Logrones",
+   "textoPDF": "Unionistas de Salamanca CF UD Logroñés",
+   "arbitro": "Manuel Ramírez",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Racing Santander",
+   "visitante": "Ferrol",
+   "textoPDF": "CD Coria Racing Club Ferrol",
+   "arbitro": "Luis Enrique Morona",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Ponferradina",
+   "visitante": "Arenas Club",
+   "textoPDF": "SD Ponferradina Arenas Club",
+   "arbitro": "Ramón Collado",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Real",
+   "visitante": "Avilés Industrial CP Cacereño",
+   "textoPDF": "Real Avilés Industrial CP Cacereño",
+   "arbitro": "Gaizka Altuna",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Zamora",
+   "visitante": "CF Real Unión Club",
+   "textoPDF": "Zamora CF Real Unión Club",
+   "arbitro": "Álvaro Juncal",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Extremadura UD",
+   "visitante": "Ourense",
+   "textoPDF": "CD Extremadura UD Ourense",
+   "arbitro": "José Antonio Palomares",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Barakaldo",
+   "visitante": "CF AD Mérida",
+   "textoPDF": "Barakaldo CF AD Mérida",
+   "arbitro": "Mario Pacheco",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-04",
+   "comp": "OTRA",
+   "local": "Ath Bilbao",
+   "visitante": "Lugo",
+   "textoPDF": "Athletic Club CD Lugo",
+   "arbitro": "Guillermo Cueto",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_1.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "OTRA",
+   "local": "Gimnàstic de Tarragona",
+   "visitante": "Rayo Majadahonda",
+   "textoPDF": "Gimnàstic de Tarragona CF Rayo Majadahonda",
+   "arbitro": "Joaquín Béjar",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
+  },
+  {
+   "fecha": "2027-01-02",
+   "comp": "OTRA",
+   "local": "Hércules de Alicante",
+   "visitante": "Alcorcon",
+   "textoPDF": "Hércules de Alicante CF AD Alcorcón",
+   "arbitro": "Imanol Irurtzun",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Cartagena",
+   "visitante": "Huesca",
+   "textoPDF": "FC Cartagena SD Huesca",
+   "arbitro": "Aleksandar Ivaylov Angelov",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Juventud de Torremolinos",
+   "visitante": "Ibiza",
+   "textoPDF": "Juventud de Torremolinos CF UD Ibiza",
+   "arbitro": "Guillermo Conejero",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "CD Teruel",
+   "visitante": "Antequera CF",
+   "textoPDF": "CD Teruel Antequera CF",
+   "arbitro": "Fernando Román",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Algeciras CF",
+   "visitante": "Zaragoza",
+   "textoPDF": "Algeciras CF Real Zaragoza",
+   "arbitro": "Alejandro Clemente",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "UE",
+   "visitante": "Sant Andreu Real Jaén CF",
+   "textoPDF": "UE Sant Andreu Real Jaén CF",
+   "arbitro": "Lluís Balle",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
+  },
+  {
+   "fecha": "2027-01-03",
+   "comp": "OTRA",
+   "local": "Águilas",
+   "visitante": "Atlético Madrid",
+   "textoPDF": "Águilas FC Atlético Madrileño",
+   "arbitro": "Carlos Castell",
+   "pdf": "https://rfef.es/sites/default/files/designaciones_1a_rfef_masculina_-_temp_2026-27_-_jornada_18_-_grupo_2.pdf"
   }
  ]
 }
